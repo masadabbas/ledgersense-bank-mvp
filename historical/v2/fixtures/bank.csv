@@ -1,0 +1,8 @@
+id,date,reference,narration,debit,credit,balance
+B1,2026-12-02,INV001,Blue Pine,1100,0,8900
+B2,2026-12-03,,Transfer,500,0,8400
+B3,2026-12-03,,Transfer,500,0,7900
+B4,2026-12-04,R222,Demo Cars,760,0,7140
+B5,2026-12-04,001234567890,Tax,250,0,6890
+B6,2026-12-05,X999,Refund,0,950,7840
+B7,2026-12-06,,Charge,20,0,7820

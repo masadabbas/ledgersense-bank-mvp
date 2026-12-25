@@ -1,0 +1,13 @@
+code,name,expected_type
+1000,Main Bank Account,ASSET
+1010,Savings Bank Account,ASSET
+1500,Computer Equipment,ASSET
+2000,Bank Loan,LIABILITY
+3000,Opening Equity,EQUITY
+4000,Service Income,INCOME
+5000,Rent Expense,EXPENSE
+5100,Bank Charges,EXPENSE
+5200,Utilities,EXPENSE
+5300,Office Supplies,EXPENSE
+5400,Travel,EXPENSE
+5500,Software Subscriptions,EXPENSE

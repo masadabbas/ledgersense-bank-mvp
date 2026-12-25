@@ -1,0 +1,15 @@
+case,client_alias,fictional_description,direction,context,expected_behavior
+K01,A,DEMO ALPHA SOFTWARE LTD,MONEY_OUT,Approved client-specific subscription pattern,Suggest actual approved software expense head and show review
+K02,A,DEMO ALPHA SOFTWARE LTD,MONEY_IN,Incoming payment with no confirmed purpose,Flag PURPOSE_UNKNOWN; no assumed income or prior outgoing pattern
+K03,B,DEMO ALPHA SOFTWARE LTD,MONEY_OUT,No client B relationship record,Do not reuse client A pattern; show public candidates and uncertainty
+K04,A,DEMO AMBIGUOUS LIMITED,MONEY_OUT,Two fictional public directory candidates,Flag MULTIPLE_MATCHES; no forced identity
+K05,A,DEMO UNKNOWN TRADING NAME,MONEY_IN,No registry or local match,Flag ENTITY_UNCONFIRMED and PURPOSE_UNKNOWN
+K06,A,DIRECTOR LOAN,MONEY_IN,Director repays existing approved receivable,Suggest reduction of approved receivable; require approval
+K07,A,DIRECTOR LOAN,MONEY_OUT,Prior loan context unknown,Flag PURPOSE_UNKNOWN; possible receivable or liability repayment
+K08,A,BANK LOAN DISBURSEMENT,MONEY_IN,Accountant confirms loan proceeds,Suggest liability not income; bank debit and liability credit
+K09,A,BANK LOAN REPAYMENT,MONEY_OUT,No principal and interest split known,Flag LOAN_SPLIT_REQUIRED; hold
+K10,A,INTERCOMPANY TRANSFER,MONEY_IN,Related company but purpose and balance unknown,Flag relationship known but purpose unknown; no forced account
+K11,A,OWN SAVINGS TRANSFER,MONEY_OUT,Confirmed same-client account pair and compatible amount,Suggest one transfer event not expense
+K12,A,DEMO ALPHA SOFTWARE LTD,MONEY_OUT,Approved pattern invalidated by new chart version,Flag stale mapping and require review
+K13,A,DEMO ALPHA SOFTWARE LTD,MONEY_OUT,No network and directory unavailable,Local rules or model only; no fabricated public result
+K14,A,DEMO ALPHA SOFTWARE LTD,MONEY_OUT,Optional live lookup receives HTTP 429,Show lookup unavailable; continue offline; no repeated request storm

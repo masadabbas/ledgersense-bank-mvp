@@ -1,0 +1,5 @@
+mock_company_id,company_name,status,sic_activity,fixture_only
+MOCK-001,DEMO ALPHA SOFTWARE LTD,active,Software-related activities,TRUE
+MOCK-002,DEMO AMBIGUOUS LIMITED,active,Consulting activities,TRUE
+MOCK-003,DEMO AMBIGUOUS LIMITED,active,Retail activities,TRUE
+MOCK-004,DEMO INACTIVE LIMITED,inactive,Unspecified,TRUE

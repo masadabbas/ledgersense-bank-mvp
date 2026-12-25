@@ -1,0 +1,3 @@
+# Direct dependencies for the optional smoke experiment only.
+scikit-learn==1.8.0
+numpy==2.3.5

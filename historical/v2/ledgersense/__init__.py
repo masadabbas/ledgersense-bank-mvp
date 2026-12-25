@@ -1,0 +1,1 @@
+"""LedgerSense local desktop assistant."""

@@ -1,0 +1,7 @@
+id,kind,date,vendor,reference,description,base,tax,discount,total
+D1,BILL,2026-12-01,Blue Pine,INV-001,office paper,1000,100,0,1100
+D2,BILL,2026-12-02,Demo Fiber,NET-99,internet,500,0,0,500
+D3,BILL,2026-12-03,Demo Cars,R-222,taxi,800,0,0,800
+D4,CPR,2026-12-04,Demo Treasury,001234567890,tax payment,,,,250
+D5,BILL,2026-12-05,Green Oak,AB-456,repair,700,0,0,750
+D6,BILL,2026-12-06,Demo Mix,X-999,paper hosting,950,0,0,950

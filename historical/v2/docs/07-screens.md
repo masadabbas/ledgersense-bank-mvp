@@ -1,0 +1,9 @@
+# Desktop walkthrough
+Design for a 1366×768 laptop. Put the workspace name and “Local • draft only” above four tabs. Use readable text, keyboard focus, visible labels and horizontal scrolling for wide tables. Pair every color with words.
+
+1. **Import**. File selector, format preview, opening balance for bank and a Validate button. Show first five rows, exact column names, duplicate warning, total debit and credit, and final balance. A separate Commit imports the exact bytes previewed. Revalidate if bytes changed. No data yet? Show “Choose documents.csv to begin.” On error keep the preview and indicate the field and row.
+2. **Expenses**. Left list with Pending, Blocked and Reviewed filters. Right panel shows printed facts, calculation, account suggestion, keyword evidence, searchable final account, operator and reason. Start with an empty final choice. Display “Two categories found. Pick one after checking the bill.” Disable invalid approval and explain why. Show the event history beneath the actions.
+3. **Reconcile**. Pick an open document to see all candidates with bank ID, reference, date, debit, delta and explanation. Never preselect a row. For D2 ask the user to check the original statement. “Keep open” leaves state unchanged. Confirm dialog repeats both IDs, amount and reason. Show credits and unmatched debits in a separate filter. Provide Unlink with history.
+4. **Export**. Preview counts, unreviewed warnings, debit/credit sums, destination and draft limitation. Disable if stale or unbalanced. Show a link to the saved folder and number of exceptions left. Metrics may appear only with provenance and sample counts.
+
+Tab moves between controls, Enter opens detail, Escape cancels. No shortcut commits money decisions. Show progress for slow imports, restore controls after errors and reload current state after a stale write. On close, warn about unsaved form edits.

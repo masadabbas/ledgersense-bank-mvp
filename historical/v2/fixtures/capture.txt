@@ -1,0 +1,7 @@
+Vendor: Blue Pine
+Reference: INV-001
+Date: 2026-12-01
+Base: 1000.00
+Tax: 100.00
+Discount: 0.00
+Total: 1100.00

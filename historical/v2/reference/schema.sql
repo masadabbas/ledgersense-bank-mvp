@@ -1,0 +1,43 @@
+-- One local workspace. Application must enable foreign keys on EVERY connection.
+PRAGMA foreign_keys=ON;
+CREATE TABLE imports(
+ id TEXT PRIMARY KEY NOT NULL, kind TEXT NOT NULL CHECK(kind IN ('DOC','BANK')),
+ digest TEXT NOT NULL UNIQUE, created TEXT NOT NULL, opening INTEGER
+) STRICT;
+CREATE TABLE docs(
+ id TEXT PRIMARY KEY NOT NULL, source TEXT NOT NULL REFERENCES imports,
+ identity_key TEXT NOT NULL UNIQUE, kind TEXT NOT NULL CHECK(kind IN ('BILL','CPR')),
+ day TEXT NOT NULL, vendor TEXT NOT NULL, ref TEXT NOT NULL, description TEXT NOT NULL,
+ base INTEGER, tax INTEGER, discount INTEGER, total INTEGER NOT NULL CHECK(total>0),
+ blocked INTEGER NOT NULL CHECK(blocked IN (0,1))
+) STRICT;
+CREATE TABLE bank(
+ id TEXT PRIMARY KEY NOT NULL, source TEXT NOT NULL REFERENCES imports,
+ day TEXT NOT NULL, ref TEXT NOT NULL, narration TEXT NOT NULL,
+ debit INTEGER NOT NULL CHECK(debit>=0), credit INTEGER NOT NULL CHECK(credit>=0),
+ balance INTEGER NOT NULL, CHECK((debit>0)<>(credit>0))
+) STRICT;
+CREATE TABLE proposals(
+ id TEXT PRIMARY KEY NOT NULL, doc TEXT NOT NULL REFERENCES docs,
+ txn TEXT REFERENCES bank, run_id TEXT NOT NULL, policy_hash TEXT NOT NULL,
+ model_id TEXT NOT NULL, payload TEXT NOT NULL, created TEXT NOT NULL
+) STRICT;
+CREATE TABLE events(
+ seq INTEGER PRIMARY KEY, request_id TEXT NOT NULL UNIQUE,
+ doc TEXT NOT NULL REFERENCES docs, txn TEXT REFERENCES bank,
+ action TEXT NOT NULL CHECK(action IN ('APPROVE','REJECT','REOPEN','CONFIRM','UNLINK')),
+ gl TEXT, actor TEXT NOT NULL, reason TEXT NOT NULL, created TEXT NOT NULL,
+ proposal TEXT REFERENCES proposals,
+ CHECK((action IN ('CONFIRM','UNLINK'))=(txn IS NOT NULL)),
+ CHECK((action='APPROVE')=(gl IS NOT NULL))
+) STRICT;
+CREATE TABLE links(
+ doc TEXT PRIMARY KEY NOT NULL REFERENCES docs,
+ txn TEXT NOT NULL UNIQUE REFERENCES bank,
+ event_seq INTEGER NOT NULL UNIQUE REFERENCES events
+) STRICT;
+CREATE TRIGGER keep_events BEFORE DELETE ON events BEGIN SELECT RAISE(ABORT,'history'); END;
+CREATE TRIGGER fixed_events BEFORE UPDATE ON events BEGIN SELECT RAISE(ABORT,'history'); END;
+CREATE TRIGGER keep_proposals BEFORE DELETE ON proposals BEGIN SELECT RAISE(ABORT,'history'); END;
+CREATE TRIGGER fixed_proposals BEFORE UPDATE ON proposals BEGIN SELECT RAISE(ABORT,'history'); END;
+PRAGMA user_version=1;

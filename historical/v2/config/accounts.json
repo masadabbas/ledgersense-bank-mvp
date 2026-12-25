@@ -1,0 +1,215 @@
+{
+  "accounts": [
+    {
+      "code": "5100",
+      "label": "Utilities",
+      "description": "Electricity, gas, water, heating, municipal utility bills",
+      "examples": [
+        "IESCO Electricity Bill",
+        "SNGPL Gas Charges",
+        "WASA Water Supply"
+      ],
+      "keywords": [
+        "utility",
+        "electric",
+        "gas",
+        "water",
+        "power"
+      ]
+    },
+    {
+      "code": "5110",
+      "label": "Telecom_Internet",
+      "description": "Mobile, broadband, fiber internet, landlines, data SIMs",
+      "examples": [
+        "PTCL Flash Fiber",
+        "Jazz Business Postpaid",
+        "Nayatel Monthly Subscription"
+      ],
+      "keywords": [
+        "telecom",
+        "internet",
+        "fiber",
+        "phone",
+        "broadband"
+      ]
+    },
+    {
+      "code": "5200",
+      "label": "Travel_Transport",
+      "description": "Fuel, ride-hailing, flights, rail, parking, tolls, hotel stays",
+      "examples": [
+        "PSO Hi-Octane Fuel",
+        "InDrive Ride Receipt",
+        "PIA Return Ticket",
+        "M-Tag Toll Recharge"
+      ],
+      "keywords": [
+        "fuel",
+        "petrol",
+        "diesel",
+        "uber",
+        "careem",
+        "taxi",
+        "parking",
+        "toll",
+        "flight",
+        "hotel"
+      ]
+    },
+    {
+      "code": "5300",
+      "label": "Meals_Entertainment",
+      "description": "Client meals, team lunches, coffee, bakery, catering, dining receipts",
+      "examples": [
+        "Team Working Lunch",
+        "Espresso & Pastries",
+        "Catering Platter"
+      ],
+      "keywords": [
+        "coffee",
+        "tea",
+        "latte",
+        "espresso",
+        "burger",
+        "pizza",
+        "rice",
+        "noodle",
+        "chicken",
+        "bread",
+        "cake",
+        "restaurant",
+        "cafe",
+        "bakery"
+      ]
+    },
+    {
+      "code": "5400",
+      "label": "Office_Supplies",
+      "description": "Stationery, A4 paper, toner cartridges, pens, folders, printing consumables",
+      "examples": [
+        "HP LaserJet Toner",
+        "AA A4 Paper Ream",
+        "Whiteboard Markers"
+      ],
+      "keywords": [
+        "paper",
+        "toner",
+        "ink",
+        "pen",
+        "stationery",
+        "folder",
+        "stapler",
+        "print",
+        "notebook",
+        "bag"
+      ]
+    },
+    {
+      "code": "5500",
+      "label": "IT_Software_Subscriptions",
+      "description": "SaaS licenses, domains, hosting, cloud servers, computer accessories, cables",
+      "examples": [
+        "Domain Renewal .pk",
+        "Microsoft 365 Business",
+        "Logitech Wireless Mouse"
+      ],
+      "keywords": [
+        "hosting",
+        "domain",
+        "software",
+        "license",
+        "ssd",
+        "keyboard",
+        "mouse",
+        "cable",
+        "router",
+        "cloud"
+      ]
+    },
+    {
+      "code": "5600",
+      "label": "Repairs_Maintenance",
+      "description": "AC servicing, plumbing, electrical repair, vehicle service, spare parts",
+      "examples": [
+        "Split AC Gas Refill",
+        "Generator Periodic Maintenance",
+        "Office Chair Hydraulic Repair"
+      ],
+      "keywords": [
+        "repair",
+        "service",
+        "maintenance",
+        "filter",
+        "oil change",
+        "plumbing",
+        "wiring",
+        "paint",
+        "hardware"
+      ]
+    },
+    {
+      "code": "5700",
+      "label": "Professional_Services",
+      "description": "Legal fees, audit/tax advisory, consultancy, accounting, freelance dev services",
+      "examples": [
+        "Annual Audit Fee Installment",
+        "SECP Filing Consultancy",
+        "Legal Contract Review"
+      ],
+      "keywords": [
+        "legal",
+        "audit",
+        "consult",
+        "advisory",
+        "tax",
+        "fee",
+        "retainer",
+        "lawyer"
+      ]
+    },
+    {
+      "code": "5800",
+      "label": "Marketing_Advertising",
+      "description": "Digital ads, banners, flyers, social media promotion, event booths",
+      "examples": [
+        "Flex Banner Printing",
+        "Meta Ads Monthly Spend",
+        "Promotional Brochures"
+      ],
+      "keywords": [
+        "ad",
+        "banner",
+        "flyer",
+        "poster",
+        "marketing",
+        "campaign",
+        "seo",
+        "brochure",
+        "printout"
+      ]
+    },
+    {
+      "code": "5900",
+      "label": "Rent_Facilities",
+      "description": "Office rent, coworking desks, security guard fees, janitorial/cleaning supplies",
+      "examples": [
+        "Monthly Office Lease",
+        "Coworking Hot Desk Fee",
+        "Cleaning & Hygiene Supplies"
+      ],
+      "keywords": [
+        "rent",
+        "lease",
+        "security",
+        "cleaning",
+        "detergent",
+        "tissue",
+        "sanitizer",
+        "janitorial"
+      ]
+    }
+  ],
+  "unresolved": "9999",
+  "payable_demo": "2100"
+}
