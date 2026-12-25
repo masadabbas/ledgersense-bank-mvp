@@ -159,3 +159,38 @@ assets, 65 held. Coverage is not accuracy. No approval or persistent import.
 Only the supplied plain workbook layout and documented CSV are targeted.
 No statement parsing, posting, external lookup, trained model or domain sign-off.
 Next task 04, fixed statement template and CSV validation.
+
+## 25 December 2026 | Task 04 | G04 CSV portion passed
+
+Base main 8702407. Day 4 tag day04-complete in LedgerSense-Day04.bundle.
+Changed ledgersense/statement.py, ledgersense/statement_menu.py,
+ledgersense/local.py, tests/test_statement.py, README.md and STATE.md.
+Windows x64, Python 3.12.10, SQLite 3.49.1, pip 25.0.1. No new dependencies.
+The working directory uses portable Git bundles. Day 3 baseline matched main.
+
+Commands from PowerShell using only fictional data
+
+    .\.venv\Scripts\python -m unittest tests.test_statement
+    .\.venv\Scripts\python run_tests.py
+    .\.venv\Scripts\python -m ledgersense --check --profile uk-gbp
+    .\.venv\Scripts\python.exe -m ledgersense.local --temporary
+
+First focused run failed on missing module (exit 1). Initial last-row test
+appended line 8 while expecting line 7. Corrected to corrupt the actual last
+row of the six-row fixture and assert line 7 and both money fields.
+Independent QA reproduced lost earlier validation issues after a malformed
+quote and stale preview output on logout. Both regressions failed first
+(exit 1), then passed after preserving collected issues and rechecking the
+bank binding before each page. QA reran 14/14 with exit 0.
+Final focused 14 passed, full 42 active plus 53 historical passed, 0 failed,
+0 skipped. Runtime and terminal checks passed. All final commands exited 0.
+Manual terminal check used project PYTHONPATH and a temporary output directory.
+Saved blank and sample CSVs. Previewed six rows dated January 2027, input
+150000 pence, output 61000 and net 89000. One penny out becomes -1 signed
+penny and 0010 stays text. Two positive sides reject the whole batch.
+No real statements read. File digest and original line numbers are preserved
+in memory. Limits and format are in README. No rows saved or posted.
+
+HOLD for G04 Excel parity and G05 reconciliation. Next Task 05 only, XLSX
+and opening, running and closing balance checks. Requires approved openpyxl
+dependency before installation. Duplicate history and commit remain Task 06.
