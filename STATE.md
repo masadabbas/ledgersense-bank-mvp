@@ -80,3 +80,42 @@ Read-only QA found repeated --profile options could mask an invalid first value.
 Regression reproduced with pk-pkr then uk-gbp (focused exit 1). The CLI now
 requires exactly one selection. Both orders reject with exit 2. Repeated focused
 and full commands above passed with 4 and 57 tests respectively, exit 0.
+
+## 25 December 2026 | Task 02 | G02 passed
+
+Based on day01-complete c08f7c3, main. Checkpoint tag day02-complete in
+LedgerSense-Day02.bundle. Day 1 handoff above is historical. Active next task
+is 03, chart preview, mapping and private party schema.
+
+Changed ledgersense/storage.py, workspace.py and local.py, tests/test_workspace.py,
+tests/test_local.py, README.md and STATE.md. No new packages. Python 3.12.10 x64,
+SQLite 3.49.1. One local account with password-only login, random 16-byte salt,
+hashlib.scrypt (N=131072, r=8, p=1), constant-time digest comparison, hidden input,
+session digest and logout. Latest login wins. One cash-basis GBP catalog with
+generated IDs and schema v1 per-company files. Selection changes invalidate the
+old context even after returning to the same company. Bank aliases unique per
+company, links unique and restricted to the local bank_heads registry. Day 3 must
+populate eligible confirmed IDs. Until then new banks remain unlinked.
+
+PowerShell verification from root, fictional temporary workspaces only
+
+    .\.venv\Scripts\python -m unittest tests.test_workspace tests.test_local
+    .\.venv\Scripts\python run_tests.py
+    .\.venv\Scripts\python -m ledgersense --check --profile uk-gbp
+    .\.venv\Scripts\python.exe -m ledgersense.local --temporary
+
+Initial tests failed on missing workspace and local modules (exit 1 each).
+Final focused 12/12 passed, combined 16 active + 53 legacy = 69 passed,
+0 failed, 0 skips, exit 0. Runtime check exit 0. Actual interactive terminal
+exit 0. Created Example A and B, added Main in each, verified B initially empty,
+signed out and back in, reopened A with Main. Password stayed hidden.
+Wrong path, replaced or missing files, schema mismatch, cross-company bank IDs,
+stale selection, failed login, duplicate setup and invalid head links rejected.
+
+Independent read-only QA found setup could leave an empty database on connection
+failure. Regression tests.test_workspace.WorkspaceTests.test_setup_can_retry_after_storage_failure
+failed before repair (exit 1). Staging new databases until commit fixed retry.
+Independent rerun with both local tests 3/3 passed, exit 0. No remaining QA blockers.
+The UI is a console. Persistent real data was never opened. Local authentication
+does not encrypt files. No password reset, chart import, posting or model yet.
+No domain sign-off or production readiness implied.
