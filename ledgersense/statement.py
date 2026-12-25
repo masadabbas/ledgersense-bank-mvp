@@ -147,33 +147,40 @@ def _validate(fields, line, start, end, previous, has_balance, issues):
 def parse_csv(raw: bytes, start: date | None = None, end: date | None = None) -> Batch:
     if not raw or len(raw) > MAX_BYTES:
         raise StatementError(Issue(1,"file","Choose a nonempty CSV up to 8 MiB."))
-    if (start, end) != (None, None) and (type(start) is not date or type(end) is not date or start > end):
-        raise StatementError(Issue(1,"period","Select a valid start and end date."))
     try:
         text = raw.decode("utf-8-sig")
     except UnicodeDecodeError as exc:
         number = 1 + len(re.findall(rb"\r\n?|\n", exc.object[:exc.start]))
         raise StatementError(Issue(number,"encoding","Save as UTF-8 CSV.")) from None
     reader = csv.reader(_lines(StringIO(text, newline="")), strict=True)
-    rows, issues = [], []
-    previous = None
-    total_in = total_out = count = 0
-    has_balance = None
-    line = 1
+    return normalize(raw, _csv_records(reader), start, end)
+
+
+def _csv_records(reader):
     try:
-        if tuple(next(reader, ())) != HEADER:
-            raise StatementError(Issue(1,"header","Use the exact ordered columns from the blank template."))
         while True:
             line = reader.line_num + 1
-            try:
-                fields = next(reader, None)
-            except StatementError as exc:
-                raise StatementError(*issues, *exc.issues) from None
+            fields = next(reader, None)
             if fields is None:
-                break
-            count += 1
+                return
+            yield line, fields
+    except csv.Error:
+        raise StatementError(Issue(line,"row","Check CSV quotes and separators.")) from None
+
+
+def normalize(raw, records, start, end):
+    if (start, end) != (None, None) and (type(start) is not date or type(end) is not date or start > end):
+        raise StatementError(Issue(1,"period","Select a valid start and end date."))
+    rows, issues = [], []
+    previous = has_balance = None
+    total_in = total_out = 0
+    _, header = next(records, (1, ()))
+    if tuple(header) != HEADER:
+        raise StatementError(Issue(1,"header","Use the exact ordered columns from the blank template."))
+    try:
+        for count, (line, fields) in enumerate(records,1):
             if count > MAX_ROWS:
-                raise StatementError(*issues, Issue(line,"file","Maximum 50000 rows per file."))
+                raise StatementError(Issue(line,"file","Maximum 50000 rows per file."))
             if has_balance is None and len(fields) == len(HEADER):
                 has_balance = bool(fields[-1])
             row = _validate(fields, line, start, end, previous, has_balance, issues)
@@ -182,12 +189,13 @@ def parse_csv(raw: bytes, start: date | None = None, end: date | None = None) ->
                 total_in += row.in_pence
                 total_out += row.out_pence
                 if max(total_in, total_out) > MAX_PENCE:
-                    raise StatementError(*issues, Issue(line,"total","Total exceeds supported pence range."))
+                    raise StatementError(Issue(line,"total","Total exceeds supported pence range."))
                 rows.append(row)
             if len(issues) >= MAX_ISSUES:
-                raise StatementError(*issues[:MAX_ISSUES], Issue(line,"file","Stopped at 100 errors."))
-    except csv.Error:
-        raise StatementError(*issues, Issue(line,"row","Check CSV quotes and separators.")) from None
+                issues = issues[:MAX_ISSUES]
+                raise StatementError(Issue(line,"file","Stopped at 100 errors."))
+    except StatementError as exc:
+        raise StatementError(*issues, *exc.issues) from None
     if issues:
         raise StatementError(*issues)
     if not rows:

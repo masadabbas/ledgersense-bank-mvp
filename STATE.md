@@ -194,3 +194,42 @@ in memory. Limits and format are in README. No rows saved or posted.
 HOLD for G04 Excel parity and G05 reconciliation. Next Task 05 only, XLSX
 and opening, running and closing balance checks. Requires approved openpyxl
 dependency before installation. Duplicate history and commit remain Task 06.
+
+## 25 December 2026 | Task 05 | G04 and arithmetic portion of G05 passed
+
+Baseline main dec5993 verified against working files. Portable checkpoint tag
+day05-complete in LedgerSense-Day05.bundle. Changed ledgersense/excel.py,
+ledgersense/reconcile.py, ledgersense/statement.py, ledgersense/statement_menu.py,
+tests/test_reconcile.py, requirements.txt, README.md and STATE.md.
+
+Windows x64 Python 3.12.10, SQLite 3.49.1 and pip 25.0.1. Package index DNS
+failed on pip install (exit 1). Reused installed pure-Python openpyxl 3.1.5
+and et_xmlfile 2.0.0 (MIT) after checking local RECORD hashes and Python 3
+wheel tags. Copied package files into project venv only. Verified workbook
+load and pinned versions for fresh environments. No dependency files bundled.
+
+    .\.venv\Scripts\python -m pip check
+    .\.venv\Scripts\python -m unittest tests.test_reconcile tests.test_statement
+    .\.venv\Scripts\python run_tests.py
+    .\.venv\Scripts\python -m ledgersense --check --profile uk-gbp
+    .\.venv\Scripts\python.exe -m ledgersense.local --temporary
+
+First focused module run failed before implementation (missing excel module).
+Menu test failed before Excel download support. Independent QA and regression
+tests reproduced conflicting cell values, fictitious Excel serial 60 and
+mislocated malformed numeric errors. Fixed all three. Independent rerun
+tests.test_reconcile.IntegrityTests passed 5/5. Final commands above all
+exit 0, focused 28/28, full 56 active + 53 historical = 109, no skips or
+failures. Terminal run from temporary output folder with project PYTHONPATH
+saved both Excel files. V suggested GBP 1000.00. A confirmed 1890.01 closing
+was rejected on line 7 (+1 penny). 1890.00 reconciled for six rows, net 890.
+Main and savings CSV and XLSX normalized rows matched. Negative balances,
+missing row, wrong period balances, formula, hidden sheet, unsafe attachments
+and raw sub-penny amounts covered by fictional tests. No client files used.
+
+Opening is inferred only from first running balance less signed movement.
+Manual confirmation remains mandatory. No history lookup or persistence yet.
+Next task 06, G05 history and commit. Suggest an adjacent accepted closing
+only for the same company and bank, including overdrafts. Hold conflicting
+balances, flag gaps and overlaps, retain provenance and reject stale changes,
+ensure reimports do not add duplicate rows. No posting or completeness claim.

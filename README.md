@@ -1,4 +1,4 @@
-# LedgerSense v3.1 | Day 4
+# LedgerSense v3.1 | Day 5
 
 ## Start from PowerShell
 
@@ -26,15 +26,15 @@ login invalidates the earlier session on its next operation.
 ## Verification and recovery
 
     .\.venv\Scripts\python.exe -m ledgersense --check --profile uk-gbp
-    .\.venv\Scripts\python.exe -m unittest tests.test_workspace tests.test_local tests.test_chart tests.test_statement
+    .\.venv\Scripts\python.exe -m unittest tests.test_workspace tests.test_local tests.test_chart tests.test_statement tests.test_reconcile
     .\.venv\Scripts\python.exe run_tests.py
 
 Restore the source checkpoint to a new directory only.
 
-    git clone .\LedgerSense-Day04.bundle ..\LedgerSense-Day02-Restored
+    git clone .\LedgerSense-Day05.bundle ..\LedgerSense-Day05-Restored
 
 For a fresh checkout use 64-bit Python 3.12 to run python -m venv .venv.
-Day 4 uses only the standard library. The bundle excludes the virtual environment,
+Then run .\.venv\Scripts\python -m pip install -r requirements.txt. The bundle excludes the virtual environment,
 user input files and all private data. It is a code backup only.
 
 Root docs and tasks are active. planning/v3.1 preserves the original plan.
@@ -62,11 +62,11 @@ The importer uses name rules and previously confirmed mappings in that company.
 These suggestions require accountant review. No transaction model runs here.
 
 
-## Bank statement CSV preview
+## Bank statement CSV and Excel preview
 
 Open a company and press T. B copies the blank CSV and E copies the fictional
 example into an existing local folder. Existing files are never overwritten.
-Add a bank first to use P. Pick the bank and enter the CSV path and inclusive
+Add a bank first to use P. Pick the bank and enter the CSV or XLSX path and inclusive
 period. For the example use 2027-01-01 through 2027-01-31. Review every page
 with Enter. Q stops the preview. The preview is read-only and unverified.
 
@@ -85,4 +85,25 @@ Per-file safeguards are 8 MiB, 50,000 transactions and 4,096 characters per
 record including line endings. Description and reference limits are 1,024 and
 256 characters. Amounts and directional totals must fit 9,223,372,036,854,775,807
 pence in magnitude. Up to 100 validation issues are reported. Structural errors
-can stop parsing earlier. Excel, reconciliation and saving imports are later tasks.
+can stop parsing earlier. Saving imports is scheduled for Day 6.
+
+
+## Verify balances
+
+In T, X saves the blank Excel file and D saves the fictional example.
+Use one visible Transactions sheet. Save descriptions and reference numbers
+as text. Use real date cells without times or ISO date strings. Use plain
+amounts. The fixed template excludes formulas, hidden rows, merged cells,
+external links, macros and extra worksheets. The XLSX size limit is 8 MiB
+compressed and 32 MiB expanded, with the same 50,000 transaction limit.
+
+P previews the rows without reconciliation. V checks balances in CSV or
+Excel. For practice choose fixtures\main-statement-example.xlsx and the
+January 2027 period. Check the suggested opening of 1000.00 against the bank
+statement, type YES or supply the actual amount, then enter 1890.00 for closing.
+An empty answer leaves the preview unverified. No preview saves transactions.
+
+The suggestion subtracts the first signed transaction from its running balance.
+When running balances are absent, enter both amounts manually. Check every
+suggestion against the original statement. Matching totals cannot prove that
+all transactions are present. Previous-month history is planned for Day 6.
