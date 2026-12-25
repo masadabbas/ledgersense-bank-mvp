@@ -1,4 +1,4 @@
-# LedgerSense v3.1 | Day 2
+# LedgerSense v3.1 | Day 3
 
 ## Start from PowerShell
 
@@ -26,16 +26,37 @@ login invalidates the earlier session on its next operation.
 ## Verification and recovery
 
     .\.venv\Scripts\python.exe -m ledgersense --check --profile uk-gbp
-    .\.venv\Scripts\python.exe -m unittest tests.test_workspace tests.test_local
+    .\.venv\Scripts\python.exe -m unittest tests.test_workspace tests.test_local tests.test_chart
     .\.venv\Scripts\python.exe run_tests.py
 
 Restore the source checkpoint to a new directory only.
 
-    git clone .\LedgerSense-Day02.bundle ..\LedgerSense-Day02-Restored
+    git clone .\LedgerSense-Day03.bundle ..\LedgerSense-Day02-Restored
 
 For a fresh checkout use 64-bit Python 3.12 to run python -m venv .venv.
-Day 2 uses only the standard library. The bundle excludes the virtual environment,
+Day 3 uses only the standard library. The bundle excludes the virtual environment,
 user input files and all private data. It is a code backup only.
 
 Root docs and tasks are active. planning/v3.1 preserves the original plan.
 historical/v2 is isolated and must never open v3 company data.
+
+
+## Chart of accounts
+
+1. Open a company, press C, then I. Enter fixtures\chart-example.csv for practice.
+   The importer accepts UTF-8 code,name CSV or a single plain XLSX worksheet
+   with code,name or CODE,DESCRIPTIONS headers. Use text cells for leading zeros.
+   Formula cells, merges and custom numeric formats are unsupported. Limit 4 MiB.
+2. Review each suggestion. Enter a displayed code to correct it. BANK is a
+   bank/cash asset eligible for linking. HOLD and HEADING stay unavailable.
+   Press Enter to finish and type YES to save. Any other response cancels.
+3. V lists saved heads. A adds a new head. E edits a previously unused,
+   unlinked head, including a held one. R archives a head and preserves its
+   history. Codes cannot be reused. Import adds new codes only.
+4. L links a company bank to a confirmed BANK head. The mapping is protected
+   once linked. P records local party roles and aliases, with an optional public
+   number. Replacing roles replaces the alias list as well. No online search.
+5. Q returns to the company. Recheck the selected company before each import.
+
+The importer uses name rules and previously confirmed mappings in that company.
+These suggestions require accountant review. No transaction model runs here.

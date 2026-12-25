@@ -119,3 +119,43 @@ Independent rerun with both local tests 3/3 passed, exit 0. No remaining QA bloc
 The UI is a console. Persistent real data was never opened. Local authentication
 does not encrypt files. No password reset, chart import, posting or model yet.
 No domain sign-off or production readiness implied.
+
+## 25 December 2026 | Task 03 | G03 passed
+
+Base main 361e1e5, checkpoint day03-complete in LedgerSense-Day03.bundle.
+Changed ledgersense/chart_input.py, taxonomy.py, chart_schema.py, chart.py,
+chart_menu.py, local.py, tests/test_chart.py, README.md and STATE.md.
+Windows 64-bit Python 3.12.10, SQLite 3.49.1. Standard library only.
+
+Chart import is a preview. Confirmation requires an explicit decision and
+the original context and revision. Duplicate request UUIDs with the same
+payload are idempotent. New company-local tables are created transactionally
+on first save, with chart schema version 1 and a separate mapping revision.
+No existing live database opened. Unlinked unused heads can be edited. History
+is retained after archival. Link eligibility is restricted to confirmed BANK
+heads. Public numbers never determine private roles. Opt-in pattern storage
+only, no automatic learning. Future posting must record head_usage within its
+transaction and recheck active, confirmed head IDs and chart revision.
+
+PowerShell checks from project root
+
+    .\.venv\Scripts\python -m unittest tests.test_chart
+    .\.venv\Scripts\python run_tests.py
+    .\.venv\Scripts\python -m ledgersense --check --profile uk-gbp
+    .\.venv\Scripts\python.exe -m ledgersense.local --temporary
+
+Initial focused test failed on missing chart module. Additional console and
+name-rule tests failed before implementation. Independent QA found cross-row
+cell references, phonetic text, bad XML encoding and conflicting public numbers.
+All four reproduced (3 failures and 1 error, exit 1). Fixes independently
+verified by two regression tests, exit 0. Final focused 12/12. Full 28 active
+and 53 historical passed, 0 failures, 0 skips. All four final commands exit 0.
+Windows manual run used synthetic CSV, linked Main to 1000, added 0010,
+changed HOLD to EXPENSE, archived that head and saw revision 3.
+
+Separate read-only local input preview of the supplied chart, no private rows
+stored in tests or checkpoint. 134 heads, 69 proposed types including 2 bank
+assets, 65 held. Coverage is not accuracy. No approval or persistent import.
+Only the supplied plain workbook layout and documented CSV are targeted.
+No statement parsing, posting, external lookup, trained model or domain sign-off.
+Next task 04, fixed statement template and CSV validation.

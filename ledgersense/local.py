@@ -8,6 +8,7 @@ import tempfile
 import warnings
 
 from .workspace import Workspace, WorkspaceError
+from .chart_menu import menu
 
 
 def secret(prompt):
@@ -62,7 +63,10 @@ def run(app):
                               f"{'Linked' if bank.linked_head else 'Awaiting chart link'}")
                     if not banks:
                         print("No bank accounts yet.")
-                    choice = input("B add bank, S switch company, L logout, Q quit > ").strip().lower()
+                    choice = input("B add bank, C chart, S switch company, L logout, Q quit > ").strip().lower()
+                    if choice == "c":
+                        menu(app, current)
+                        continue
                     if choice == "b":
                         app.create_bank(current, input("Bank alias: "))
                         continue
@@ -114,4 +118,5 @@ def main():
 
 if __name__ == "__main__":
     sys.exit(main())
+
 
