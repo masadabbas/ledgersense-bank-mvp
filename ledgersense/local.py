@@ -10,6 +10,7 @@ import warnings
 from .workspace import Workspace, WorkspaceError
 from .chart_menu import menu
 from .statement_menu import menu as statement_menu
+from .journal_menu import menu as journal_menu
 
 
 def secret(prompt):
@@ -64,7 +65,10 @@ def run(app):
                               f"{'Linked' if bank.linked_head else 'Awaiting chart link'}")
                     if not banks:
                         print("No bank accounts yet.")
-                    choice = input("B add bank, C chart, T statements, S switch company, L logout, Q quit > ").strip().lower()
+                    choice = input("B add bank, C chart, T statements, J journals, S switch company, L logout, Q quit > ").strip().lower()
+                    if choice == "j":
+                        journal_menu(app, current)
+                        continue
                     if choice == "t":
                         statement_menu(app, current)
                         continue

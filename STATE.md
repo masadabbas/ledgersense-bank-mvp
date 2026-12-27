@@ -268,3 +268,24 @@ closing is a suggestion only. Gaps are flagged. Existing-period conflicts
 are held, no overwrite or correction workflow. Save parsed evidence and
 digest, retain original files separately. No completeness or domain sign-off.
 Full MVP remains HOLD. Next task 07 G06 accounting kernel only.
+
+## 27 December 2026 | Task 07 G06 | day07-complete
+
+Base f9da6ae main via temporary Git metadata. README.md, STATE.md,
+ledgersense/journal.py, journal_menu.py, local.py and tests/test_journal.py.
+Windows Python 3.12.10 SQLite 3.49.1. Prior session verified before disconnect:
+
+    .\.venv\Scripts\python -m unittest tests.test_journal tests.test_chart tests.test_local
+    .\.venv\Scripts\python run_tests.py
+    .\.venv\Scripts\python -m ledgersense --check --profile uk-gbp
+    .\.venv\Scripts\python -m pip check
+    .\.venv\Scripts\python.exe -m ledgersense.local --temporary
+
+All exit 0. Focused 24, full 76 active + 53 historical, no failures/skips.
+Fictional console rejected 100.00 vs 99.99, accepted 100.00 both sides,
+locked through Jan 31, reversed Feb 1 and blocked second reversal. Tests
+initially failed before journal and menu modules. QA reproduced preview
+mutation, missing-chart lock and invalid preview errors. Fixed with snapshot
+and validation, independent rerun 3/3 passed. Manual approvals only, locks
+advance only, check history before fresh console commands. ACCA review deferred
+until first complete demo per owner. MVP HOLD. Next task 08 G07.

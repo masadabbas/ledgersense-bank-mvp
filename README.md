@@ -1,4 +1,4 @@
-# LedgerSense v3.1 | Day 6
+# LedgerSense v3.1 | Day 7
 
 ## Start from PowerShell
 
@@ -26,12 +26,12 @@ login invalidates the earlier session on its next operation.
 ## Verification and recovery
 
     .\.venv\Scripts\python.exe -m ledgersense --check --profile uk-gbp
-    .\.venv\Scripts\python.exe -m unittest tests.test_workspace tests.test_local tests.test_chart tests.test_statement tests.test_reconcile tests.test_imports
+    .\.venv\Scripts\python.exe -m unittest tests.test_workspace tests.test_local tests.test_chart tests.test_statement tests.test_reconcile tests.test_imports tests.test_journal
     .\.venv\Scripts\python.exe run_tests.py
 
 Restore the source checkpoint to a new directory only.
 
-    git clone .\LedgerSense-Day06.bundle ..\LedgerSense-Day06-Restored
+    git clone .\LedgerSense-Day07.bundle ..\LedgerSense-Day07-Restored
 
 For a fresh checkout use 64-bit Python 3.12 to run python -m venv .venv.
 Then run .\.venv\Scripts\python -m pip install -r requirements.txt. The bundle excludes the virtual environment,
@@ -124,4 +124,25 @@ all transactions are present.
    evidence links. Keep original files separately. Only their names, digests,
    statement metadata and parsed rows are stored.
 
-No ledger posting occurs. Practice mode still discards data on exit.
+Statement imports never post journals. Practice mode discards data on exit.
+
+## Manual journals
+
+In a temporary company, confirm the fictional chart first. Press J in the
+company menu. O creates an opening and A creates an adjustment. Enter the
+date and reason. Use an exact listed account code and fill only one side
+per line. Press Enter at the next code prompt to review the complete entry.
+Type POST to approve or press Enter to cancel. No attachment is required.
+
+For practice only, debit 1000 by GBP 100 and credit 3000 by GBP 100 using
+the example chart. The operator selects both heads. Never infer the other
+side from a bank statement alone. H shows event IDs, dates, UTC history,
+reasons and original account details. Check H before re-entering an
+interrupted command. Each newly entered journal has a new event ID.
+
+R takes the original UUID, date and reason. Review the inverse before
+typing POST. The original remains visible. A reversal can use the original
+account snapshot even after archival. L requires LOCK to close all dates
+up to and including the chosen day for the current company. Locks only
+advance. There is no unlock command. Corrections require an open date
+on or after the original. These are demo policies pending accountant review.
