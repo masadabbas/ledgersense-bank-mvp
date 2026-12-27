@@ -1,0 +1,1224 @@
+ordinal,customer,family,key,text,label,split
+709,d7ca7d5dc67b6e13,SHELL,SHELL,shell ipswich,fuel,train
+1468,98c3fb1c81a49991,OCTOPUS ENERGY,OCTOPUS_E,octopus energy elec,utilities,train
+1656,98c3fb1c81a49991,ASDA,ASDA_PFS,contactless asda petrol bristol,fuel,train
+1886,98c3fb1c81a49991,WESSEX WATER,WESSEX_WATER,wessex water dd,utilities,train
+2050,98c3fb1c81a49991,ASDA,ASDA_PFS,card payment to asda petrol bristol,fuel,train
+2304,98c3fb1c81a49991,ASDA,ASDA_PFS,asda petrol bristol,fuel,train
+4001,8e5e4d190df33560,TRANSLINK,TRANSLINK,translink belfast,public_transport,train
+4793,73a90d6cd76e7ed1,TFL,TFL_TRAVEL,tfl travel charge,public_transport,train
+4896,73a90d6cd76e7ed1,TFL,TFL_TRAVEL,contactless tfl travel charge,public_transport,train
+8888,38affa8675c40ab4,STAGECOACH,SUPERTRAM,stagecoach supertram,public_transport,test
+9295,38affa8675c40ab4,TALKTALK,TALKTALK,direct debit talktalk,utilities,test
+9331,38affa8675c40ab4,STAGECOACH,STAGECOACH,stagecoach sheffield,public_transport,test
+9739,d7877421f99e46af,GREATER ANGLIA,GREATER_ANGLIA,greater anglia,public_transport,train
+9959,d7877421f99e46af,GREATER ANGLIA,GREATER_ANGLIA,greater anglia norwich,public_transport,train
+10101,d7877421f99e46af,GREATER ANGLIA,GREATER_ANGLIA,card payment to greater anglia norwich gb,public_transport,train
+11092,e26f71d954274e6a,ASDA,ASDA_PFS,asda express petrol newport,fuel,train
+11511,e26f71d954274e6a,ASDA,ASDA_PFS,asda express petrol,fuel,train
+11584,e26f71d954274e6a,DWR CYMRU WELSH WATER,WELSH_WATER,direct debit dwr cymru welsh water,utilities,train
+12039,e26f71d954274e6a,DWR CYMRU WELSH WATER,WELSH_WATER,dwr cymru welsh water,utilities,train
+13084,ac6a38204c92cd47,ASDA,ASDA_PFS,asda pfs preston,fuel,train
+13458,ac6a38204c92cd47,UNITED UTILITIES,UNITED_UTILITIES,dd united utilities water,utilities,train
+13938,ac6a38204c92cd47,SHELL,SHELL,shell on may,fuel,train
+15921,fbba13fadd9b6b02,O2,O2,uk,utilities,test
+16079,fbba13fadd9b6b02,TEXACO,TEXACO,texaco gbr,fuel,test
+16496,fbba13fadd9b6b02,TEXACO,TEXACO,texaco,fuel,test
+19117,7eadf6d77f7cb431,VODAFONE,VODAFONE_BB,vodafone broadband,utilities,train
+21002,2d4a83b58ed020a1,FIRSTGROUP,FIRST_BUS,pos firstbus app,public_transport,train
+21754,cf0eb5e7a51ee42e,TFL,TFL_TRAVEL,tfl travel ch on jan,public_transport,train
+22144,cf0eb5e7a51ee42e,TFL,TFL_TRAVEL,tfl travel ch,public_transport,train
+22244,cf0eb5e7a51ee42e,TFL,TFL_TRAVEL,tfl travel ch on may,public_transport,train
+22710,cf0eb5e7a51ee42e,TFL,TFL_TRAVEL,tfl gov uk cp,public_transport,train
+22828,cf0eb5e7a51ee42e,TFL,TFL_TRAVEL,tfl gov uk cp gb,public_transport,train
+23638,cf0eb5e7a51ee42e,TFL,TFL_TRAVEL,card payment to tfl travel ch,public_transport,train
+23644,cf0eb5e7a51ee42e,THAMES WATER,THAMES_WATER,thames water dd,utilities,train
+24845,05c0ccaddd30892a,ASDA,ASDA_PFS,asda express petrol hereford,fuel,train
+25094,05c0ccaddd30892a,SHELL,SHELL,shell,fuel,train
+25383,05c0ccaddd30892a,FIRSTGROUP,FIRST_BUS,firstbus app herefo on sep,public_transport,train
+25855,57453007bcc7a112,SOUTH STAFFS WATER,SOUTH_STAFFS_WATER,south staffs water,utilities,validation
+26597,57453007bcc7a112,BT,BT,bt group plc,utilities,validation
+27169,57453007bcc7a112,SOUTH STAFFS WATER,SOUTH_STAFFS_WATER,direct debit south staffs water,utilities,validation
+27530,57453007bcc7a112,ESSO,ESSO,contactless esso coventry service stn on sep,fuel,validation
+27706,6f967ac077a20b46,YORKSHIRE WATER,YORKSHIRE_WATER,yorkshire water dd,utilities,train
+28118,6f967ac077a20b46,YORKSHIRE WATER,YORKSHIRE_WATER,dd yorkshire water dd,utilities,train
+29577,b94d08b712318f7b,ARRIVA,ARRIVA,arriva,public_transport,test
+29752,b94d08b712318f7b,O2,O2,dd uk,utilities,test
+30311,033edeb611107bcf,TRANSLINK,TRANSLINK,vis translink metro,public_transport,train
+30891,033edeb611107bcf,CIRCLE K,CIRCLE_K,circle k belfast,fuel,train
+33142,73867f58291f388f,VODAFONE,VOXI,voxi,utilities,train
+33617,73867f58291f388f,TRANSLINK,TRANSLINK,vis translink belfast,public_transport,train
+33876,165bffe5ca88d506,TESCO,TESCO_MOBILE,tesco mobile,utilities,validation
+36184,a379a9182cb0eab3,E.ON NEXT,EON_P,e on next energy pay,utilities,train
+36863,a379a9182cb0eab3,E.ON NEXT,EON_P,e on next energy payg elec,utilities,train
+37035,a379a9182cb0eab3,E.ON NEXT,EON_Q,paypoint eon next gas,utilities,train
+37082,a379a9182cb0eab3,E.ON NEXT,EON_Q,card payment to paypoint eon next gas,utilities,train
+37605,140919cdefc2a306,BT,EE,ee,utilities,validation
+38818,140919cdefc2a306,CARDIFF BUS,CARDIFF_BUS,cardiff bus swansea gb,public_transport,validation
+39212,94c330856eeafb99,SHELL,SHELL,shell aberdeen,fuel,train
+39558,94c330856eeafb99,ASDA,ASDA_PFS,asda pfs on jul,fuel,train
+39570,94c330856eeafb99,ASDA,ASDA_PFS,asda pfs aberdeen,fuel,train
+39749,94c330856eeafb99,ASDA,ASDA_PFS,asda express petrol gbr,fuel,train
+40933,4f9c88c2c7089213,TESCO,TESCO_PFS,contactless tesco pfs chester,fuel,validation
+42028,5b69f160de8f764b,BP,BP,bp stockport,fuel,train
+42239,5b69f160de8f764b,BP,BP,bp connect,fuel,train
+43033,89aa034621fcc336,O2,VIRGIN_MEDIA,virgin media,utilities,test
+43994,3282eccd210ffb9a,TFL,TFL_TRAVEL,tfl travel charge gb,public_transport,train
+44034,3282eccd210ffb9a,TRAINLINE,TRAINLINE,trainline on oct,public_transport,train
+44236,3282eccd210ffb9a,TFL,TFL_TRAVEL,tfl gov uk cp ddncff,public_transport,train
+44285,3282eccd210ffb9a,OCTOPUS ENERGY,OCTOPUS_E,octopus energy ltd electric a c,utilities,train
+44340,3282eccd210ffb9a,OCTOPUS ENERGY,OCTOPUS_G,octopus energy gas,utilities,train
+44749,3282eccd210ffb9a,TFL,TFL_TRAVEL,contactless tfl gov uk cp on jan,public_transport,train
+44771,3282eccd210ffb9a,TFL,TFL_TRAVEL,tfl travel charge gbr,public_transport,train
+45210,3282eccd210ffb9a,THAMES WATER,THAMES_WATER,direct debit thames water,utilities,train
+45241,3282eccd210ffb9a,TFL,TFL_CYCLE,santander cycles,public_transport,train
+45384,3282eccd210ffb9a,OCTOPUS ENERGY,OCTOPUS_E,octopus energy ltd el,utilities,train
+45562,3282eccd210ffb9a,TRAINLINE,TRAINLINE,trainline,public_transport,train
+45595,3282eccd210ffb9a,TFL,TFL_TRAVEL,vis tfl travel charge gbr,public_transport,train
+45904,3282eccd210ffb9a,TFL,TFL_TRAVEL,card payment to tfl gov uk cp on jan,public_transport,train
+46386,3282eccd210ffb9a,TFL,TFL_TRAVEL,tfl travel charge on nov,public_transport,train
+46543,3282eccd210ffb9a,TFL,TFL_TRAVEL,pos tfl travel charge,public_transport,train
+46778,3282eccd210ffb9a,TRAINLINE,TRAINLINE,card payment to trainline com,public_transport,train
+47436,c3f9acf67df9fdc2,TRANSLINK,TRANSLINK,contactless translink belfast,public_transport,train
+47441,c3f9acf67df9fdc2,TRANSLINK,TRANSLINK,contactless translink metro,public_transport,train
+47728,9de238a53dffa59c,THAMES WATER,THAMES_WATER,thames water utilities,utilities,train
+47937,9de238a53dffa59c,GULF,GULF,gulf twickenham,fuel,train
+48027,9de238a53dffa59c,ASDA,ASDA_PFS,asda petrol twickenham,fuel,train
+48824,9de238a53dffa59c,E.ON NEXT,EON_G,e on next gas dd,utilities,train
+49335,9de238a53dffa59c,TRAINLINE,TRAINLINE,trainline com,public_transport,train
+50294,197ad533dc3fb451,WEST MIDLANDS METRO,WM_METRO,nx west midlands wolve gbr,public_transport,validation
+51082,46f45d1887665fbe,VODAFONE,VODAFONE,vodafone uk,utilities,train
+51296,46f45d1887665fbe,OCTOPUS ENERGY,OCTOPUS_D,octopus energy ltd,utilities,train
+51414,46f45d1887665fbe,VODAFONE,VODAFONE,direct debit vodafone uk,utilities,train
+51522,37b15748216d4d15,SHELL,SHELL,shell lancaster,fuel,train
+51707,37b15748216d4d15,SHELL,SHELL,shell lancaster gb,fuel,train
+52513,467a60c7929bba8f,VODAFONE,THREE,three,utilities,train
+53016,467a60c7929bba8f,E.ON NEXT,EON_E,e on next elec,utilities,train
+53046,467a60c7929bba8f,E.ON NEXT,EON_G,direct debit e on next energy gas,utilities,train
+53326,467a60c7929bba8f,E.ON NEXT,EON_G,e on next energy gas,utilities,train
+53643,467a60c7929bba8f,UNITED UTILITIES,UNITED_UTILITIES,direct debit united utilities water,utilities,train
+53946,467a60c7929bba8f,UNITED UTILITIES,UNITED_UTILITIES,united utilities water,utilities,train
+54962,98dd183f07b396d3,BT,BT,bt,utilities,validation
+55022,01fab0cad64e780d,TRAINLINE,TRAINLINE,www thetrainline com london,public_transport,train
+55075,01fab0cad64e780d,TFL,TFL_TRAVEL,tfl travel ch zhrfqg,public_transport,train
+55120,01fab0cad64e780d,TFL,TFL_TRAVEL,tfl gov uk cp gbr,public_transport,train
+55808,01fab0cad64e780d,TFL,TFL_TRAVEL,tfl travel ch krkblbw,public_transport,train
+56701,01fab0cad64e780d,TFL,TFL_TRAVEL,card payment to tfl gov uk cp,public_transport,train
+56965,01fab0cad64e780d,TRAINLINE,TRAINLINE,trainline com londo,public_transport,train
+57220,01fab0cad64e780d,TFL,TFL_TRAVEL,vis tfl gov uk cp,public_transport,train
+57707,b6d069442d9c6034,SES WATER,SES_WATER,ses water,utilities,train
+58580,3b1413e897e4f983,SHELL,SHELL,shell london,fuel,train
+58590,3b1413e897e4f983,SHELL,SHELL,card payment to shell london on dec,fuel,train
+58771,3b1413e897e4f983,TFL,TFL_TRAVEL,tfl travel ch kpckgvr,public_transport,train
+59355,3b1413e897e4f983,TFL,TFL_CYCLE,pos tfl cycle hire,public_transport,train
+59533,3b1413e897e4f983,SHELL,SHELL,card payment to shell london,fuel,train
+59646,3b1413e897e4f983,TFL,TFL_CYCLE,tfl cycle hire,public_transport,train
+59943,3b1413e897e4f983,TRAINLINE,TRAINLINE,www thetrainline com,public_transport,train
+61484,5d86057c60d039b4,SCOTTS,SCOTTS_FUELS,scotts fuels gbr,utilities,train
+61670,d43fb89689aad7d5,ESSO,ESSO,esso croydon service stn on apr,fuel,validation
+61776,d43fb89689aad7d5,BRITISH GAS,BRITISH_GAS_D,british gas dd,utilities,validation
+61848,d43fb89689aad7d5,ESSO,ESSO,esso croydon service stn,fuel,validation
+63430,a2f25486a534c7c2,STAGECOACH,STAGECOACH,stagecoach kirkcaldy,public_transport,test
+64330,a2f25486a534c7c2,ARRIVA,ARRIVA,arriva gbr,public_transport,test
+64880,8a7d8914ad2965d5,TFL,TFL_TRAVEL,tfl travel charge zhhtat,public_transport,train
+65309,8a7d8914ad2965d5,TFL,TFL_TRAVEL,tfl travel charge mqy,public_transport,train
+66241,8a7d8914ad2965d5,TFL,TFL_TRAVEL,tfl travel ch gbr,public_transport,train
+66939,876e1ca46ebc1e41,ANGLIAN WATER,ANGLIAN_WATER,anglian water,utilities,validation
+68094,d616368e63841aea,FIRSTGROUP,FIRST_BUS,firstbus app,public_transport,train
+68554,30fa1dd41d7fa8d9,SHELL,SHELL,contactless shell,fuel,train
+68638,30fa1dd41d7fa8d9,OCTOPUS ENERGY,OCTOPUS_E,octopus energy elec dd,utilities,train
+68682,30fa1dd41d7fa8d9,YORKSHIRE WATER,YORKSHIRE_WATER,direct debit yorkshire water,utilities,train
+68805,30fa1dd41d7fa8d9,BP,BP,bp connect hull,fuel,train
+69269,30fa1dd41d7fa8d9,OCTOPUS ENERGY,OCTOPUS_G,octopus energy ltd gas a c,utilities,train
+70268,dc04065e2a720ea0,UNITED UTILITIES,UNITED_UTILITIES,united utilities dd,utilities,train
+70529,dc04065e2a720ea0,SHELL,SHELL,shell liverpool,fuel,train
+70826,dc04065e2a720ea0,UNITED UTILITIES,UNITED_UTILITIES,united utilities d,utilities,train
+71088,dc04065e2a720ea0,BP,BP,bp connect liverpool on sep,fuel,train
+71735,95d15c6c9b8978f4,BT,EE_BB,direct debit ee broadband,utilities,validation
+71790,95d15c6c9b8978f4,BT,EE_BB,dd ee broadband,utilities,validation
+71951,95d15c6c9b8978f4,BT,EE_BB,ee broadband,utilities,validation
+73200,619705f799b6301f,SOUTHERN WATER,SOUTHERN_WATER,southern water dd,utilities,train
+73379,619705f799b6301f,EDF ENERGY,EDF_E,edf energy customers,utilities,train
+73864,619705f799b6301f,SAINSBURYS,SAINSBURYS_PFS,sainsburys petrol,fuel,train
+76055,302eaa8f0030acaf,ARRIVA,CROSSCOUNTRY,crosscountry trains vcjrud,public_transport,test
+77061,ab98171d0e883385,TESCO,TESCO_PFS,tesco petrol tonbridge,fuel,validation
+77078,ab98171d0e883385,TESCO,TESCO_PFS,pos tesco pfs tonb,fuel,validation
+77104,ab98171d0e883385,TESCO,TESCO_PFS,tesco petrol tonbridg,fuel,validation
+77559,ab98171d0e883385,GRIDSERVE,GRIDSERVE,gridserve tonbridge,utilities,validation
+78642,3c99cc747bf6831b,E.ON NEXT,EON_Q,paypoint e on next energy gas,utilities,train
+81291,d9dc7883358e5f3b,APPLEGREEN,APPLEGREEN,applegreen birmingham,fuel,test
+81589,d9dc7883358e5f3b,SO ENERGY,SO_ENERGY_D,so energy dual fuel,utilities,test
+82021,9df43fc70a39b8bc,SO ENERGY,SO_ENERGY_D,so energy,utilities,test
+82238,9df43fc70a39b8bc,SO ENERGY,SO_ENERGY_D,direct debit so energy,utilities,test
+83687,d8dcf77e5f0c7f8d,ESSO,ESSO,esso leeds,fuel,validation
+83986,d8dcf77e5f0c7f8d,ESSO,ESSO,pos esso leeds,fuel,validation
+84639,742aef615dfbb0f6,BRITISH GAS,BRITISH_GAS_Q,british gas gas topup,utilities,validation
+85132,742aef615dfbb0f6,NATIONAL EXPRESS,NATIONAL_EXPRESS,natexpress,public_transport,validation
+86024,742aef615dfbb0f6,BRITISH GAS,BRITISH_GAS_Q,british gas gas topup hx,utilities,validation
+86519,742aef615dfbb0f6,BRITISH GAS,BRITISH_GAS_P,british gas elec topup,utilities,validation
+88877,9decf6bf2dfc1ddb,EDF ENERGY,EDF_E,edf energy customers electricity,utilities,train
+90404,9decf6bf2dfc1ddb,EDF ENERGY,EDF_E,direct debit edf energy customers electricity,utilities,train
+91209,ebc71e601b0dffc7,ARRIVA,ARRIVA,arriva bus app southampton,public_transport,test
+91854,ebc71e601b0dffc7,ARRIVA,ARRIVA,arriva southampton,public_transport,test
+93521,e84eb50086e8444c,TESCO,TESCO_PFS,tesco pfs peterborough gb,fuel,validation
+93807,e84eb50086e8444c,TESCO,TESCO_PFS,tesco petrol,fuel,validation
+94783,67db317712a227e5,UTILITA ENERGY,UTILITA_P,paypoint utilita ele,utilities,train
+94931,67db317712a227e5,TRAINLINE,TRAINLINE,contactless www thetrainline com lon on jul,public_transport,train
+94953,67db317712a227e5,UTILITA ENERGY,UTILITA_P,vis paypoint utilita elec,utilities,train
+95190,67db317712a227e5,TRAINLINE,TRAINLINE,card payment to www thetrainline com london,public_transport,train
+95826,67db317712a227e5,UTILITA ENERGY,UTILITA_Q,utilita gas topup,utilities,train
+96127,67db317712a227e5,TRAINLINE,TRAINLINE,vis www thetrainline com london,public_transport,train
+96259,67db317712a227e5,UTILITA ENERGY,UTILITA_P,utilita energy elec to,utilities,train
+96438,67db317712a227e5,TFL,TFL_TRAVEL,pos tfl gov uk cp,public_transport,train
+97047,67db317712a227e5,UTILITA ENERGY,UTILITA_P,paypoint utilita elec,utilities,train
+97617,0a3933bbc4a9afca,BT,BT,bt broadband,utilities,validation
+97737,0a3933bbc4a9afca,NATIONAL EXPRESS,NATIONAL_EXPRESS,pos national express,public_transport,validation
+97771,0a3933bbc4a9afca,GOVIA,SOUTHERN_RAIL,southern rail rochester,public_transport,validation
+99075,05921b64c54c5936,THAMES WATER,THAMES_WATER,thames water,utilities,train
+99097,05921b64c54c5936,SAINSBURYS,SAINSBURYS_PFS,sainsburys petrol bromley,fuel,train
+100486,05921b64c54c5936,TFL,TFL_TRAVEL,tfl travel ch gb,public_transport,train
+101699,d39898d3e213ae79,FIRSTGROUP,FIRST_BUS,contactless firstbus app stoke,public_transport,train
+102345,d39898d3e213ae79,FIRSTGROUP,AVANTI,avanti west coast gbr,public_transport,train
+102398,d39898d3e213ae79,TRAINLINE,TRAINLINE,www thetrainline com jvuj gbr,public_transport,train
+103879,d3ce673f53c20d38,STAGECOACH,STAGECOACH,stagecoach bus perth,public_transport,test
+105150,b1ea60f018822c3d,TFL,TFL_CYCLE,vis tfl cycle hire,public_transport,train
+105429,b1ea60f018822c3d,TFL,TFL_TRAVEL,tfl gov uk cp on dec,public_transport,train
+105707,b1ea60f018822c3d,TFL,TFL_TRAVEL,tfl gov uk c,public_transport,train
+105806,b1ea60f018822c3d,THAMES WATER,THAMES_WATER,direct debit thames water dd,utilities,train
+105902,b1ea60f018822c3d,TFL,TFL_CYCLE,contactless tfl cycle hire,public_transport,train
+106817,76fce5713e357360,GULF,GULF,pos gulf service stn,fuel,train
+107459,76fce5713e357360,GULF,GULF,gulf service stn,fuel,train
+110011,98a38563612c571d,GO AHEAD,GO_AHEAD,go ahead bus milton keynes,public_transport,train
+110640,98a38563612c571d,SAINSBURYS,SAINSBURYS_PFS,contactless sainsburys pfs milton keynes,fuel,train
+111958,cfc62f0afd109d5c,MOTOR FUEL GROUP,MFG,mfg,fuel,train
+114696,cd0b4ba48ea74541,STAGECOACH,STAGECOACH,card payment to stagecoach bus,public_transport,test
+115334,a30d817c6950ade0,ANGLIAN WATER,ANGLIAN_WATER,anglian water dd,utilities,validation
+115483,a30d817c6950ade0,ESSO,ESSO,esso colchester,fuel,validation
+116320,a30d817c6950ade0,ESSO,ESSO,essocolchester,fuel,validation
+116672,d1750f4c02cb7f54,TFL,TFL_TRAVEL,tfl travel charge on mar,public_transport,train
+122116,0374d8515196c58c,THAMES WATER,THAMES_WATER,direct debit thames water utilities,utilities,train
+122120,0374d8515196c58c,TFL,TFL_TRAVEL,contactless tfl travel ch,public_transport,train
+122228,0374d8515196c58c,TFL,TFL_TRAVEL,pos tfl travel ch,public_transport,train
+122344,0374d8515196c58c,TRAINLINE,TRAINLINE,trainline twickenham,public_transport,train
+122347,0374d8515196c58c,THAMES WATER,THAMES_WATER,dd thames water utili,utilities,train
+122630,0374d8515196c58c,TFL,TFL_TRAVEL,tfl gv uk cp,public_transport,train
+123026,0374d8515196c58c,TFL,TFL_TRAVEL,tfl travel charge kn,public_transport,train
+123173,0374d8515196c58c,TFL,TFL_TRAVEL,tfl travel charge hbxmcg,public_transport,train
+123366,0374d8515196c58c,E.ON NEXT,EON_D,e on next energy,utilities,train
+123482,0374d8515196c58c,TFL,TFL_TRAVEL,vis tfl travel ch,public_transport,train
+123503,0374d8515196c58c,THAMES WATER,THAMES_WATER,direct debit thames water utiliti,utilities,train
+124100,0374d8515196c58c,TRAINLINE,TRAINLINE,trainline com on jul,public_transport,train
+124250,0374d8515196c58c,TFL,TFL_TRAVEL,tfl travel ch pqyevn,public_transport,train
+124574,12f84ac5b2d4eb2f,WEST MIDLANDS METRO,WM_METRO,contactless nx west midlands,public_transport,validation
+126396,aaa1c77026a14e59,TESCO,TESCO_PFS,tesco petrol doncaste,fuel,validation
+126461,aaa1c77026a14e59,TESCO,TESCO_PFS,tesco pfs donca,fuel,validation
+126883,aaa1c77026a14e59,TESCO,TESCO_PFS,tesco pfs,fuel,validation
+127132,aaa1c77026a14e59,GIFFGAFF,GIFFGAFF,direct debit giffgaff,utilities,validation
+127258,aaa1c77026a14e59,GIFFGAFF,GIFFGAFF,giffgaff,utilities,validation
+127325,aaa1c77026a14e59,TESCO,TESCO_PFS,tesco pfs doncaster gb,fuel,validation
+127501,aaa1c77026a14e59,NATIONAL EXPRESS,NATIONAL_EXPRESS,contactless national express gbr,public_transport,validation
+128711,37bf61811994c191,LNER,LNER,lner co uk,public_transport,test
+130209,37bf61811994c191,O2,O2,direct debit uk,utilities,test
+130345,12b9fdf546f07794,TRAINLINE,TRAINLINE,trainline com coventry,public_transport,train
+132251,c99452701c41d27d,OCTOPUS ENERGY,OCTOPUS_D,octopus energy ltd dd,utilities,train
+133371,225e79057de37162,ESSO,ESSO,esso walsall,fuel,validation
+133403,225e79057de37162,ESSO,ESSO,pos esso walsall service stn,fuel,validation
+133607,225e79057de37162,ESSO,ESSO,card payment to esso walsall gb,fuel,validation
+134002,225e79057de37162,ESSO,ESSO,esso walsall service,fuel,validation
+134569,2f337742c5b115e2,FIRSTGROUP,FIRST_BUS,firstbus app bath,public_transport,train
+135194,07cfcb12d9a27be9,TFL,TFL_TRAVEL,contactless tfl gov uk cp,public_transport,train
+135368,07cfcb12d9a27be9,OCTOPUS ENERGY,OCTOPUS_D,dd octopus energy ltd,utilities,train
+135709,07cfcb12d9a27be9,TFL,TFL_TRAVEL,tfl gov uk cp on mar,public_transport,train
+136244,07cfcb12d9a27be9,TFL,TFL_TRAVEL,vis tfl gov uk cp wnwvl,public_transport,train
+136307,07cfcb12d9a27be9,TRAINLINE,TRAINLINE,contactless www thetrainline com london,public_transport,train
+136829,07cfcb12d9a27be9,TRAINLINE,TRAINLINE,www thetrainline co,public_transport,train
+137655,9b5c1930b8aa9780,SHELL,SHELL_ENERGY_D,shell energy,utilities,train
+137796,9b5c1930b8aa9780,VODAFONE,SMARTY,smarty,utilities,train
+138636,9b5c1930b8aa9780,SAINSBURYS,SAINSBURYS_PFS,sainsburys pfs,fuel,train
+139261,0935894c96de72b8,UNITED UTILITIES,UNITED_UTILITIES,dd united utilities water dd,utilities,train
+139431,0935894c96de72b8,TRAINLINE,TRAINLINE,trainline com chester,public_transport,train
+139795,90554204f04cc7d6,O2,VIRGIN_MEDIA,virgin media pymts,utilities,test
+139817,90554204f04cc7d6,MORRISONS,MORRISONS_PFS,wm morrison pfs,fuel,test
+139996,90554204f04cc7d6,STAGECOACH,SUPERTRAM,stagecoach supertram york,public_transport,test
+141269,90554204f04cc7d6,MORRISONS,MORRISONS_PFS,wm morrison pfs york,fuel,test
+142322,dfd52e3606883d0c,DWR CYMRU WELSH WATER,WELSH_WATER,dwr cymru welsh wa,utilities,train
+143056,56c888be7f98b933,OVO ENERGY,OVO_E,ovo energy electric a c,utilities,test
+143827,56c888be7f98b933,OVO ENERGY,OVO_E,direct debit ovo energy electric a c,utilities,test
+144244,e6a1c64981c69c23,OCTOPUS ENERGY,OCTOPUS_D,direct debit octopus energy dd,utilities,train
+144361,e6a1c64981c69c23,OCTOPUS ENERGY,OCTOPUS_D,octopus energy dd,utilities,train
+144384,e6a1c64981c69c23,FIRSTGROUP,FIRST_BUS,firstbus app peterbo,public_transport,train
+144465,e6a1c64981c69c23,SHELL,SHELL,contactless shell peterborough,fuel,train
+144936,e6a1c64981c69c23,FIRSTGROUP,FIRST_BUS,contactless first bus,public_transport,train
+145665,8bcc14773aa90660,EDF ENERGY,EDF_E,edf energy customers electric a c,utilities,train
+145719,8bcc14773aa90660,THAMES WATER,THAMES_WATER,dd thmes water dd,utilities,train
+145894,8bcc14773aa90660,EDF ENERGY,EDF_G,dd edf energy gas a c,utilities,train
+146649,8bcc14773aa90660,EDF ENERGY,EDF_G,edf energy gas a c,utilities,train
+148534,9420fd7fae82cad6,TFGM,METROLINK,metrolink lancaster,public_transport,train
+148767,9420fd7fae82cad6,TFGM,METROLINK,tfgm metrolink,public_transport,train
+150841,b38cb4ba9cb69875,TRAINLINE,TRAINLINE,card payment to www thetrainline com wolverhampton,public_transport,train
+151951,ee798046d126ff4e,O2,O2,telefonica uk,utilities,test
+152201,ee798046d126ff4e,STAGECOACH,STAGECOACH,stagecoach bus pais,public_transport,test
+152583,ee798046d126ff4e,APPLEGREEN,APPLEGREEN,pos applegreen gb,fuel,test
+152641,ee798046d126ff4e,APPLEGREEN,APPLEGREEN,applegreen,fuel,test
+152657,ee798046d126ff4e,SCOTRAIL,SCOTRAIL,scotrail,public_transport,test
+155951,fd05db34b47ad51c,MOTOR FUEL GROUP,MFG,motor fuel group,fuel,train
+156466,fd05db34b47ad51c,SHELL,SHELL,shell derby,fuel,train
+156533,fd05db34b47ad51c,JET,JET,jet petrol derby,fuel,train
+157678,fd05db34b47ad51c,JET,JET,pos jet petrol derby gb,fuel,train
+158613,604d783fd56c8a29,TFL,TFL_TRAVEL,tfl travel charge on apr,public_transport,train
+160449,7d3aa778fff00dd2,FIRSTGROUP,FIRST_BUS,first bus oxford,public_transport,train
+161746,5eb9bb404a49b97b,SKY,SKY,sky uk limited,utilities,test
+162657,cbdcd3875e09752c,TFL,TFL_TRAVEL,tfl travel ch ngwsc,public_transport,train
+163045,cbdcd3875e09752c,E.ON NEXT,EON_E,e on next electricity,utilities,train
+163098,cbdcd3875e09752c,E.ON NEXT,EON_E,dd e on next electricity,utilities,train
+163202,cbdcd3875e09752c,SOUTHEASTERN,SOUTHEASTERN,southeatern,public_transport,train
+163282,cbdcd3875e09752c,SAINSBURYS,SAINSBURYS_PFS,pos sainsburys pfs,fuel,train
+165056,3c0ab1c37b22be87,SPT,SPT_SUBWAY,spt subway,public_transport,train
+165417,3c0ab1c37b22be87,OCTOPUS ENERGY,OCTOPUS_G,octopus energy ltd gas,utilities,train
+165857,f705ed140f9818ee,CURRYS,ID_MOBILE,id mobile,utilities,train
+165861,f705ed140f9818ee,OCTOPUS ENERGY,OCTOPUS_D,octopus energy,utilities,train
+166458,f705ed140f9818ee,SHELL,SHELL,shell paisley,fuel,train
+167100,f705ed140f9818ee,SHELL,SHELL,contactless shell paisley on jan,fuel,train
+167379,4e5eb391025a0881,BT,EE,ee limited,utilities,validation
+167754,4e5eb391025a0881,ESSO,ESSO,esso,fuel,validation
+168164,4e5eb391025a0881,ESSO,ESSO,esso kirkcaldy service,fuel,validation
+175330,d63598fa40588e9a,STAGECOACH,STAGECOACH,stagecoach southampton,public_transport,test
+175446,d63598fa40588e9a,STAGECOACH,STAGECOACH,stagecoach bus,public_transport,test
+175916,9a7b5974e9d5563d,UTILITA ENERGY,UTILITA_Q,paypoint utilita energy gas,utilities,train
+176038,9a7b5974e9d5563d,OCTOPUS ENERGY,OCTOPUS_P,paypoint octopus ene,utilities,train
+176300,9a7b5974e9d5563d,FIRSTGROUP,FIRST_BUS,first bus,public_transport,train
+176471,9a7b5974e9d5563d,OCTOPUS ENERGY,OCTOPUS_P,paypoint octopus energ,utilities,train
+176796,9a7b5974e9d5563d,DWR CYMRU WELSH WATER,WELSH_WATER,welsh water,utilities,train
+176954,9a7b5974e9d5563d,TRANSPORT FOR WALES,TFW,tfw rail axpeuh,public_transport,train
+177055,7017d4b9cbf67516,TRAINLINE,TRAINLINE,card payment to www thetrainline com,public_transport,train
+177410,7017d4b9cbf67516,FIRSTGROUP,FIRST_BUS,vis first bus gbr,public_transport,train
+178241,343b435f8b444156,TFGM,METROLINK,metrolink gb,public_transport,train
+180617,c969a27be79a116a,VODAFONE,VODAFONE,vodafone ltd,utilities,train
+181202,ab4e7041dc90f30b,OCTOPUS ENERGY,OCTOPUS_Q,octopus energy ltd payg gas,utilities,train
+181494,ab4e7041dc90f30b,CURRYS,ID_MOBILE,dd id mobile,utilities,train
+181650,ab4e7041dc90f30b,OCTOPUS ENERGY,OCTOPUS_Q,octopus energy gas topup,utilities,train
+181721,ab4e7041dc90f30b,OCTOPUS ENERGY,OCTOPUS_Q,octopus energy ltd p gbr,utilities,train
+181927,ab4e7041dc90f30b,OCTOPUS ENERGY,OCTOPUS_P,octopus energy payg elec,utilities,train
+181966,ab4e7041dc90f30b,OCTOPUS ENERGY,OCTOPUS_P,octopus energy ltd elec topup gbr,utilities,train
+182013,ab4e7041dc90f30b,OCTOPUS ENERGY,OCTOPUS_Q,pos octopus energy ltd payg gas,utilities,train
+182113,ab4e7041dc90f30b,OCTOPUS ENERGY,OCTOPUS_Q,paypoint octopus energy gas,utilities,train
+182481,ab4e7041dc90f30b,OCTOPUS ENERGY,OCTOPUS_Q,pos octopus energy ltd p,utilities,train
+182606,ab4e7041dc90f30b,OCTOPUS ENERGY,OCTOPUS_P,pos octopus energy payg elec,utilities,train
+185811,eb9902813f4fdc09,FIRSTGROUP,FIRST_BUS,firstbus app birmingham,public_transport,train
+187083,294e8077fa03c37a,E.ON NEXT,EON_D,eon next,utilities,train
+187891,294e8077fa03c37a,YORKSHIRE WATER,YORKSHIRE_WATER,yorkshire water,utilities,train
+188057,294e8077fa03c37a,BP,BP,bp,fuel,train
+188541,c1e48741382f1b79,ASDA,ASDA_PFS,asda petrol bristol on jun,fuel,train
+189031,c1e48741382f1b79,ASDA,ASDA_PFS,asda petrol gbr,fuel,train
+189118,c1e48741382f1b79,ASDA,ASDA_PFS,asda petrol bristol gbr,fuel,train
+190581,0bbc71092a122b07,TESCO,TESCO_PFS,card payment to tesco petrol birmingham,fuel,validation
+191753,0a1fc01b5037132d,LNER,LNER,lner,public_transport,test
+191962,0a1fc01b5037132d,NORTHERN,NORTHERN,northern rail,public_transport,test
+192038,0a1fc01b5037132d,STAGECOACH,SUPERTRAM,stagecoach supertra,public_transport,test
+192819,eefc8c17be46b70c,SO ENERGY,SO_ENERGY_E,so energy electric a,utilities,test
+193080,eefc8c17be46b70c,SO ENERGY,SO_ENERGY_E,so energy electric a c,utilities,test
+194761,afc4caff87bb761b,BP,BP,bp connect kilmarnock,fuel,train
+194970,c98f5631c8e31509,BP,BP,contactless bp worcester on jul,fuel,train
+195693,c98f5631c8e31509,GULF,GULF,gulf worcester,fuel,train
+197488,8cba40448f7bf87e,ASDA,ASDA_PFS,asda express petol gbr,fuel,train
+198288,bca15f7df150aba2,BT,BT,bt group plc broad,utilities,validation
+198776,bca15f7df150aba2,BT,BT,direct debit bt group plc broadband,utilities,validation
+198854,bca15f7df150aba2,TESCO,TESCO_PFS,contactless tesco pfs swansea,fuel,validation
+199056,bca15f7df150aba2,BT,BT,bt group plc broadband,utilities,validation
+199073,bca15f7df150aba2,TESCO,TESCO_PFS,tesco petrol swansea,fuel,validation
+199368,bca15f7df150aba2,TESCO,TESCO_PFS,tesco petrol swanse,fuel,validation
+200052,5999a46bf8e502d1,GO AHEAD,GO_AHEAD,go ahead bus,public_transport,train
+200282,5999a46bf8e502d1,TRAINLINE,TRAINLINE,vis trainline com,public_transport,train
+202473,9a81ab80875a5da3,ASDA,ASDA_PFS,asda petrol lincol gbr,fuel,train
+203020,9a81ab80875a5da3,JET,JET,vis jet petrol lincoln,fuel,train
+203130,9a81ab80875a5da3,ASDA,ASDA_PFS,asda petrol lincoln,fuel,train
+204395,9f22738b4e2ec46f,TRAINLINE,TRAINLINE,trainline com hemel hemps,public_transport,train
+205508,e00154587cb42c8c,TRAINLINE,TRAINLINE,contactless trainline com,public_transport,train
+206607,55acc324e55974de,TFL,TFL_TRAVEL,tfl gov uk cp on nov,public_transport,train
+207898,55acc324e55974de,TFL,TFL_TRAVEL,card payment to tfl gov uk cp gb,public_transport,train
+208253,55acc324e55974de,TRAINLINE,TRAINLINE,trainline com uvtnl,public_transport,train
+208536,55acc324e55974de,COMMUNITY FIBRE,COMMUNITY_FIBRE,community fibre,utilities,train
+208728,55acc324e55974de,TFL,TFL_TRAVEL,tfl gov uk cp on sep,public_transport,train
+209175,55acc324e55974de,TRAINLINE,TRAINLINE,www thetrinline com,public_transport,train
+209342,55acc324e55974de,TFL,TFL_TRAVEL,tfl gov uk cp vwetnhp,public_transport,train
+210027,55acc324e55974de,TRAINLINE,TRAINLINE,vis www thetrainline com on jun,public_transport,train
+210106,55acc324e55974de,TFL,TFL_TRAVEL,tfl travel charge on jul,public_transport,train
+210419,55acc324e55974de,TFL,TFL_TRAVEL,tfl gov uk cp hamgnr,public_transport,train
+211728,446dfd9240c471e7,TRAINLINE,TRAINLINE,www thetrainline c,public_transport,train
+211803,446dfd9240c471e7,SOUTHEASTERN,SOUTHEASTERN,southeastern,public_transport,train
+212138,446dfd9240c471e7,TFL,TFL_TRAVEL,vis tfl travel charge,public_transport,train
+212147,446dfd9240c471e7,TFL,TFL_TRAVEL,tfl gov uk cp on feb,public_transport,train
+213069,446dfd9240c471e7,TRAINLINE,TRAINLINE,trainline com gb,public_transport,train
+213427,446dfd9240c471e7,SOUTHEASTERN,SOUTHEASTERN,southeastern on mar,public_transport,train
+215536,1db622380878c2ec,TESCO,TESCO_PFS,tesco petrol derby,fuel,validation
+218354,19de8e5837870da3,BRITISH GAS,BRITISH_GAS_G,british gas gas a c,utilities,validation
+220856,ba096ca63d323ae5,SCOTTISHPOWER,SCOTTISHPOWER_D,scottish power,utilities,test
+221008,5ebd90b748ddbc7e,TRAINLINE,TRAINLINE,trainline birmingham,public_transport,train
+222275,8b32b998e0c431c3,BP,BP,card payment to bp connect cardiff,fuel,train
+222714,8b32b998e0c431c3,GULF,GULF,contactless gulf cardiff,fuel,train
+222956,8b32b998e0c431c3,BP,BP,bp connect cardiff gb,fuel,train
+223492,25cbad5b262dd081,OVO ENERGY,OVO_D,ovo energy,utilities,test
+229022,dd3da71805473e19,WEST MIDLANDS METRO,WM_METRO,nx west midlands gbr,public_transport,validation
+229643,dd3da71805473e19,WEST MIDLANDS METRO,WM_METRO,west midlands metro birmingham gbr,public_transport,validation
+229975,831c1e460cce6e77,TRAINLINE,TRAINLINE,contactless trainline com tonb,public_transport,train
+229989,831c1e460cce6e77,FIRSTGROUP,FIRST_BUS,first bus tonbridge,public_transport,train
+230070,831c1e460cce6e77,TRAINLINE,TRAINLINE,trainline com tonb,public_transport,train
+230081,831c1e460cce6e77,TRAINLINE,TRAINLINE,contactless www thetrainline com,public_transport,train
+230437,831c1e460cce6e77,SOUTHEASTERN,SOUTHEASTERN,pos southeastern tonbridge,public_transport,train
+232312,935a0708cb5a23a2,TFL,TFL_CYCLE,tfl cycle hire gb,public_transport,train
+235491,d40968da3a770b77,EDF ENERGY,EDF_D,edf energy,utilities,train
+238534,cb1a5adcdc97885b,SAINSBURYS,SAINSBURYS_PFS,sainsburys petrol kilmarnock,fuel,train
+239593,8cb76bd4733681e9,ESSO,ESSO,esso sheffield service stn,fuel,validation
+240063,8cb76bd4733681e9,ESSO,ESSO,esso sheffield service s,fuel,validation
+240135,8cb76bd4733681e9,ESSO,ESSO,esso sheffield service gbr,fuel,validation
+240342,f6db15472ef12ca6,GULF,GULF,gulf norwich,fuel,train
+241027,f6db15472ef12ca6,ASDA,ASDA_PFS,asda pfs,fuel,train
+241293,f6db15472ef12ca6,IONITY,IONITY,ionity gmbh,utilities,train
+241774,f6db15472ef12ca6,GULF,GULF,card payment to gulf norwich,fuel,train
+242398,5a982103b50742e1,SOUTH WEST WATER,SOUTH_WEST_WATER,south west water dd,utilities,train
+242676,5a982103b50742e1,SOUTH WEST WATER,SOUTH_WEST_WATER,dd south west water dd,utilities,train
+242980,5a982103b50742e1,FIRSTGROUP,FIRST_BUS,first bus bristol,public_transport,train
+243963,fef1f59679d0fe67,MORRISONS,MORRISONS_PFS,morrisons petrol newcastle,fuel,test
+244904,fef1f59679d0fe67,MORRISONS,MORRISONS_PFS,wm morrison pfs newcastle,fuel,test
+245181,fef1f59679d0fe67,NORTHERN,NORTHERN,northern trains newcastle,public_transport,test
+245638,e0e667557337b9dd,BP,BP,bp connect birmingham,fuel,train
+246269,e0e667557337b9dd,ASDA,ASDA_PFS,asda express petrol birmingham,fuel,train
+246340,e0e667557337b9dd,OCTOPUS ENERGY,OCTOPUS_E,octopus energy ltd elec dd,utilities,train
+246925,49f07b51ef7518e2,TEXACO,TEXACO,texaco reading on may,fuel,test
+246962,49f07b51ef7518e2,TEXACO,TEXACO,texaco reading,fuel,test
+247063,49f07b51ef7518e2,SO ENERGY,SO_ENERGY_G,so energy gas a c,utilities,test
+250906,e61575ba983ff752,TRAINLINE,TRAINLINE,trainline aberdeen,public_transport,train
+251998,4582c9f83102533d,ASDA,ASDA_PFS,asda express petrol brigh,fuel,train
+252037,4582c9f83102533d,ASDA,ASDA_PFS,card payment to asda express petrol gb,fuel,train
+253064,4582c9f83102533d,SOUTH EAST WATER,SOUTH_EAST_WATER,south east water,utilities,train
+253543,4582c9f83102533d,SHELL,SHELL,card payment to shell brighton,fuel,train
+256788,a8ae569f93caeacf,EDF ENERGY,EDF_G,edf energy gas dd,utilities,train
+257071,a8ae569f93caeacf,MOTOR FUEL GROUP,MFG,motor fuel group hudde,fuel,train
+257233,a8ae569f93caeacf,EDF ENERGY,EDF_E,dd edf energy customers el,utilities,train
+258176,a8ae569f93caeacf,EDF ENERGY,EDF_G,direct debit edf energy gas dd,utilities,train
+258772,a31db92619c69b24,POD POINT,POD_POINT_CHG,pod point ltd gb,utilities,train
+259215,a31db92619c69b24,POD POINT,POD_POINT_CHG,pod point ltd,utilities,train
+259415,c308a7a66bbeef55,TESCO,TESCO_PFS,tesco pfs gb,fuel,validation
+262036,e03e9b7cbdc54ac9,NATIONAL EXPRESS,NATIONAL_EXPRESS,natexpress gb,public_transport,validation
+269126,1b34aba41c23eb46,VODAFONE,VODAFONE_BB,direct debit vodafone broadband,utilities,train
+273095,e3ba4ff6875da111,JET,JET,jet petrol hemel hempst,fuel,train
+273277,e3ba4ff6875da111,JET,JET,jet petrol hemel hempstead,fuel,train
+273454,e3ba4ff6875da111,JET,JET,contactless jet hemel hempstead,fuel,train
+273792,e3ba4ff6875da111,JET,JET,jet petrol hemel hemp,fuel,train
+273833,e3ba4ff6875da111,JET,JET,pos jet petrol hemel hempstead on mar,fuel,train
+274897,fb134f10e3463c78,OCTOPUS ENERGY,OCTOPUS_E,direct debit octopus energy ltd elect,utilities,train
+275505,0374a9c6b2f60726,EDF ENERGY,EDF_P,edf energy payg elec,utilities,train
+275755,0374a9c6b2f60726,FIRSTGROUP,AVANTI,card payment to avanti west coast coventry,public_transport,train
+275770,0374a9c6b2f60726,EDF ENERGY,EDF_P,edf energy customers elec topup,utilities,train
+276086,0374a9c6b2f60726,EDF ENERGY,EDF_Q,edf energy customers payg gas brwygmzh,utilities,train
+276142,0374a9c6b2f60726,TRAINLINE,TRAINLINE,trainline com coventry on nov,public_transport,train
+276571,0374a9c6b2f60726,EDF ENERGY,EDF_P,edf energy payg elec gbr,utilities,train
+276649,70fb6c1d4b7ffc6b,SAINSBURYS,SAINSBURYS_PFS,card payment to sainsburys petrol,fuel,train
+277204,70fb6c1d4b7ffc6b,SHELL,SHELL,shell on nov,fuel,train
+277239,70fb6c1d4b7ffc6b,E.ON NEXT,EON_E,e on next energy electric a c,utilities,train
+277313,70fb6c1d4b7ffc6b,SHELL,SHELL,shell falkirk,fuel,train
+278083,70fb6c1d4b7ffc6b,OCTOPUS ENERGY,OCTOPUS_G,octopus energy gas supply,utilities,train
+278086,6ca8e5bca7b52b89,SOUTHERN WATER,SOUTHERN_WATER,southern water,utilities,train
+279787,813c25548c844529,OCTOPUS ENERGY,OCTOPUS_E,direct debit octopus energy electric a c,utilities,train
+280062,813c25548c844529,FIRSTGROUP,FIRST_BUS,firstbus app colchester,public_transport,train
+280330,756650373191daa3,VODAFONE,THREE,direct debit three,utilities,train
+280590,756650373191daa3,TFGM,METROLINK,metrolink,public_transport,train
+281632,efab347fd9b07228,ESSO,ESSO,contactless esso derby,fuel,validation
+281982,efab347fd9b07228,ESSO,ESSO,ess derby,fuel,validation
+283024,2e20ad3113bedf7b,NWF,NWF_FUELS,card payment to nwf fuels carlisle on nov,utilities,train
+283092,2e20ad3113bedf7b,SHELL,SHELL,vis shell carlisle,fuel,train
+283572,2e20ad3113bedf7b,MERSEYRAIL,MERSEYRAIL,merseyrail carlisle,public_transport,train
+285072,4252cb83b9f4d297,UNITED UTILITIES,UNITED_UTILITIES,united utilities,utilities,train
+285648,4252cb83b9f4d297,ASDA,ASDA_PFS,asda petrol crewe,fuel,train
+286742,1a7c0d0213645ca8,ASDA,ASDA_PFS,asda pfs gb,fuel,train
+286781,1a7c0d0213645ca8,GREATER ANGLIA,GREATER_ANGLIA,greater anglia peterborough,public_transport,train
+286887,1a7c0d0213645ca8,FIRSTGROUP,FIRST_BUS,firstbus app peterborough,public_transport,train
+287637,1a7c0d0213645ca8,ASDA,ASDA_PFS,asda petrol,fuel,train
+288520,e4326db2d10da394,OCTOPUS ENERGY,OCTOPUS_P,octopus energy payg elec gbr,utilities,train
+288549,e4326db2d10da394,OCTOPUS ENERGY,OCTOPUS_P,vis octopus energy payg elec gbr,utilities,train
+293375,02ab70c5b76dc407,FIRSTGROUP,SWR,south western rail,public_transport,train
+293419,02ab70c5b76dc407,UTILITA ENERGY,UTILITA_Q,paypoint utilita e,utilities,train
+293449,02ab70c5b76dc407,TFL,TFL_TRAVEL,tfl travel ch on apr,public_transport,train
+294395,02ab70c5b76dc407,TRAINLINE,TRAINLINE,trainline enfield,public_transport,train
+294651,02ab70c5b76dc407,UTILITA ENERGY,UTILITA_Q,paypoint utilita en gbr,utilities,train
+295024,02ab70c5b76dc407,E.ON NEXT,EON_P,e on next energy payg,utilities,train
+295486,02ab70c5b76dc407,UTILITA ENERGY,UTILITA_Q,pos paypoint utilita energy gas,utilities,train
+295504,02ab70c5b76dc407,TFL,TFL_TRAVEL,tfl travel charge on dec,public_transport,train
+295529,02ab70c5b76dc407,UTILITA ENERGY,UTILITA_Q,card payment to paypoint utilita energy gas,utilities,train
+295969,02ab70c5b76dc407,E.ON NEXT,EON_P,eon next elec topup,utilities,train
+296440,02ab70c5b76dc407,FIRSTGROUP,SWR,south western rail enfield,public_transport,train
+296579,02ab70c5b76dc407,VODAFONE,THREE,dd three,utilities,train
+296636,02ab70c5b76dc407,TFL,TFL_TRAVEL,tfl travel ch acfm gbr,public_transport,train
+296836,c7bc39bed9bee74d,JET,JET,jet rochester,fuel,train
+297810,c7bc39bed9bee74d,THAMES WATER,THAMES_WATER,dd thames water utilities,utilities,train
+298314,88cc9656e86f0aa7,AFFINITY WATER,AFFINITY_WATER,affiniy water dd,utilities,test
+298434,88cc9656e86f0aa7,OVO ENERGY,OVO_G,dd ovo gas a c,utilities,test
+298506,88cc9656e86f0aa7,ARRIVA,ARRIVA,arriva bus app,public_transport,test
+298740,88cc9656e86f0aa7,OVO ENERGY,OVO_E,ovo energy elec dd,utilities,test
+298769,88cc9656e86f0aa7,AFFINITY WATER,AFFINITY_WATER,dd affinity water dd,utilities,test
+298874,88cc9656e86f0aa7,OVO ENERGY,OVO_G,direct debit ovo gas a c,utilities,test
+299114,88cc9656e86f0aa7,SKY,SKY,sky digital,utilities,test
+299177,88cc9656e86f0aa7,OVO ENERGY,OVO_G,ovo gas a c,utilities,test
+300010,135069e70f07e10f,BP,BP,bp connect de,fuel,train
+300693,135069e70f07e10f,TRAINLINE,TRAINLINE,vis trainline derby,public_transport,train
+301983,0793477c921cd816,BRITISH GAS,BRITISH_GAS_D,direct debit british gas dual fuel,utilities,validation
+302002,0793477c921cd816,BRITISH GAS,BRITISH_GAS_D,british gas dual fuel,utilities,validation
+302821,0793477c921cd816,BRITISH GAS,BRITISH_GAS_D,dd british gas dual fuel,utilities,validation
+304900,dde07911aa3d4412,TRAINLINE,TRAINLINE,trainline dumfries on jun,public_transport,train
+304929,dde07911aa3d4412,E.ON NEXT,EON_D,e on next dd,utilities,train
+305655,3b98f41df03267dd,FIRSTGROUP,FIRST_BUS,firstbus app nottingham,public_transport,train
+306462,3b98f41df03267dd,GO AHEAD,GO_AHEAD,go ahead bus nottingham,public_transport,train
+309370,9aeafc284a91e290,BP,BP,bp connect sheffield gb,fuel,train
+309699,2b39ea3a80d67b57,FIRSTGROUP,SWR,swr,public_transport,train
+309784,2b39ea3a80d67b57,GO AHEAD,GO_AHEAD,go ahead bus bristol,public_transport,train
+310245,38c1bf7d581934f2,SEVERN TRENT WATER,SEVERN_TRENT,severn trent water,utilities,test
+312829,1f2bf2ee28764ef8,GO AHEAD,GO_AHEAD,go ahead bus birmingham gbr,public_transport,train
+313329,1f2bf2ee28764ef8,GO AHEAD,GO_AHEAD,go ahead bus birmingham,public_transport,train
+314314,ba0da1823ed33fca,OCTOPUS ENERGY,OCTOPUS_D,octopus energy ltd dual fuel,utilities,train
+314528,5896e350730a9a8d,SAINSBURYS,SAINSBURYS_PFS,sainsburys petrol londo,fuel,train
+314911,5896e350730a9a8d,SAINSBURYS,SAINSBURYS_PFS,sainsburys petrol london,fuel,train
+317013,6d860958a9fe8e9c,SAINSBURYS,SAINSBURYS_PFS,sainsburys pfs edinburgh,fuel,train
+317330,6d860958a9fe8e9c,LOTHIAN,LOTHIAN,edinburgh trams,public_transport,train
+320510,959ab4ff11096871,VODAFONE,VODAFONE,vodafne ltd,utilities,train
+320864,959ab4ff11096871,BP,BP,bp connect edinburgh,fuel,train
+322067,54b2cc48fc2a4424,SSE AIRTRICITY,SSE_AIRTRICITY_D,sse airtricity dual fuel,utilities,train
+323405,b91452c41c4d7d4b,TRAINLINE,TRAINLINE,www thetrainline com ipswich,public_transport,train
+324009,b91452c41c4d7d4b,TRAINLINE,TRAINLINE,www thetrainline com ipswich gbr,public_transport,train
+327407,2735c10a9fbe2d47,ARRIVA,ARRIVA,arriva bristol,public_transport,test
+329862,273b7bd10abdd631,UNITED UTILITIES,UNITED_UTILITIES,united utilities water dd,utilities,train
+332428,6242939a8da1de5f,WEST MIDLANDS METRO,WM_METRO,card payment to west midlands metro on jun,public_transport,validation
+332800,31f02a6d87e903f8,SEVERN TRENT WATER,SEVERN_TRENT,severn trent,utilities,test
+333026,31f02a6d87e903f8,SEVERN TRENT WATER,SEVERN_TRENT,dd severn trent,utilities,test
+333223,31f02a6d87e903f8,STAGECOACH,STAGECOACH,stagecoach bus on dec,public_transport,test
+334169,31f02a6d87e903f8,STAGECOACH,STAGECOACH,stagecoach,public_transport,test
+335110,ea882817c505223e,SEVERN TRENT WATER,SEVERN_TRENT,dd severn trent water,utilities,test
+336455,b0cc7404a0c4a56a,SAINSBURYS,SAINSBURYS_PFS,sainsburys pfs glasgow,fuel,train
+337182,b0cc7404a0c4a56a,MOTOR FUEL GROUP,MFG,mfg glasgow,fuel,train
+338481,a239d0579eea8860,O2,VIRGIN_MEDIA,dd virgin media,utilities,test
+340405,d1b037a317084e55,INSTAVOLT,INSTAVOLT,instavolt leeds,utilities,test
+340699,d1b037a317084e55,INSTAVOLT,INSTAVOLT,instavolt ltd,utilities,test
+342028,b5915fd355570516,ESSO,ESSO,esso london,fuel,validation
+343001,966a4ca5cda62244,BP,BP,bp connect paisley,fuel,train
+346969,b324e64b37f234b6,TESCO,TESCO_PFS,tesco petrol e,fuel,validation
+347330,b324e64b37f234b6,TESCO,TESCO_PFS,vis tesco petrol enfield,fuel,validation
+347363,b324e64b37f234b6,TESCO,TESCO_PFS,tesco petrol enfield,fuel,validation
+349793,e59bdd38591b86bb,STAGECOACH,STAGECOACH,stagecoach blackburn,public_transport,test
+352899,6adcf901a6d05501,SHELL,SHELL_RECHARGE,shell recharge,utilities,train
+352994,6adcf901a6d05501,BP,BP_PULSE,bp pulse bkcdfax,utilities,train
+353493,6adcf901a6d05501,SHELL,SHELL_RECHARGE,shell recharge gbr,utilities,train
+353730,6adcf901a6d05501,SHELL,SHELL_RECHARGE,shell recharge wcg,utilities,train
+353908,6adcf901a6d05501,SHELL,SHELL_RECHARGE,shell recharge uk,utilities,train
+354376,27ece672400c62fa,FIRSTGROUP,FIRST_BUS,card payment to firstbus app,public_transport,train
+355489,20a32dd3a6edc029,MORRISONS,MORRISONS_PFS,wm morrison pfs reading,fuel,test
+355628,20a32dd3a6edc029,OVO ENERGY,OVO_D,direct debit ovo energy dd,utilities,test
+355773,20a32dd3a6edc029,OVO ENERGY,OVO_D,dd ovo energy dd,utilities,test
+356033,20a32dd3a6edc029,MORRISONS,MORRISONS_PFS,morrisons petrol,fuel,test
+356330,20a32dd3a6edc029,MORRISONS,MORRISONS_PFS,wm morrison pfs readi gbr,fuel,test
+356332,20a32dd3a6edc029,OVO ENERGY,OVO_D,ovo energy dd,utilities,test
+359503,2235adf8e94d7e9b,GOVIA,SOUTHERN_RAIL,southern rail harrow,public_transport,validation
+359743,2235adf8e94d7e9b,ESSO,ESSO,esso harrow service s,fuel,validation
+360456,f33a5efd3616229e,TRAINLINE,TRAINLINE,www thetrainline com on nov,public_transport,train
+363657,dcbfdb2572ed7b76,STAGECOACH,STAGECOACH,contactless stagecoach bus stockpo,public_transport,test
+364751,dcbfdb2572ed7b76,STAGECOACH,STAGECOACH,stagecoach on nov,public_transport,test
+365227,e47168bb13915bc5,TFL,TFL_TRAVEL,tfl travel ch sunaet,public_transport,train
+368155,7c90692d73e56e4c,ASDA,ASDA_PFS,asda express petrol st albans,fuel,train
+368248,7c90692d73e56e4c,ASDA,ASDA_PFS,card payment to asda express petrol st albans,fuel,train
+368333,7c90692d73e56e4c,ASDA,ASDA_PFS,contactless asda express petro,fuel,train
+370712,2ef3059e83f1b31c,GOVIA,SOUTHERN_RAIL,southern railway,public_transport,validation
+371693,2ef3059e83f1b31c,GOVIA,SOUTHERN_RAIL,southern rail,public_transport,validation
+371755,2ef3059e83f1b31c,GOVIA,SOUTHERN_RAIL,southern rail gbr,public_transport,validation
+372254,2ef3059e83f1b31c,GOVIA,SOUTHERN_RAIL,southern rail gb,public_transport,validation
+372567,127f82b274389637,SCOTTISHPOWER,SCOTTISHPOWER_D,scottish power dd,utilities,test
+372641,127f82b274389637,STAGECOACH,STAGECOACH,stagecoach bus gbr,public_transport,test
+373322,127f82b274389637,SCOTTISHPOWER,SCOTTISHPOWER_D,direct debit scottish power dd,utilities,test
+374476,4d5f04a0504547be,NOTTINGHAM CITY TRANSPORT,NET_TRAM,net tram nottingham,public_transport,test
+377497,b91f567785967ccc,MERSEYRAIL,MERSEYRAIL,merseyrail,public_transport,train
+377713,b91f567785967ccc,FIRSTGROUP,FIRST_BUS,first bus chester,public_transport,train
+377756,b91f567785967ccc,MERSEYRAIL,MERSEYRAIL,merseyrail on aug,public_transport,train
+378357,e15aec0d27c780a4,PLUSNET,PLUSNET,plusnet,utilities,train
+378428,e15aec0d27c780a4,E.ON NEXT,EON_D,direct debit eon next,utilities,train
+378459,e15aec0d27c780a4,GO AHEAD,GO_AHEAD,go ahead bus derby,public_transport,train
+379206,e15aec0d27c780a4,E.ON NEXT,EON_D,eo next,utilities,train
+379405,e15aec0d27c780a4,TRAINLINE,TRAINLINE,trainline com on sep,public_transport,train
+380134,6ec3264b5874021a,DWR CYMRU WELSH WATER,WELSH_WATER,direct debit dwr cymru welsh wa,utilities,train
+380212,6ec3264b5874021a,DWR CYMRU WELSH WATER,WELSH_WATER,dd dwr cymru welsh water,utilities,train
+381309,74b610a93283f08a,OCTOPUS ENERGY,OCTOPUS_E,octopus energy ltd elec,utilities,train
+384683,778999ee25224215,BP,BP,bp connect tonbridge on nov,fuel,train
+384775,778999ee25224215,EDF ENERGY,EDF_G,ef energy gas supply,utilities,train
+385192,778999ee25224215,MOTOR FUEL GROUP,MFG,contactless motor fuel group tonbridge,fuel,train
+385417,778999ee25224215,BP,BP,vis bp,fuel,train
+387586,6edb04a1fc690e77,OCTOPUS ENERGY,OCTOPUS_P,card payment to octopus energy ltd elec topup qwtyhjw,utilities,train
+387597,6edb04a1fc690e77,GULF,GULF,gulf milton keynes,fuel,train
+387630,6edb04a1fc690e77,OCTOPUS ENERGY,OCTOPUS_P,contactless octopus energy payg elec,utilities,train
+387841,6edb04a1fc690e77,OCTOPUS ENERGY,OCTOPUS_P,octopus energy payg elec on may,utilities,train
+388242,6edb04a1fc690e77,OCTOPUS ENERGY,OCTOPUS_P,octopus energy payg elec gb,utilities,train
+388415,6edb04a1fc690e77,OCTOPUS ENERGY,OCTOPUS_Q,octopus energy ltd payg gas gb,utilities,train
+388529,6edb04a1fc690e77,OCTOPUS ENERGY,OCTOPUS_P,octopus energy ltd elec topup,utilities,train
+388797,6edb04a1fc690e77,GULF,GULF,gulf milton keynes gb,fuel,train
+389034,6edb04a1fc690e77,OCTOPUS ENERGY,OCTOPUS_Q,octopus energy ltd payg gas kfgmayw,utilities,train
+390723,70c7cdb4bc51a4a2,AFFINITY WATER,AFFINITY_WATER,affinity water dd,utilities,test
+391256,5bfe4422c1a02511,TRAINLINE,TRAINLINE,trainline birmingham on aug,public_transport,train
+392902,a969045714e0dea9,TRAINLINE,TRAINLINE,trainline swindon,public_transport,train
+393050,b923d31847d15624,BRITISH GAS,BRITISH_GAS_P,contactless british gas payg elec gbr,utilities,validation
+393483,7cb7a358137858f5,BP,BP,card payment to bp,fuel,train
+393606,7cb7a358137858f5,EDF ENERGY,EDF_E,edf energy elec dd,utilities,train
+393775,7cb7a358137858f5,SHELL,SHELL,shell portsmouth,fuel,train
+394078,7cb7a358137858f5,BP,BP,bp connect portsmouth,fuel,train
+395477,945750c129d56737,HYPEROPTIC,HYPEROPTIC,hyperoptic,utilities,validation
+395649,945750c129d56737,HYPEROPTIC,HYPEROPTIC,direct debit hyperoptic,utilities,validation
+397109,b7423676adbf8c31,ESSO,ESSO,esso redhill service stn,fuel,validation
+397347,b7423676adbf8c31,ESSO,ESSO,card payment to esso,fuel,validation
+397688,effbb83db85216dc,TRAINLINE,TRAINLINE,trainline com sunderland on jul,public_transport,train
+398620,1d4e48114b602376,THAMES WATER,THAMES_WATER,thames water utilities dd,utilities,train
+398764,1d4e48114b602376,THAMES WATER,THAMES_WATER,thames water utilit,utilities,train
+399592,a314b72d1f8b8250,GO AHEAD,GO_AHEAD,go ahead bus dundee,public_transport,train
+399602,a314b72d1f8b8250,LOTHIAN,LOTHIAN,lothian buses,public_transport,train
+400662,4d627615d4a9415c,ARRIVA,ARRIVA,arriva bus app chester,public_transport,test
+400981,4d627615d4a9415c,ARRIVA,ARRIVA,vis arriva bus app chester,public_transport,test
+403573,cbcbb9a7cdd4906d,WEST MIDLANDS METRO,WM_METRO,card payment to nx west midlands,public_transport,validation
+404322,60eff9ed7c329a26,OCTOPUS ENERGY,OCTOPUS_E,dd octopus energy elec,utilities,train
+406314,a2b3a07943669dc7,BRITISH GAS,BRITISH_GAS_P,british gas payg elec,utilities,validation
+406942,a2b3a07943669dc7,BRITISH GAS,BRITISH_GAS_P,british gas payg elec ddurwax,utilities,validation
+407375,a2b3a07943669dc7,BRITISH GAS,BRITISH_GAS_P,british gas payg elec bcd,utilities,validation
+408025,a2b3a07943669dc7,TESCO,TESCO_PFS,tesco pfs edinburgh,fuel,validation
+408092,546bfbd65c28296b,MOTOR FUEL GROUP,MFG,mfg lancaster,fuel,train
+408784,b5aece33e11b6a1c,E.ON NEXT,EON_Q,e on next energy gas t,utilities,train
+408893,b5aece33e11b6a1c,E.ON NEXT,EON_Q,e on next energy gas topu,utilities,train
+409392,b5aece33e11b6a1c,FIRSTGROUP,FIRST_BUS,first bus brighton,public_transport,train
+409618,b5aece33e11b6a1c,E.ON NEXT,EON_Q,eon next payg gas,utilities,train
+409836,b5aece33e11b6a1c,E.ON NEXT,EON_Q,e on next energy gas topup,utilities,train
+409874,b5aece33e11b6a1c,SAINSBURYS,SAINSBURYS_PFS,sainsburys petrol brighton,fuel,train
+410390,b5aece33e11b6a1c,E.ON NEXT,EON_Q,e on next energy gas to gbr,utilities,train
+410624,b5aece33e11b6a1c,ASDA,ASDA_PFS,asda pfs brighton,fuel,train
+410894,260206a4c4c4bb3c,TEXACO,TEXACO,texaco romford gbr,fuel,test
+411123,260206a4c4c4bb3c,LNER,LNER,lner co uk romford,public_transport,test
+411777,260206a4c4c4bb3c,TEXACO,TEXACO,pos texaco,fuel,test
+411908,260206a4c4c4bb3c,TEXACO,TEXACO,texaco romford,fuel,test
+411968,260206a4c4c4bb3c,AFFINITY WATER,AFFINITY_WATER,affinity water,utilities,test
+413346,e8c775d1d83049f4,FIRSTGROUP,FIRST_BUS,first bus gbr,public_transport,train
+413478,e8c775d1d83049f4,FIRSTGROUP,FIRST_BUS,firstbus app norwich,public_transport,train
+413770,e1ac8068d806bc09,SHELL,SHELL,shell manchester,fuel,train
+414604,e1ac8068d806bc09,EDF ENERGY,EDF_D,edf energy customers dd,utilities,train
+414813,e1ac8068d806bc09,SHELL,SHELL,shell manchester gb,fuel,train
+415036,e1ac8068d806bc09,SHELL,SHELL,vis shell manchester,fuel,train
+416333,0a5374f940056393,TALKTALK,TALKTALK,talktalk,utilities,test
+416870,0a5374f940056393,STAGECOACH,STAGECOACH,stagecoach bus on apr,public_transport,test
+418583,5c3e333044867809,GREATER ANGLIA,GREATER_ANGLIA,greater anglia london gb,public_transport,train
+418802,5c3e333044867809,TFL,TFL_TRAVEL,tfl travel charge on oct,public_transport,train
+419493,5c3e333044867809,TFL,TFL_TRAVEL,tfl ravel ch,public_transport,train
+419604,5c3e333044867809,TFL,TFL_TRAVEL,contactless tfl gov uk cp on apr,public_transport,train
+420041,5c3e333044867809,TRAINLINE,TRAINLINE,pos www thetrainline co,public_transport,train
+420218,5c3e333044867809,TRAINLINE,TRAINLINE,trainline london,public_transport,train
+420401,5c3e333044867809,TFL,TFL_TRAVEL,pos tfl gov uk cp gb,public_transport,train
+421537,1e5317327dd1e1a8,SAINSBURYS,SAINSBURYS_PFS,sainsburys pfs kirkcaldy,fuel,train
+422180,1e5317327dd1e1a8,SAINSBURYS,SAINSBURYS_PFS,vis sainsburys petrol,fuel,train
+422254,1e5317327dd1e1a8,SHELL,SHELL,shell kirkcaldy on apr,fuel,train
+424770,98a4debbc49b25f9,STAGECOACH,STAGECOACH,stagecoach stevenage,public_transport,test
+425168,b1193c19bafb7375,STAGECOACH,STAGECOACH,card payment to stagecoach kilmarnock,public_transport,test
+427067,caed3d5a55e260cd,CHILTERN,CHILTERN,chiltern railways wo,public_transport,validation
+427083,caed3d5a55e260cd,BT,BT,dd bt group plc broadb,utilities,validation
+427418,caed3d5a55e260cd,TESCO,TESCO_PFS,tesco petrol gb,fuel,validation
+428362,a57f31a2ad3a98a1,TFL,TFL_TRAVEL,contactless tfl gov uk cp gbr,public_transport,train
+428737,a57f31a2ad3a98a1,TRAINLINE,TRAINLINE,trainline com london,public_transport,train
+429017,a57f31a2ad3a98a1,TFL,TFL_TRAVEL,tfl gov uk cp on aug,public_transport,train
+430190,a57f31a2ad3a98a1,TFL,TFL_TRAVEL,tfl travel charge on may,public_transport,train
+430850,47e03b6aea73e4c8,TFL,TFL_TRAVEL,tfl travel ch hkdlrc,public_transport,train
+431737,47e03b6aea73e4c8,TFL,TFL_TRAVEL,contactless tfl travel charge on dec,public_transport,train
+432425,47e03b6aea73e4c8,TRAINLINE,TRAINLINE,trainline com on jun,public_transport,train
+433195,933c4ba8bf37cb6b,BRITISH GAS,BRITISH_GAS_E,direct debit british gas elec,utilities,validation
+433912,933c4ba8bf37cb6b,BRITISH GAS,BRITISH_GAS_E,british gas elec,utilities,validation
+436803,d5555b7a89ba27cd,UNITED UTILITIES,UNITED_UTILITIES,united utilities wat,utilities,train
+437984,4ce029857cb5a440,E.ON NEXT,EON_D,e on next dual fuel,utilities,train
+439487,4ce029857cb5a440,GULF,GULF,gulf plymouth,fuel,train
+442751,95b6f3cdce84bc09,BP,BP,bp romford,fuel,train
+443144,95b6f3cdce84bc09,TFL,TFL_TRAVEL,tfl travel charge on sep,public_transport,train
+443411,95b6f3cdce84bc09,TRAINLINE,TRAINLINE,vis trainline,public_transport,train
+444693,144ea1e6faeb0bb7,ARRIVA,ARRIVA,arriva bus app bath,public_transport,test
+445470,e5801bf018810837,UNITED UTILITIES,UNITED_UTILITIES,direct debit united utilities dd,utilities,train
+446916,857d1648f02effe8,TESCO,TESCO_PFS,tesco petrol coventry,fuel,validation
+448414,bd48d065d9b62a08,APPLEGREEN,APPLEGREEN,vis applegreen,fuel,test
+448703,bd48d065d9b62a08,APPLEGREEN,APPLEGREEN,applegreen belfast,fuel,test
+449193,bd48d065d9b62a08,APPLEGREEN,APPLEGREEN,pos applegreen,fuel,test
+449246,bd48d065d9b62a08,APPLEGREEN,APPLEGREEN,card payment to applegreen belfast gb,fuel,test
+450082,bd48d065d9b62a08,O2,O2,direct debit telefonica uk,utilities,test
+450168,3631d7b62f05fbba,SAINSBURYS,SAINSBURYS_PFS,contactless sainsburys petrol swansea,fuel,train
+450798,0459198df6f45032,ASDA,ASDA_PFS,asda pfs stockport gbr,fuel,train
+451003,0459198df6f45032,ASDA,ASDA_PFS,asda pfs stockport on may,fuel,train
+451227,0459198df6f45032,ASDA,ASDA_PFS,asda express petrol stockport,fuel,train
+451731,0459198df6f45032,UNITED UTILITIES,UNITED_UTILITIES,united utilities wa,utilities,train
+454485,5f91a94c75db096b,BP,BP,bp connect pais,fuel,train
+454627,5f91a94c75db096b,TRAINLINE,TRAINLINE,pos trainline,public_transport,train
+454988,5f91a94c75db096b,BP,BP,vis bp connect paisley on feb,fuel,train
+455149,5f91a94c75db096b,BP,BP,vis bp connect paisley,fuel,train
+455402,5f91a94c75db096b,SAINSBURYS,SAINSBURYS_PFS,sainsburys pfs paisley,fuel,train
+456330,5f9a1c8d737b6971,SCOTTISHPOWER,SCOTTISHPOWER_G,scottish power gas dd,utilities,test
+456380,5f9a1c8d737b6971,SCOTTISHPOWER,SCOTTISHPOWER_G,dd scottish power gas dd,utilities,test
+456642,5f9a1c8d737b6971,SEVERN TRENT WATER,SEVERN_TRENT,severn trent dd,utilities,test
+456958,5f9a1c8d737b6971,SCOTTISHPOWER,SCOTTISHPOWER_E,scottishpower elec dd,utilities,test
+457240,1d181e90611db512,SOUTH WEST WATER,SOUTH_WEST_WATER,south west water,utilities,train
+457310,1d181e90611db512,OCTOPUS ENERGY,BULB_E,bulb electric a c,utilities,train
+462780,0d5e4962f04050b2,BP,BP,bp chester,fuel,train
+465375,f990c9d077d44b01,TESCO,TESCO_PFS,tesco pfs plymouth,fuel,validation
+465554,f990c9d077d44b01,TESCO,TESCO_PFS,vis tesco petrol plymout,fuel,validation
+465910,f990c9d077d44b01,TESCO,TESCO_PFS,tesco petrol plymouth,fuel,validation
+466454,a0629af426e2d92f,MOTOR FUEL GROUP,MFG,mfg southend,fuel,train
+466533,a0629af426e2d92f,FIRSTGROUP,FIRST_BUS,first bus southend on feb,public_transport,train
+466687,a0629af426e2d92f,ASDA,ASDA_PFS,asda pfs southend,fuel,train
+466886,a0629af426e2d92f,FIRSTGROUP,FIRST_BUS,vis first bus,public_transport,train
+467123,a0629af426e2d92f,MOTOR FUEL GROUP,MFG,card payment to motor fuel group,fuel,train
+468437,c55d669f7486d73f,STAGECOACH,SUPERTRAM,vis stagecoach supertram,public_transport,test
+470326,5de3fa58a80d2811,SEVERN TRENT WATER,SEVERN_TRENT,direct debit severn trent dd,utilities,test
+470446,5de3fa58a80d2811,APPLEGREEN,APPLEGREEN,applegreen telford,fuel,test
+471601,5de3fa58a80d2811,ARRIVA,ARRIVA,arriva telford,public_transport,test
+471805,6dd0df581fb39b69,ASDA,ASDA_PFS,asda pfs gbr,fuel,train
+472389,6dd0df581fb39b69,OCTOPUS ENERGY,OCTOPUS_G,octopus energy gas dd,utilities,train
+473870,429d96879636582e,STAGECOACH,STAGECOACH,stagecoach peterborough gbr,public_transport,test
+475471,ce7f77415d731a7c,BP,BP,bp connect sutton gbr,fuel,train
+475498,ce7f77415d731a7c,BP,BP,vis bp connect sutton,fuel,train
+475719,ce7f77415d731a7c,SHELL,SHELL,pos shell,fuel,train
+475764,ce7f77415d731a7c,BP,BP,bp connect sutton,fuel,train
+476420,ce7f77415d731a7c,OCTOPUS ENERGY,OCTOPUS_G,octopus energy ltd gas supply,utilities,train
+479758,751f970851042cbc,MEGABUS,MEGABUS,megabus,public_transport,validation
+480420,751f970851042cbc,BT,EE,dd ee,utilities,validation
+481038,751f970851042cbc,BT,EE,direct debit ee,utilities,validation
+481396,751f970851042cbc,MEGABUS,MEGABUS,megabus com,public_transport,validation
+481907,751f970851042cbc,MEGABUS,MEGABUS,vis megabus com,public_transport,validation
+482861,ade72de360ee960d,MOTOR FUEL GROUP,MFG,mfg halifax,fuel,train
+483123,ade72de360ee960d,FIRSTGROUP,FIRST_BUS,firstbus app halif,public_transport,train
+483327,ade72de360ee960d,MOTOR FUEL GROUP,MFG,motor fuel group gb,fuel,train
+483815,ade72de360ee960d,FIRSTGROUP,FIRST_BUS,firstbus app halifax,public_transport,train
+485557,0079703f63bafc85,STAGECOACH,STAGECOACH,vis stagecoach gloucester,public_transport,test
+487456,b0dcece0eae1e590,TRAINLINE,TRAINLINE,www thetrainline com derby,public_transport,train
+487576,b0dcece0eae1e590,FIRSTGROUP,FIRST_BUS,firstbus app derby,public_transport,train
+488641,2d3749aaa5d5c43a,E.ON NEXT,EON_Q,eon next gas topup,utilities,train
+489479,2d3749aaa5d5c43a,E.ON NEXT,EON_P,paypoint e on next elec,utilities,train
+489639,2d3749aaa5d5c43a,E.ON NEXT,EON_Q,card payment to eon next gas topup on apr,utilities,train
+492517,13aba435f8231ba3,FIRSTGROUP,TPE,transpennine ep,public_transport,train
+492685,13aba435f8231ba3,FIRSTGROUP,TPE,transpennine exp,public_transport,train
+492952,13aba435f8231ba3,BP,BP,pos bp connect,fuel,train
+493091,13aba435f8231ba3,FIRSTGROUP,TPE,transpennine exp on jun,public_transport,train
+493531,b66361592167eabf,GULF,GULF,gulf london gb,fuel,train
+494110,10c7a77660da3bca,SHELL,SHELL,shell truro,fuel,train
+494380,10c7a77660da3bca,SHELL,SHELL,shell truro on dec,fuel,train
+494515,e63be1146a217579,EDF ENERGY,EDF_Q,paypoint edf energy customers gas,utilities,train
+494933,e63be1146a217579,EDF ENERGY,EDF_P,paypoint edf energy elec,utilities,train
+495352,e63be1146a217579,MOTOR FUEL GROUP,MFG,contactless motor fuel group,fuel,train
+495632,e63be1146a217579,EDF ENERGY,EDF_P,edf energy customers elec topup gbr,utilities,train
+495963,e63be1146a217579,EDF ENERGY,EDF_Q,edf energy gas topup gb,utilities,train
+496026,e63be1146a217579,EDF ENERGY,EDF_Q,vis edf energy gas topup,utilities,train
+496331,e63be1146a217579,EDF ENERGY,EDF_Q,card payment to paypoint edf energy custo gb,utilities,train
+497655,b9f5b12caf9703a1,SAINSBURYS,SAINSBURYS_PFS,sainsburys pfs guildford,fuel,train
+499165,297f5f65a6487983,GOVIA,THAMESLINK,thameslink,public_transport,validation
+500647,f04ea2a9e63f341c,EDF ENERGY,EDF_D,dd edf energy,utilities,train
+501955,874e28dbb674517d,SAINSBURYS,SAINSBURYS_PFS,sainsburys petrol london gb,fuel,train
+502781,874e28dbb674517d,TFL,TFL_TRAVEL,tfl travel ch nnnnrklp,public_transport,train
+502986,874e28dbb674517d,PLUSNET,PLUSNET,dd plusnet,utilities,train
+504551,dc1763250a22caf6,FIRSTGROUP,FIRST_BUS,contactless firstbus app,public_transport,train
+507123,9b743d0fb25818e8,FIRSTGROUP,FIRST_BUS,firstbus app llandudno,public_transport,train
+507939,8b41562d13febc47,E.ON NEXT,EON_D,dd eon next,utilities,train
+508914,cdf2fdd7d7af1b10,FIRSTGROUP,FIRST_BUS,firstbus app glasgow,public_transport,train
+509531,cdf2fdd7d7af1b10,SHELL,SHELL,shell glasgow,fuel,train
+509764,cdf2fdd7d7af1b10,JET,JET,jet,fuel,train
+509846,cdf2fdd7d7af1b10,SPT,SPT_SUBWAY,spt subway glasgow,public_transport,train
+509893,cdf2fdd7d7af1b10,JET,JET,jet petrol glasgow,fuel,train
+510259,cdf2fdd7d7af1b10,JET,JET,jet petrol glasgow gb,fuel,train
+512312,9879f955ea68c3bf,SAINSBURYS,SAINSBURYS_PFS,vis sainsburys pfs edinburgh on apr,fuel,train
+512349,9879f955ea68c3bf,SAINSBURYS,SAINSBURYS_PFS,pos sainsburys petrol,fuel,train
+512757,9879f955ea68c3bf,SPT,SPT_SUBWAY,spt subway edinburgh,public_transport,train
+513262,534cf71a8f7810bf,TESCO,TESCO_PFS,tesco petrol birmingham,fuel,validation
+513426,534cf71a8f7810bf,TESCO,TESCO_PFS,tesco petrol birmingham gbr,fuel,validation
+513732,03c504da9cc9a646,OVO ENERGY,OVO_E,ovo energy elec,utilities,test
+515948,efc6b646ba1ed3ca,BP,BP,bp milton keynes,fuel,train
+516597,efc6b646ba1ed3ca,BP,BP_PULSE,bp pulse uk,utilities,train
+516927,efc6b646ba1ed3ca,BP,BP_PULSE,pos bp pulse uk gb,utilities,train
+517078,efc6b646ba1ed3ca,BP,BP,pos bp milton keynes on may,fuel,train
+517256,efc6b646ba1ed3ca,SHELL,SHELL_RECHARGE,vis shell recharge,utilities,train
+517489,efc6b646ba1ed3ca,OSPREY,OSPREY,osprey charging,utilities,train
+520022,eff98ceab41172fe,SAINSBURYS,SAINSBURYS_PFS,sainsburys pfs enfield,fuel,train
+522231,d7e769e2f866f22d,BT,BT,direct debit bt broadband,utilities,validation
+523143,582e4a70d7cb22db,BP,BP,bp connect slough gbr,fuel,train
+523453,582e4a70d7cb22db,OCTOPUS ENERGY,OCTOPUS_G,octopus energy ltd gas dd,utilities,train
+524958,f7816c19973a4a90,TESLA,TESLA_SC,tesla inc,utilities,validation
+527055,16e1ed361a9bb19b,ASDA,ASDA_PFS,asda pfs oxford,fuel,train
+528371,3665a7eb0b3e4153,TFL,TFL_TRAVEL,tfl travel ch on oct,public_transport,train
+529559,3665a7eb0b3e4153,SOUTHEASTERN,SOUTHEASTERN,southeastern kingston,public_transport,train
+530109,df942f81e04a35e3,TRAINLINE,TRAINLINE,trainline gbr,public_transport,train
+530300,df942f81e04a35e3,FIRSTGROUP,FIRST_BUS,vis firstbus app southampton,public_transport,train
+530648,df942f81e04a35e3,FIRSTGROUP,FIRST_BUS,first bus southampton,public_transport,train
+531334,31beeecf342a43a2,ASDA,ASDA_PFS,asda pfs leicester,fuel,train
+531692,31beeecf342a43a2,ASDA,ASDA_PFS,asda express petrol on jun,fuel,train
+532281,31beeecf342a43a2,ASDA,ASDA_PFS,asda express petrol on mar,fuel,train
+532295,31beeecf342a43a2,EAST MIDLANDS RAILWAY,EMR,east midlands railway,public_transport,train
+534161,989262e3d47fec06,TRAINLINE,TRAINLINE,www thetrainline com on apr,public_transport,train
+535963,ea561063df8d0b42,OCTOPUS ENERGY,OCTOPUS_E,dd octopus energy ltd electric a c,utilities,train
+536074,ea561063df8d0b42,SAINSBURYS,SAINSBURYS_PFS,sainsburys petrol taunton gbr,fuel,train
+539032,25e66be5bf4a3088,UNITED UTILITIES,UNITED_UTILITIES,dd united utilities dd,utilities,train
+539741,19110f94ad9c8972,BP,BP,vis bp southampton,fuel,train
+545896,738089201a9e58c8,E.ON NEXT,EON_Q,vis e on next energy gas topup,utilities,train
+545941,738089201a9e58c8,E.ON NEXT,EON_Q,e on next payg gas wejp,utilities,train
+548103,1ba6d6f8282cf667,BP,BP,bp oxford,fuel,train
+548533,1ba6d6f8282cf667,BP,BP,bp connect oxford,fuel,train
+548888,cccfdc4bdae62304,EDF ENERGY,EDF_D,dd edf energy dd,utilities,train
+549064,cccfdc4bdae62304,GO AHEAD,GO_AHEAD,go ahead bus wakefield,public_transport,train
+549436,cccfdc4bdae62304,EDF ENERGY,EDF_D,edf energy dd,utilities,train
+550132,492a21b020840c93,CURRYS,ID_MOBILE,direct debit id mobile,utilities,train
+550270,492a21b020840c93,BP,BP,bp conect ipswich,fuel,train
+550463,492a21b020840c93,EDF ENERGY,EDF_D,edf energy customrs dd,utilities,train
+551357,14dba08f8e6e5867,EDF ENERGY,EDF_Q,paypoint edf energy gas,utilities,train
+551364,14dba08f8e6e5867,FIRSTGROUP,AVANTI,avanti west coast,public_transport,train
+551500,14dba08f8e6e5867,EDF ENERGY,EDF_P,paypoint edf energy customers elec,utilities,train
+551753,14dba08f8e6e5867,EDF ENERGY,EDF_P,paypoint edf energy,utilities,train
+552030,14dba08f8e6e5867,EDF ENERGY,EDF_Q,edf energy customers payg gas,utilities,train
+554553,e28d438637bd08a0,ESSO,ESSO,esso plymouth servi,fuel,validation
+557488,30ef4d867e6067ff,OVO ENERGY,OVO_D,ovo,utilities,test
+561653,cda7e6b23168565b,OCTOPUS ENERGY,OCTOPUS_P,paypoint octopus energy elec,utilities,train
+561721,cda7e6b23168565b,FIRSTGROUP,FIRST_BUS,first bus guildford,public_transport,train
+561895,cda7e6b23168565b,SOUTHERN WATER,SOUTHERN_WATER,direct debit southern water,utilities,train
+561958,cda7e6b23168565b,OCTOPUS ENERGY,OCTOPUS_P,octopus energy elec topup gb,utilities,train
+561989,cda7e6b23168565b,SOUTHERN WATER,SOUTHERN_WATER,dd southern water,utilities,train
+562228,cda7e6b23168565b,NWF,NWF_FUELS,nwf fuels ltd,utilities,train
+562446,7bfe2df9a45fb366,APPLEGREEN,APPLEGREEN,contactless applegreen gbr,fuel,test
+563218,297ad8d2f56f658f,SHELL,SHELL,shell newport,fuel,train
+563622,297ad8d2f56f658f,VODAFONE,VOXI,dd voxi,utilities,train
+563997,297ad8d2f56f658f,SHELL,SHELL,pos shell newport gb,fuel,train
+568472,f18d8309be022e04,BP,BP,bp brighton,fuel,train
+569129,de4c2aed96f50a0b,TRANSPORT FOR WALES,TFW,transport for wales cardiff on mar,public_transport,train
+569577,de4c2aed96f50a0b,GO AHEAD,GO_AHEAD,go ahead bus cardiff,public_transport,train
+570512,a9734fa921b8ef70,BP,BP,bp newcastle,fuel,train
+573897,09b7cefc94b706db,BRITISH GAS,BRITISH_GAS_D,dd british gas,utilities,validation
+576681,02a52afb8c15d2ae,TRAINLINE,TRAINLINE,trainline portsmout,public_transport,train
+578389,c1fe44ba612d1cfe,SKY,SKY_MOBILE,sky mobile,utilities,test
+578898,c1fe44ba612d1cfe,STAGECOACH,STAGECOACH,stagecoach exeter,public_transport,test
+580279,2f0cb9e234e8f35a,TRANSLINK,TRANSLINK,translink metro,public_transport,train
+580829,1986e944d68ec399,TEXACO,TEXACO,texaco ipswich,fuel,test
+581243,1986e944d68ec399,TEXACO,TEXACO,contactless texaco ipswich,fuel,test
+581344,1986e944d68ec399,TEXACO,TEXACO,vis texaco,fuel,test
+581637,1986e944d68ec399,MORRISONS,MORRISONS_PFS,morrisons petrol ipswich,fuel,test
+584042,1dade9a14511bc18,GO AHEAD,GO_AHEAD,go ahead bus wolverhampton gb,public_transport,train
+584081,1dade9a14511bc18,FIRSTGROUP,FIRST_BUS,firstbus app wolverhampton,public_transport,train
+584830,1dade9a14511bc18,FIRSTGROUP,FIRST_BUS,firstbus app gbr,public_transport,train
+589108,e3607ee64b0c7b10,BP,BP,bp inverness on jan,fuel,train
+589276,e3607ee64b0c7b10,OCTOPUS ENERGY,OCTOPUS_E,direct debit octopus energy elec,utilities,train
+589445,e3607ee64b0c7b10,LOTHIAN,LOTHIAN,lothian buses inverness,public_transport,train
+590463,582de490591f23dc,POWER NI,POWER_NI_P,contactless paypoint powerni elec,utilities,validation
+591241,582de490591f23dc,POWER NI,POWER_NI_P,power ni elec topu,utilities,validation
+591365,582de490591f23dc,POWER NI,POWER_NI_P,paypoint powerni elec,utilities,validation
+592863,1a5643db0d9e32bc,SHELL,SHELL,card payment to shell,fuel,train
+593084,1a5643db0d9e32bc,GO AHEAD,GO_AHEAD,pos go ahead bus dundee,public_transport,train
+593596,1a5643db0d9e32bc,BP,BP,bp connect dundee,fuel,train
+596237,9c269048f6adfb95,VODAFONE,VODAFONE,dd vodafone ltd,utilities,train
+596290,9c269048f6adfb95,VODAFONE,VODAFONE,direct debit vodafone ltd,utilities,train
+598358,d6e26f7b33c86fb7,THAMES WATER,THAMES_WATER,dd thames water utilitie,utilities,train
+599570,29453cf3ec617b99,TEXACO,TEXACO,card payment to texaco sheffield,fuel,test
+599574,29453cf3ec617b99,TEXACO,TEXACO,contactless texaco sheffield,fuel,test
+600006,29453cf3ec617b99,TEXACO,TEXACO,texaco sheffield,fuel,test
+602734,8adde5d76e344d87,SPT,SPT_SUBWAY,contactless spt subway perth,public_transport,train
+602820,8adde5d76e344d87,FIRSTGROUP,FIRST_BUS,firstbus app perth,public_transport,train
+603028,8adde5d76e344d87,GO AHEAD,GO_AHEAD,go ahead bus perth,public_transport,train
+603076,8adde5d76e344d87,FIRSTGROUP,FIRST_BUS,contactless firstbus app perth,public_transport,train
+603179,8adde5d76e344d87,SPT,SPT_SUBWAY,spt subway perth,public_transport,train
+603767,8adde5d76e344d87,TRAINLINE,TRAINLINE,pos trainline com,public_transport,train
+603946,406037389b68f3f7,OCTOPUS ENERGY,OCTOPUS_E,octopus energy ltd elec d,utilities,train
+604517,406037389b68f3f7,OCTOPUS ENERGY,OCTOPUS_E,direct debit octopus energy ltd elec dd,utilities,train
+604857,406037389b68f3f7,GULF,GULF,vis gulf service stn,fuel,train
+604942,406037389b68f3f7,FIRSTGROUP,FIRST_BUS,pos firstbus app oxford,public_transport,train
+604959,406037389b68f3f7,OCTOPUS ENERGY,OCTOPUS_G,dd octopus energy gas dd,utilities,train
+605051,406037389b68f3f7,GULF,GULF,gulf service stn gbr,fuel,train
+605194,406037389b68f3f7,FIRSTGROUP,FIRST_BUS,firstbus app oxford gb,public_transport,train
+605394,406037389b68f3f7,GULF,GULF,gulf oxford,fuel,train
+605527,406037389b68f3f7,SHELL,SHELL,shell oxford,fuel,train
+605712,406037389b68f3f7,OCTOPUS ENERGY,OCTOPUS_G,direct debit octopus energy gas dd,utilities,train
+608223,699a2f45030be388,GRIDSERVE,GRIDSERVE,gridserve elec hwy,utilities,validation
+610739,6ea2abaa8d1c41f6,JET,JET,jet petrol,fuel,train
+610949,6ea2abaa8d1c41f6,OCTOPUS ENERGY,OCTOPUS_D,direct debit octops energy ltd,utilities,train
+611249,56f790c97c13089c,UNITED UTILITIES,UNITED_UTILITIES,direct debit united utilities w,utilities,train
+612329,56f790c97c13089c,FLOGAS,FLOGAS,flogas britain,utilities,train
+612555,56f790c97c13089c,EDF ENERGY,EDF_D,dd edf energy customers,utilities,train
+616887,58f1f810bfa3cf6a,MOTOR FUEL GROUP,MFG,mfg doncaster,fuel,train
+618011,bd71e61ec299ecf5,SHELL,SHELL,shell wakefield gbr,fuel,train
+618837,bd71e61ec299ecf5,OCTOPUS ENERGY,OCTOPUS_G,octopus energy ltd g,utilities,train
+619222,bd71e61ec299ecf5,SHELL,SHELL,shell wakefield,fuel,train
+619245,bd71e61ec299ecf5,SHELL,SHELL,vis shell wakefield on mar,fuel,train
+619447,bd71e61ec299ecf5,EDF ENERGY,EDF_E,edf energy electricity,utilities,train
+619756,bd71e61ec299ecf5,SHELL,SHELL,contactless shell wakfield,fuel,train
+620516,e5d7564d00c6820b,ARRIVA,ARRIVA,arriva bus app newcastle,public_transport,test
+620518,e5d7564d00c6820b,SKY,SKY,direct debit sky uk limited,utilities,test
+622504,9cbb1abc38d5643a,BP,BP_PULSE,bp pulse,utilities,train
+623069,9cbb1abc38d5643a,SHELL,SHELL,shell southend,fuel,train
+623211,0d5334f8e82db775,TRAINLINE,TRAINLINE,trainlne,public_transport,train
+626982,8445e90b4a2fd531,E.ON NEXT,EON_E,eon next elec dd,utilities,train
+627264,8445e90b4a2fd531,SAINSBURYS,SAINSBURYS_PFS,sainsburys pfs inver,fuel,train
+627460,8445e90b4a2fd531,SAINSBURYS,SAINSBURYS_PFS,sainsburys petrol inverness,fuel,train
+627762,8445e90b4a2fd531,SAINSBURYS,SAINSBURYS_PFS,card payment to sainsburys pfs inverness,fuel,train
+630824,94c325e315695078,VODAFONE,VODAFONE,vdafone ltd,utilities,train
+631365,94c325e315695078,FIRSTGROUP,FIRST_BUS,vis firstbus app warrington,public_transport,train
+632276,ac82afaa3810ab2b,SHELL,SHELL,shell nottingham,fuel,train
+632465,ac82afaa3810ab2b,EDF ENERGY,EDF_D,edf energy customers dual fuel,utilities,train
+633376,5aca5fbf5df458e0,WESSEX WATER,WESSEX_WATER,wessex water,utilities,train
+634060,5aca5fbf5df458e0,OCTOPUS ENERGY,OCTOPUS_E,dd octopus energy elec d,utilities,train
+634230,5aca5fbf5df458e0,OCTOPUS ENERGY,OCTOPUS_G,direct debit octopus energy ltd gas a c,utilities,train
+634471,5aca5fbf5df458e0,OCTOPUS ENERGY,OCTOPUS_E,direct debit octopus energy elec dd,utilities,train
+634793,5aca5fbf5df458e0,FIRSTGROUP,GWR,gwr sskxnx,public_transport,train
+635174,598d3ddfbf44683e,EDF ENERGY,EDF_G,edf energy gas,utilities,train
+635466,598d3ddfbf44683e,BP,BP,bp connect london,fuel,train
+635771,598d3ddfbf44683e,BP,BP,contactless bp,fuel,train
+636878,598d3ddfbf44683e,EDF ENERGY,EDF_G,dd edf energy gas,utilities,train
+639367,48817b516eb04fd3,STAGECOACH,STAGECOACH,stagecoac bus,public_transport,test
+641200,05e2ee3095a858a3,GREATER ANGLIA,GREATER_ANGLIA,greater anglia southend,public_transport,train
+642849,81c30c862c1b04ed,BP,BP,bp colchester,fuel,train
+643685,6dea982414fae4e0,ASDA,ASDA_PFS,asda petrol ipswich on dec,fuel,train
+643688,6dea982414fae4e0,OCTOPUS ENERGY,OCTOPUS_D,direct debit octopus energy ltd d,utilities,train
+643864,6dea982414fae4e0,GO AHEAD,GO_AHEAD,card payment to go ahead bus,public_transport,train
+644305,6dea982414fae4e0,JET,JET,jet petrol on oct,fuel,train
+648544,7841e3d3029bbe0c,OVO ENERGY,OVO_E,dd ovo electricity,utilities,test
+649759,b91caa014f05cf2f,OCTOPUS ENERGY,OCTOPUS_D,octopus energy dualfuel,utilities,train
+651298,e9fdc69cbf1b61af,OCTOPUS ENERGY,OCTOPUS_E,dd octopus energy electricity,utilities,train
+652127,e9fdc69cbf1b61af,BP,BP,bp oldham on apr,fuel,train
+652339,e9fdc69cbf1b61af,OCTOPUS ENERGY,OCTOPUS_G,octopus energy lt gas d,utilities,train
+652484,e9fdc69cbf1b61af,OCTOPUS ENERGY,OCTOPUS_G,direct debit octopus energy ltd gas dd,utilities,train
+652945,4475ced43c10e6a4,BP,BP,bp connect cardiff,fuel,train
+653324,4475ced43c10e6a4,JET,JET,jet cardiff,fuel,train
+653535,4475ced43c10e6a4,JET,JET,contactless jet petrol,fuel,train
+653881,4475ced43c10e6a4,JET,JET,jet cardiff on apr,fuel,train
+654645,4475ced43c10e6a4,OCTOPUS ENERGY,OCTOPUS_D,octopus energy dual fuel,utilities,train
+655699,2c50fcb31912f0b9,SEVERN TRENT WATER,SEVERN_TRENT,seern trent water,utilities,test
+655844,2c50fcb31912f0b9,SKY,SKY_MOBILE,direct debit sky mobile,utilities,test
+657058,9fef569d6ccc3d44,UTILITA ENERGY,UTILITA_P,paypoint utilita energy elec,utilities,train
+657194,9fef569d6ccc3d44,TRAINLINE,TRAINLINE,trainline com chelmsford,public_transport,train
+657204,9fef569d6ccc3d44,UTILITA ENERGY,UTILITA_P,paypoint utilita energy,utilities,train
+657234,9fef569d6ccc3d44,UTILITA ENERGY,UTILITA_Q,pos utilita payg gas,utilities,train
+657344,9fef569d6ccc3d44,FIRSTGROUP,FIRST_BUS,card payment to first bus chelmsford,public_transport,train
+657659,9fef569d6ccc3d44,UTILITA ENERGY,UTILITA_P,paypoint utilita energy elec gbr,utilities,train
+657712,9fef569d6ccc3d44,UTILITA ENERGY,UTILITA_P,utilita energy payg,utilities,train
+657791,9fef569d6ccc3d44,UTILITA ENERGY,UTILITA_P,utilita elec topup,utilities,train
+657925,9fef569d6ccc3d44,UTILITA ENERGY,UTILITA_P,pos paypoint utilita energy elec,utilities,train
+657967,9fef569d6ccc3d44,UTILITA ENERGY,UTILITA_Q,utilita payg gas,utilities,train
+658286,9fef569d6ccc3d44,UTILITA ENERGY,UTILITA_Q,utilita energy gas topup qzrpcg,utilities,train
+660141,6d84fe72adfcebaf,ARRIVA,ARRIVA,arriva doncaster,public_transport,test
+660394,6d84fe72adfcebaf,TEXACO,TEXACO,texaco doncaster,fuel,test
+661258,b59b1968b37ec8d3,ANGLIAN WATER,ANGLIAN_WATER,direct debit anglian water,utilities,validation
+661939,b59b1968b37ec8d3,NATIONAL EXPRESS,NATIONAL_EXPRESS,national express,public_transport,validation
+662653,34fb3c5b7edcd5f3,PLUSNET,PLUSNET,direct debit plusnet plc,utilities,train
+667815,25d1f9ac2ad715f9,BP,BP,bp st albans,fuel,train
+667831,25d1f9ac2ad715f9,BP,BP,bp connect st albans on mar,fuel,train
+668388,937579f2cfe29f34,GOVIA,SOUTHERN_RAIL,southern rail bromley,public_transport,validation
+670148,3ee8a1e8e9264877,TEXACO,TEXACO,card payment to texaco gb,fuel,test
+671275,dbaa5f1103a8095b,E.ON NEXT,EON_P,e on next energy elec topup ageguf,utilities,train
+671395,dbaa5f1103a8095b,E.ON NEXT,EON_Q,paypoint eon next gas gbr,utilities,train
+671426,dbaa5f1103a8095b,JET,JET,jet petrol carlisle,fuel,train
+671710,dbaa5f1103a8095b,E.ON NEXT,EON_Q,e on next energy payg gas,utilities,train
+671968,dbaa5f1103a8095b,E.ON NEXT,EON_Q,contactless paypoint eon next gas,utilities,train
+672150,dbaa5f1103a8095b,FIRSTGROUP,AVANTI,avanti west coast on jan,public_transport,train
+672241,dbaa5f1103a8095b,E.ON NEXT,EON_P,e on next energy elec topup ngnqtyz,utilities,train
+672325,dbaa5f1103a8095b,E.ON NEXT,EON_P,e on next payg elec,utilities,train
+672529,dbaa5f1103a8095b,E.ON NEXT,EON_P,contactless e on next energy elec,utilities,train
+672567,dbaa5f1103a8095b,BP,BP,bp carlisle,fuel,train
+672581,dbaa5f1103a8095b,E.ON NEXT,EON_P,e on next energy elec topup,utilities,train
+672688,dbaa5f1103a8095b,E.ON NEXT,EON_Q,paypoint eon next g,utilities,train
+673068,dbaa5f1103a8095b,E.ON NEXT,EON_P,paypoint eon next elec,utilities,train
+673463,31c4c78787e5e025,UNITED UTILITIES,UNITED_UTILITIES,direct debit united utilities wate,utilities,train
+674592,1ba4d38e51e9076f,TRAINLINE,TRAINLINE,trainline walsall,public_transport,train
+674752,1ba4d38e51e9076f,TRAINLINE,TRAINLINE,card payment to trainline walsall,public_transport,train
+675106,1ba4d38e51e9076f,FIRSTGROUP,FIRST_BUS,first bus walsall,public_transport,train
+675789,36156af8cd10f9d5,FIRSTGROUP,FIRST_BUS,firstbus app gloucestr,public_transport,train
+676931,ccb4b443e984906a,TRANSPORT FOR WALES,TFW,transport for wales ns,public_transport,train
+680028,3eb784ea94a2e8b3,SAINSBURYS,SAINSBURYS_PFS,sainsburys pfs gbr,fuel,train
+680957,eae2ae7367ad6257,BT,EE,direct debit ee limited,utilities,validation
+681404,eae2ae7367ad6257,TESCO,TESCO_PFS,vis tesco pfs bolton,fuel,validation
+682140,eae2ae7367ad6257,TESCO,TESCO_PFS,tesco petrol bolton gbr,fuel,validation
+684220,8be5396c1bb13ebf,SES WATER,SES_WATER,dd ses water,utilities,train
+686588,b8cff71f0ee491e7,PLUSNET,PLUSNET,plusnet plc,utilities,train
+691578,8b07ee357e3d0e68,BP,BP,bp connect liverpool,fuel,train
+693170,9b3c2e48cd4d1b1b,BP,BP,card payment to bp swansea,fuel,train
+693301,9b3c2e48cd4d1b1b,BP,BP,bp swansea gbr,fuel,train
+694023,9b3c2e48cd4d1b1b,BP,BP,bp connect sw,fuel,train
+695351,19581a60b41ff145,TESCO,TESCO_PFS,tesco petrol milton keynes,fuel,validation
+696189,6d0ceb715553d11b,POWER NI,POWER_NI_E,power ni electric a c,utilities,validation
+697558,56419f78eb44b79d,JET,JET,jet aberdeen,fuel,train
+702007,86bda224bf6cd77d,FIRSTGROUP,FIRST_BUS,first bus southampt,public_transport,train
+702616,86bda224bf6cd77d,ASDA,ASDA_PFS,pos asda express petro,fuel,train
+706014,081a821bd648ad05,SAINSBURYS,SAINSBURYS_PFS,sainsburys pfs kirkwall,fuel,train
+706034,081a821bd648ad05,SAINSBURYS,SAINSBURYS_PFS,sainsburys petrol kirkwall,fuel,train
+706332,081a821bd648ad05,OCTOPUS ENERGY,OCTOPUS_Q,vis octopus energy ltd payg gas,utilities,train
+706766,081a821bd648ad05,OCTOPUS ENERGY,OCTOPUS_Q,octopus energy ltd p,utilities,train
+706907,081a821bd648ad05,OCTOPUS ENERGY,OCTOPUS_Q,octopus energy ltd pay,utilities,train
+707161,081a821bd648ad05,UTILITA ENERGY,UTILITA_P,utilita energy elec topu,utilities,train
+707167,081a821bd648ad05,UTILITA ENERGY,UTILITA_P,utilita energy elec topup,utilities,train
+709590,0b4ce36dd2e79a99,WEST MIDLANDS METRO,WM_METRO,west midlands metro birmingham,public_transport,validation
+711048,d2ed1fc254f934b4,EDF ENERGY,EDF_E,edf energy electric,utilities,train
+711257,d2ed1fc254f934b4,JET,JET,contactless jet,fuel,train
+711722,d2ed1fc254f934b4,EDF ENERGY,EDF_E,direct debit edf energy electric a c,utilities,train
+711825,d2ed1fc254f934b4,GULF,GULF,gulf leicester,fuel,train
+713342,f97aa912b8ddc76b,WEST MIDLANDS METRO,WM_METRO,nx west midlands,public_transport,validation
+713703,f97aa912b8ddc76b,WEST MIDLANDS METRO,WM_METRO,nx west midlands on jul,public_transport,validation
+714249,7430ea7461e9bd66,TRAINLINE,TRAINLINE,vis trainline com sheffie,public_transport,train
+714563,7430ea7461e9bd66,E.ON NEXT,EON_E,direct debit e on next electric a c,utilities,train
+714826,7430ea7461e9bd66,E.ON NEXT,EON_E,e on next electric ac,utilities,train
+715552,7430ea7461e9bd66,E.ON NEXT,EON_G,e on next energy ga,utilities,train
+716117,9d5e4003866a670d,OCTOPUS ENERGY,OCTOPUS_E,octopus energy electricity,utilities,train
+716138,9d5e4003866a670d,OCTOPUS ENERGY,OCTOPUS_E,octopus energy elect,utilities,train
+717277,9d5e4003866a670d,OCTOPUS ENERGY,OCTOPUS_E,octopus energy electrici,utilities,train
+718000,d3737dd086570acd,BRITISH GAS,BRITISH_GAS_G,british gas gas,utilities,validation
+718114,d3737dd086570acd,NATIONAL EXPRESS,NATIONAL_EXPRESS,national express gb,public_transport,validation
+720014,e624ff79d1ee138b,BP,BP,bp gbr,fuel,train
+720757,e624ff79d1ee138b,BP,BP,card payment to bp on may,fuel,train
+724088,c23208e5d5061742,BT,BT,dd bt,utilities,validation
+725917,aeecc9f5ff7615f4,BRISTOL WATER,BRISTOL_WATER,bristol water,utilities,train
+727187,c3f61681751d6cb5,EDF ENERGY,EDF_D,direct debit edf energy,utilities,train
+727713,c3f61681751d6cb5,JET,JET,card payment to jet petrol hull,fuel,train
+727745,c3f61681751d6cb5,SAINSBURYS,SAINSBURYS_PFS,sainsburys petrol on oct,fuel,train
+727968,c3f61681751d6cb5,TRAINLINE,TRAINLINE,trainline com hull,public_transport,train
+728222,c3f61681751d6cb5,JET,JET,jet hull,fuel,train
+729067,26fc9c33e256e057,TESCO,TESCO_PFS,pos tesco pfs hereford,fuel,validation
+730715,9360202aee2eddc4,GULF,GULF,gulf rochester,fuel,train
+731542,9360202aee2eddc4,GULF,GULF,gulf service stn on apr,fuel,train
+732169,3f8ff6ebfb0b9b0d,PLUSNET,PLUSNET,direct debit plusnet,utilities,train
+733282,3f8ff6ebfb0b9b0d,ASDA,ASDA_PFS,asda pfs hemel hempstead,fuel,train
+734123,083d540714927d5c,NORTHERN,NORTHERN,vis northern trains pre,public_transport,test
+734431,3a3c3552024ce307,YORKSHIRE WATER,YORKSHIRE_WATER,dd yorkshire water,utilities,train
+736678,3d65f3d422a8689a,TRAINLINE,TRAINLINE,trainline stoke,public_transport,train
+737497,e7b2c733eabfe171,SCOTTISHPOWER,SCOTTISHPOWER_Q,scottishpower gas topup,utilities,test
+737607,e7b2c733eabfe171,SCOTTISHPOWER,SCOTTISHPOWER_P,scottish power elec,utilities,test
+737624,e7b2c733eabfe171,SCOTTISHPOWER,SCOTTISHPOWER_P,scottish power elec topu,utilities,test
+737802,e7b2c733eabfe171,SCOTTISHPOWER,SCOTTISHPOWER_P,scottish power elec topup gb,utilities,test
+737853,e7b2c733eabfe171,SKY,SKY,direct debit sky digital,utilities,test
+737946,e7b2c733eabfe171,SCOTTISHPOWER,SCOTTISHPOWER_P,scottishpower payg elec,utilities,test
+737955,e7b2c733eabfe171,SCOTTISHPOWER,SCOTTISHPOWER_P,scottishpower payg elec ynzuve,utilities,test
+738159,e7b2c733eabfe171,SCOTTISHPOWER,SCOTTISHPOWER_P,scottish power elec topup,utilities,test
+738762,e7b2c733eabfe171,SCOTTISHPOWER,SCOTTISHPOWER_Q,paypoint scottish power,utilities,test
+738863,e7b2c733eabfe171,SCOTTISHPOWER,SCOTTISHPOWER_Q,vis scottishpower gas topup p,utilities,test
+738909,e7b2c733eabfe171,SCOTTISHPOWER,SCOTTISHPOWER_Q,scottishpower gas topup gb,utilities,test
+739057,e7b2c733eabfe171,SCOTTISHPOWER,SCOTTISHPOWER_Q,paypoint scottish power gas,utilities,test
+739526,480b5ef0c26cff36,SHELL,SHELL_ENERGY_D,shell energy dual fuel,utilities,train
+741949,734dc07a29b1f5d9,ARRIVA,ARRIVA,arriva liverpool,public_transport,test
+745965,a532d1d965952e06,FIRSTGROUP,FIRST_BUS,first bus newcastle,public_transport,train
+746173,a532d1d965952e06,FIRSTGROUP,FIRST_BUS,first bus newcastle on may,public_transport,train
+746926,3ffe07697f8d314b,TFL,TFL_CYCLE,tfl cycle hire on jun,public_transport,train
+747097,3ffe07697f8d314b,EDF ENERGY,EDF_D,edf energy customer,utilities,train
+747529,3ffe07697f8d314b,ASDA,ASDA_PFS,asda petrol london,fuel,train
+748302,3ffe07697f8d314b,C2C,C2C,rail,public_transport,train
+751414,c9309fdb530a8d1a,FIRSTGROUP,TPE,vis transpennine exp gbr,public_transport,train
+753253,e94fda56887f8525,OCTOPUS ENERGY,BULB_D,bulb dual fuel,utilities,train
+755918,e3ef5a53fa550520,GULF,GULF,pos gulf service stn gb,fuel,train
+761266,c3a68927793bea31,GOVIA,THAMESLINK,thameslink brighton,public_transport,validation
+762730,37271c091b04b1cf,BRITISH GAS,BRITISH_GAS_D,british gas,utilities,validation
+765991,9750e75e6cd529b6,STAGECOACH,STAGECOACH,card payment to stagecoach,public_transport,test
+766419,9750e75e6cd529b6,STAGECOACH,STAGECOACH,stagecoach bus por gbr,public_transport,test
+768248,2d8fb87713246fe7,SAINSBURYS,SAINSBURYS_PFS,sainsburys petrol on aug,fuel,train
+768266,2d8fb87713246fe7,SAINSBURYS,SAINSBURYS_PFS,sainsburys pfs bir,fuel,train
+768317,2d8fb87713246fe7,SAINSBURYS,SAINSBURYS_PFS,sainsburys pfs birmingham,fuel,train
+768539,2d8fb87713246fe7,SAINSBURYS,SAINSBURYS_PFS,sainsburys pfs birming on jul,fuel,train
+768651,2d8fb87713246fe7,ASDA,ASDA_PFS,card payment to asda express petrol birmi gb,fuel,train
+770884,a9bf501722b815b6,THAMES WATER,THAMES_WATER,direct debit thames water utilities dd,utilities,train
+771862,2250f99e293c041f,CARDIFF BUS,CARDIFF_BUS,cardiff bus,public_transport,validation
+771890,2250f99e293c041f,BRITISH GAS,BRITISH_GAS_P,contactless british gas payg el,utilities,validation
+772507,a92d2cb8827523d1,FIRSTGROUP,AVANTI,avanti west coast edinburgh,public_transport,train
+773545,f7806995d34fd8bf,BP,BP_PULSE,contactless bp pulse,utilities,train
+773769,c597fedbf8dda179,BP,BP,bp peterborough,fuel,train
+774634,c597fedbf8dda179,BP,BP,bp connect peterborough,fuel,train
+774662,c597fedbf8dda179,ASDA,ASDA_PFS,asda pfs peteboro,fuel,train
+775502,d72ef0b3f3e6fb9f,MORRISONS,MORRISONS_PFS,morrisons petrol gbr,fuel,test
+778104,ca2c0753f3e5fd79,FIRSTGROUP,FIRST_BUS,firstbus app doncaster,public_transport,train
+779239,2f5377e431337329,TFL,TFL_TRAVEL,card payment to tfl gov ukcp,public_transport,train
+779593,2f5377e431337329,ASDA,ASDA_PFS,pos asda pfs,fuel,train
+779678,2f5377e431337329,TFL,TFL_TRAVEL,tfl gov uk cp on jun,public_transport,train
+779747,2f5377e431337329,TFL,TFL_TRAVEL,tfl travel ch hwgxfy on aug,public_transport,train
+780624,2f5377e431337329,ASDA,ASDA_PFS,asda pfs on sep,fuel,train
+781400,43de4f18895cb3d9,ASDA,ASDA_PFS,asda petrol coventry,fuel,train
+784640,739e6a2ecf924e12,EDF ENERGY,EDF_G,edf energy customers gas a c,utilities,train
+789912,c12218d1ae1d88b6,UTILITA ENERGY,UTILITA_G,utilita gas a c,utilities,train
+790070,c12218d1ae1d88b6,UTILITA ENERGY,UTILITA_G,dd utilita gas a c,utilities,train
+793271,f3bb2d4033a1640e,ASDA,ASDA_PFS,asda pfs bradford,fuel,train
+796908,e40220ab714efa79,JET,JET,jet chelmsford,fuel,train
+797098,e40220ab714efa79,E.ON NEXT,EON_E,eon next elec,utilities,train
+797550,e40220ab714efa79,JET,JET,jet petrol chelmsford,fuel,train
+798135,e40220ab714efa79,JET,JET,jet chelmsford on jun,fuel,train
+798348,8863f5fd4962fa26,TFL,TFL_TRAVEL,tfl travel charge on jun,public_transport,train
+798869,8863f5fd4962fa26,TFL,TFL_TRAVEL,tfl travel ch vwnplm on jul,public_transport,train
+798976,8863f5fd4962fa26,E.ON NEXT,EON_G,e on next energy gas dd,utilities,train
+799050,8863f5fd4962fa26,TRAINLINE,TRAINLINE,contactless www thetrainline com lond on nov,public_transport,train
+799282,8863f5fd4962fa26,TFL,TFL_TRAVEL,vis tfl travel ch agycjp,public_transport,train
+800320,8863f5fd4962fa26,TFL,TFL_TRAVEL,tfl gov uk cp on apr,public_transport,train
+803223,93bdf08eebd69268,MOTOR FUEL GROUP,MFG,motor fuel group canterbury,fuel,train
+803422,93bdf08eebd69268,SOUTHEASTERN,SOUTHEASTERN,southeastern ljlmtudg,public_transport,train
+803644,93bdf08eebd69268,OCTOPUS ENERGY,OCTOPUS_G,octopus energy gas a c,utilities,train
+804625,93bdf08eebd69268,FIRSTGROUP,FIRST_BUS,first bus canterbury,public_transport,train
+804830,a98658f54741bb9e,OCTOPUS ENERGY,OCTOPUS_Q,paypoint octopus e,utilities,train
+804858,a98658f54741bb9e,OCTOPUS ENERGY,OCTOPUS_Q,card payment to paypoint octopus energy ltd gas,utilities,train
+805580,a98658f54741bb9e,OCTOPUS ENERGY,OCTOPUS_P,paypoint octopus energy elec on aug,utilities,train
+806732,a98658f54741bb9e,TFL,TFL_TRAVEL,card payment to tfl travel charge,public_transport,train
+806860,a98658f54741bb9e,OCTOPUS ENERGY,OCTOPUS_Q,paypoint octopus energy on sep,utilities,train
+807790,384d6b84f49dc817,OVO ENERGY,OVO_G,ovo gas supply,utilities,test
+808813,8ae6de1d2d30153c,STAGECOACH,STAGECOACH,stagecoach gbr,public_transport,test
+811033,3be53795f9686b71,STAGECOACH,STAGECOACH,stagecoach gb,public_transport,test
+811415,209be858700a12d4,SCOTTISHPOWER,SCOTTISHPOWER_P,paypoint scottish power elec,utilities,test
+811782,209be858700a12d4,ARRIVA,ARRIVA,arriva portsmouth,public_transport,test
+811985,209be858700a12d4,SCOTTISHPOWER,SCOTTISHPOWER_P,scottishpower elec topup,utilities,test
+812242,209be858700a12d4,SCOTTISHPOWER,SCOTTISHPOWER_P,paypoint scottish power elec on dec,utilities,test
+815810,1889ab8a941f8474,BP,BP,bp connect cambridge,fuel,train
+816471,c8546be93a7f2da7,STAGECOACH,STAGECOACH,stagecoach paisley,public_transport,test
+817377,c8546be93a7f2da7,MORRISONS,MORRISONS_PFS,wm morrison pfs paisley,fuel,test
+818018,aa96c7c46493fef0,THAMES WATER,THAMES_WATER,dd thames water dd,utilities,train
+818772,83c6617309bbb745,NORTHERN,NORTHERN,northern rail york,public_transport,test
+820012,cf6aae95cf2c4b4e,TEXACO,TEXACO,texaco bristol,fuel,test
+824367,6190005873764d67,SSE AIRTRICITY,SSE_AIRTRICITY_P,sse airtricity payg elec,utilities,train
+824452,6190005873764d67,SSE AIRTRICITY,SSE_AIRTRICITY_P,sse airtricity payg e,utilities,train
+824719,6190005873764d67,SSE AIRTRICITY,SSE_AIRTRICITY_P,sse airtricity elec topup,utilities,train
+824975,6190005873764d67,SSE AIRTRICITY,SSE_AIRTRICITY_P,sse airtricity payg,utilities,train
+827900,f0ef1833020f449a,ARRIVA,ARRIVA,arriva exeter,public_transport,test
+829030,4131e3bd7334b5a1,TRAINLINE,TRAINLINE,trainline com glouce,public_transport,train
+829131,4131e3bd7334b5a1,BP,BP,bp connect glou,fuel,train
+829180,4131e3bd7334b5a1,FIRSTGROUP,FIRST_BUS,firstbus app gloucester,public_transport,train
+829697,fd0103447e983c09,ARRIVA,ARRIVA,arriva gloucester,public_transport,test
+829907,963e41608364111b,OVO ENERGY,OVO_E,ovo energy electricity,utilities,test
+831248,963e41608364111b,ARRIVA,ARRIVA,pos arriva,public_transport,test
+831421,963e41608364111b,OVO ENERGY,OVO_E,direct debit ovo energy electricity,utilities,test
+831628,775d0713522a58cb,TFL,TFL_TRAVEL,tfl travel ch on dec,public_transport,train
+831682,775d0713522a58cb,TFL,TFL_TRAVEL,tfl trave ch gbr,public_transport,train
+832251,775d0713522a58cb,TFL,TFL_TRAVEL,tfl travel ch on jun,public_transport,train
+832933,775d0713522a58cb,TFL,TFL_TRAVEL,tfl travel ch on mar,public_transport,train
+832979,775d0713522a58cb,TRAINLINE,TRAINLINE,trainline com kingston,public_transport,train
+833163,775d0713522a58cb,TFL,TFL_TRAVEL,card payment to tfl travel ch on oct,public_transport,train
+833198,775d0713522a58cb,TRAINLINE,TRAINLINE,vis trainline kingston,public_transport,train
+833791,7391d061305cefe5,ASDA,ASDA_PFS,asda petrol roches,fuel,train
+834185,7391d061305cefe5,THAMES WATER,THAMES_WATER,thames water utili,utilities,train
+834693,e174816c5f907807,MAXOL,MAXOL,maxol service stn,fuel,validation
+834833,e174816c5f907807,POWER NI,POWER_NI_P,paypoint powerni el,utilities,validation
+834884,e174816c5f907807,POWER NI,POWER_NI_P,paypoint powerni elec gb,utilities,validation
+835260,e174816c5f907807,POWER NI,POWER_NI_P,contactless power ni elec topup gbr,utilities,validation
+835458,e174816c5f907807,POWER NI,POWER_NI_P,paypoint powerni e,utilities,validation
+835763,e174816c5f907807,MAXOL,MAXOL,pos maxol service stn,fuel,validation
+836913,1d9668da7053b481,ESSO,ESSO,esso glasgowservice stn,fuel,validation
+837966,062d6b45c9f72b8b,JET,JET,jet petrol london gbr,fuel,train
+837996,062d6b45c9f72b8b,JET,JET,jet petrol london,fuel,train
+839504,f3b547319752eca3,SSE AIRTRICITY,SSE_AIRTRICITY_Q,sse airtricity payg gas,utilities,train
+839718,f3b547319752eca3,SSE AIRTRICITY,SSE_AIRTRICITY_Q,sse airtricity payg g,utilities,train
+839757,f3b547319752eca3,BUDGET ENERGY,BUDGET_ENERGY_P,budget energy payg elec,utilities,train
+839768,f3b547319752eca3,BUDGET ENERGY,BUDGET_ENERGY_P,budget energy payg,utilities,train
+840209,f3b547319752eca3,BUDGET ENERGY,BUDGET_ENERGY_P,vis budget energy payg elec,utilities,train
+840347,f3b547319752eca3,SSE AIRTRICITY,SSE_AIRTRICITY_Q,sse airtricity payg ga,utilities,train
+840887,418b9b89d0e72833,E.ON NEXT,EON_D,eon next dd,utilities,train
+842961,0f5450b362491ca3,TRAINLINE,TRAINLINE,www thetrainline com lon,public_transport,train
+844194,0f5450b362491ca3,TFL,TFL_TRAVEL,tfl gov uk cp on jul,public_transport,train
+844265,0f5450b362491ca3,TRAINLINE,TRAINLINE,www thetrainline com london on sep,public_transport,train
+847439,1efabb7091a7f39c,STAGECOACH,STAGECOACH,stagecoach paisley gbr,public_transport,test
+850702,40b5bd063797c502,TRAINLINE,TRAINLINE,trainline peterborough,public_transport,train
+851212,40b5bd063797c502,TRAINLINE,TRAINLINE,www thetrainline com peterborough,public_transport,train
+852189,1680a30af0bc5463,BT,BT,bt group plc broadban,utilities,validation
+856728,b7eca3576b0d3e20,OCTOPUS ENERGY,BULB_D,bulb dd,utilities,train
+858039,b7eca3576b0d3e20,NEXUS,NEXUS,nexus pop,public_transport,train
+861305,dffcd5fb7a166060,SOUTH WEST WATER,SOUTH_WEST_WATER,dd south west water,utilities,train
+861477,dffcd5fb7a166060,FIRSTGROUP,FIRST_BUS,first bus truro,public_transport,train
+861761,dffcd5fb7a166060,TRAINLINE,TRAINLINE,trainline gb,public_transport,train
+862051,dffcd5fb7a166060,ASDA,ASDA_PFS,asda pfs truro,fuel,train
+863275,85565a20044545a2,THAMES WATER,THAMES_WATER,dd thames water,utilities,train
+864777,85565a20044545a2,TFL,TFL_CYCLE,pos santander cycles on oct,public_transport,train
+867961,c9320b62110e2dae,OCTOPUS ENERGY,OCTOPUS_Q,octopus energy ltd gas topup,utilities,train
+868377,c9320b62110e2dae,OCTOPUS ENERGY,OCTOPUS_P,paypoint octopus energy ltd elec,utilities,train
+869068,c9320b62110e2dae,MOTOR FUEL GROUP,MFG,motor fuel grou edinburgh,fuel,train
+870056,28cb10f9fc8f16fb,TRAINLINE,TRAINLINE,trainline wakefield,public_transport,train
+871777,106be12048465124,VODAFONE,VODAFONE,dd vodafone uk,utilities,train
+872090,106be12048465124,OCTOPUS ENERGY,OCTOPUS_G,dd octopus energy gas a c,utilities,train
+872713,106be12048465124,OCTOPUS ENERGY,OCTOPUS_G,direct debit octopus energy gas a c,utilities,train
+878303,e08316ead5413cc7,TESCO,TESCO_PFS,tesco pfs leiceste,fuel,validation
+878822,e08316ead5413cc7,ESSO,ESSO,esso leicester,fuel,validation
+879215,e08316ead5413cc7,BRITISH GAS,BRITISH_GAS_D,direct debit british gas,utilities,validation
+879963,13f5010220bbb028,SAINSBURYS,SAINSBURYS_PFS,sainsburys petrol l,fuel,train
+880097,13f5010220bbb028,GO AHEAD,GO_AHEAD,go ahead bus llandudn,public_transport,train
+880131,13f5010220bbb028,OCTOPUS ENERGY,BULB_D,bulb energy,utilities,train
+880267,13f5010220bbb028,BP,BP,contactless bp connect llandudno,fuel,train
+880522,13f5010220bbb028,BP,BP,bp connect llandud,fuel,train
+884016,721ae01ecd18eab4,TFL,TFL_TRAVEL,tfl travelch gbr,public_transport,train
+884028,721ae01ecd18eab4,TFL,TFL_TRAVEL,tfl travel ch puqxmq,public_transport,train
+887061,a06c4260d687d4fa,MOTOR FUEL GROUP,MFG,card payment to mfg doncaster,fuel,train
+887587,a06c4260d687d4fa,EDF ENERGY,EDF_G,edf energy customers gas supply,utilities,train
+888495,f098dc2f3a816569,NORTHUMBRIAN WATER,NORTHUMBRIAN_WATER,northumbrian water,utilities,validation
+890248,445e353fd21e7862,ASDA,ASDA_PFS,asda,fuel,train
+890715,445e353fd21e7862,SHELL,SHELL,vis shell,fuel,train
+891116,bd58dbf7a39f6135,FIRSTGROUP,TPE,transpennine exp gbr,public_transport,train
+893750,6f43c5f4a3235809,TFL,TFL_TRAVEL,tfl travel ch mdyap,public_transport,train
+894499,6f43c5f4a3235809,TFL,TFL_TRAVEL,pos tfl travel ch gb,public_transport,train
+894763,6f43c5f4a3235809,TFL,TFL_TRAVEL,tfl travel ch wtuby,public_transport,train
+894895,6f43c5f4a3235809,TFL,TFL_TRAVEL,tfl travel ch rwgkzzh,public_transport,train
+900218,d7481afe94e66af7,BT,BT,dd bt broadband,utilities,validation
+901394,e99f404fdb0ceaa8,TFL,TFL_TRAVEL,pos tfl travel ch ytmvecy,public_transport,train
+901432,e99f404fdb0ceaa8,UTILITA ENERGY,UTILITA_Q,utilita energy pay,utilities,train
+901684,e99f404fdb0ceaa8,UTILITA ENERGY,UTILITA_Q,utilita energy payg gas,utilities,train
+901923,e99f404fdb0ceaa8,E.ON NEXT,EON_P,paypoint e on next ele,utilities,train
+902364,e99f404fdb0ceaa8,TFL,TFL_TRAVEL,tfl gov uk cp regnpv,public_transport,train
+903190,e99f404fdb0ceaa8,TFL,TFL_TRAVEL,tfl travel ch mmue,public_transport,train
+903232,e99f404fdb0ceaa8,TFL,TFL_TRAVEL,tfl go uk cp,public_transport,train
+906340,3f1f42567b90a167,FLOGAS,FLOGAS,card payment to flogas,utilities,train
+906967,38e097c38072c042,SPT,SPT_SUBWAY,spt subway gbr,public_transport,train
+908101,b27de93bbb90bdf9,SOUTH STAFFS WATER,SOUTH_STAFFS_WATER,south staffs water dd,utilities,validation
+915489,1d7e3a86a2c73222,GIFFGAFF,GIFFGAFF,giffgaf,utilities,validation
+917926,121c3ca2d69d8c3a,BP,BP,bp connect middlesbrough,fuel,train
+918824,92a6b097b022be37,SCOTTISHPOWER,SCOTTISHPOWER_D,scottishpower dd,utilities,test
+919535,85d107024ab0d366,EDF ENERGY,EDF_E,edf energy customers ele,utilities,train
+920102,85d107024ab0d366,SHELL,SHELL,shell birmingham,fuel,train
+920342,bf4e4356100a7749,WEST MIDLANDS METRO,WM_METRO,contactless west midlands metro birmi,public_transport,validation
+923698,7d0bc1ce6bb82063,BP,BP,bp cambridge,fuel,train
+926030,cf9a5b756cf36f02,OVO ENERGY,OVO_E,ovo electric a c,utilities,test
+931167,9e308c4c7d9603b5,BP,BP,bp connect ipswich,fuel,train
+932058,9e308c4c7d9603b5,GREATER ANGLIA,GREATER_ANGLIA,card payment to greater anglia ipswich,public_transport,train
+933685,3844899be20a5b20,TFL,TFL_TRAVEL,card payment to tfl travel chare,public_transport,train
+934728,cce927baea25b07e,GREATER ANGLIA,GREATER_ANGLIA,greater anglia stevenage,public_transport,train
+934954,cce927baea25b07e,BP,BP,bp connect stevenage,fuel,train
+935395,410c9d9f41bd7567,E.ON NEXT,EON_P,e on next energy payg elec zlftbjhy,utilities,train
+935519,410c9d9f41bd7567,E.ON NEXT,EON_Q,vis paypoint e on next e,utilities,train
+935533,410c9d9f41bd7567,E.ON NEXT,EON_P,vis e on next energy payg elec jdcgrf,utilities,train
+935567,410c9d9f41bd7567,FIRSTGROUP,FIRST_BUS,firstbus app york,public_transport,train
+935930,410c9d9f41bd7567,E.ON NEXT,EON_P,e on next energy payg elec drdqlmv,utilities,train
+939273,1527a5505ca1c44b,TEXACO,TEXACO,texaco london,fuel,test
+940123,1527a5505ca1c44b,APPLEGREEN,APPLEGREEN,applegreen london,fuel,test
+941436,c5fe1c2de292cc83,TRAINLINE,TRAINLINE,trainline twickenham gb,public_transport,train
+941527,c5fe1c2de292cc83,TFL,TFL_TRAVEL,tl travel ch,public_transport,train
+942950,c5fe1c2de292cc83,TFL,TFL_TRAVEL,tfl tavel ch,public_transport,train
+949179,a0e7dd14cd5e323b,SAINSBURYS,SAINSBURYS_PFS,sainsburys pfs stevenage gbr,fuel,train
+949929,a0e7dd14cd5e323b,SAINSBURYS,SAINSBURYS_PFS,sainsburys pfs stevenage,fuel,train
+950887,7296fd4ff5f688fb,UTILITA ENERGY,UTILITA_Q,paypoint utilita gas,utilities,train
+950933,7296fd4ff5f688fb,UTILITA ENERGY,UTILITA_Q,utilita energy gas topup,utilities,train
+952101,7296fd4ff5f688fb,FIRSTGROUP,AVANTI,avanti west coast romford,public_transport,train
+952425,7296fd4ff5f688fb,UTILITA ENERGY,UTILITA_Q,utilita energy gas gbr,utilities,train
+953031,7296fd4ff5f688fb,TFL,TFL_TRAVEL,tfl ravel charge,public_transport,train
+953510,7296fd4ff5f688fb,TFL,TFL_TRAVEL,tfl travel ch on nov,public_transport,train
+954952,5055ef198e6c538a,FIRSTGROUP,FIRST_BUS,firstbus app on apr,public_transport,train
+956541,201e080fddb8b8b4,TRAINLINE,TRAINLINE,trainline com oldham on oct,public_transport,train
+956567,201e080fddb8b8b4,BP,BP,bp oldham on nov,fuel,train
+956688,5754d861aad50e9b,NORTHERN,NORTHERN,northern trains,public_transport,test
+957277,5754d861aad50e9b,ARRIVA,ARRIVA,arriva bus app sheffie,public_transport,test
+957591,5754d861aad50e9b,ARRIVA,ARRIVA,arriva bus app sheffield gbr,public_transport,test
+958418,9509d43c64279d10,ASDA,ASDA_PFS,asda express petrol b,fuel,train
+960855,a5125e2f2b4d2665,TRAINLINE,TRAINLINE,pos trainline plymouth on oct,public_transport,train
+962490,f88daa3e88bf6946,TALKTALK,TALKTALK,dd talktalk,utilities,test
+963533,ac7ba4a9a3988ca3,SHELL,SHELL,shell dorchester,fuel,train
+964364,ac7ba4a9a3988ca3,SHELL,SHELL,pos shell dorchester,fuel,train
+965566,5ee4261371822b55,STAGECOACH,STAGECOACH,pos stagecoach gb,public_transport,test
+965941,5ee4261371822b55,STAGECOACH,STAGECOACH,stagecoach telford,public_transport,test
+967243,6476083e21f17f83,SAINSBURYS,SAINSBURYS_PFS,sainsburys pfs norwich,fuel,train
+969390,71fdbc5e0cde4a60,TESCO,TESCO_PFS,tesco pfs nottingham on jun,fuel,validation
+969621,71fdbc5e0cde4a60,TESCO,TESCO_PFS,vis tesco petrol,fuel,validation
+971348,592da5a144c1dc1b,STAGECOACH,STAGECOACH,stagecoach bus plymouth,public_transport,test
+975434,fd09210d24b9342d,APPLEGREEN,APPLEGREEN,card payment to applegreen harrow gb,fuel,test
+975671,fd09210d24b9342d,OVO ENERGY,OVO_D,ovo energy dul fuel,utilities,test
+975894,fd09210d24b9342d,APPLEGREEN,APPLEGREEN,applegreen harrow,fuel,test
+975905,fd09210d24b9342d,APPLEGREEN,APPLEGREEN,vis applegreen harrow,fuel,test
+977211,7ed11d5aa600fdfb,TESLA,TESLA_SC,tesla supercharger,utilities,validation
+977659,7ed11d5aa600fdfb,GRIDSERVE,GRIDSERVE,gridserve elec hwy gbr,utilities,validation
+978853,141d779fda02ecb2,SHELL,SHELL,shell romford on jul,fuel,train
+979110,141d779fda02ecb2,E.ON NEXT,EON_E,e on next energy elec,utilities,train
+979289,141d779fda02ecb2,E.ON NEXT,EON_E,e on next energy electricity,utilities,train
+980483,141d779fda02ecb2,ASDA,ASDA_PFS,asda express petrol romford,fuel,train
+983567,575cb3832737ae93,TFL,TFL_TRAVEL,tfl gov uk cp qxvuta,public_transport,train
+983853,575cb3832737ae93,TFL,TFL_CYCLE,card payment to tfl cycle hire,public_transport,train
+984153,575cb3832737ae93,TFL,TFL_CYCLE,tfl cycl hire gbr,public_transport,train
+984559,575cb3832737ae93,TRAINLINE,TRAINLINE,contactless trainline,public_transport,train
+987204,41ebe4ea22ce9e5d,VODAFONE,VODAFONE_BB,dd vodafone broadband,utilities,train
+988223,47546a3746d955d1,OCTOPUS ENERGY,OCTOPUS_G,octopus eergy ltd gas dd,utilities,train
+988468,47546a3746d955d1,OCTOPUS ENERGY,OCTOPUS_E,octopus energy electricit,utilities,train
+993116,7a256cefdd960e74,BP,BP,vis bp brighton,fuel,train
+994536,fb714170ff488429,SCOTTISHPOWER,SCOTTISHPOWER_G,scottishpower gas dd,utilities,test
+995356,fb714170ff488429,ARRIVA,ARRIVA,arriva bus app walsal,public_transport,test
+997709,c77f5046845a7d7e,WEST MIDLANDS METRO,WM_METRO,west midlands metro,public_transport,validation
+997743,c77f5046845a7d7e,BRITISH GAS,BRITISH_GAS_D,dd british gas dd,utilities,validation
+998854,6d15d926160b1ad8,GOVIA,SOUTHERN_RAIL,southern rail cxpkng,public_transport,validation

@@ -1,0 +1,7 @@
+description,direction,expected_review,provenance
+DEMO BANK LOAN PROCEEDS,IN,LOAN_CONTEXT,LedgerSense authored fiction 2026-12-27
+DEMO LOAN REPAYMENT,OUT,SPLIT_REVIEW,LedgerSense authored fiction 2026-12-27
+DEMO OWN SAVINGS TRANSFER,OUT,TRANSFER_PAIR_REQUIRED,LedgerSense authored fiction 2026-12-27
+DEMO SHOP REFUND,IN,ORIGINAL_REQUIRED,LedgerSense authored fiction 2026-12-27
+DEMO TRADING LTD,IN,UNKNOWN,LedgerSense authored fiction 2026-12-27
+DEMO TRADING LTD,OUT,UNKNOWN,LedgerSense authored fiction 2026-12-27

@@ -289,3 +289,32 @@ mutation, missing-chart lock and invalid preview errors. Fixed with snapshot
 and validation, independent rerun 3/3 passed. Manual approvals only, locks
 advance only, check history before fresh console commands. ACCA review deferred
 until first complete demo per owner. MVP HOLD. Next task 08 G07.
+
+## 27 December 2026 | Task 08 G07 baseline | day08-complete
+
+Temporary Git main from restored Day07 9badd72. Windows Python 3.12.10,
+SQLite 3.49.1, scikit-learn 1.10.0 and pinned dependencies in requirements.txt.
+DuckDB 1.4.4 isolated in ignored artifacts/day08-tools for Parquet audit only.
+Changed README.md, STATE.md, requirements.txt, docs/08-data.md, docs/08-manifest.json,
+fixtures/uk08.csv, fixtures/uk08-gaps.csv, ledgersense/baseline.py,
+ledgersense/uk_source.py, tools/rebuild_uk08.py and tests/test_baseline.py.
+
+    .\.venv\Scripts\python -m unittest tests.test_baseline
+    .\.venv\Scripts\python run_tests.py
+    .\.venv\Scripts\python -m ledgersense --check --profile uk-gbp
+    .\.venv\Scripts\python -m pip check
+    .\.venv\Scripts\python -m ledgersense.baseline
+    .\.venv\Scripts\python.exe -m ledgersense.local --temporary
+    $env:PYTHONPATH=(Resolve-Path artifacts/day08-tools).Path
+    .\.venv\Scripts\python -m tools.rebuild_uk08
+
+Final exit 0 each. Focused 6/6. Full 82 active + 53 historical, zero failures,
+errors or skips. Profile, dependencies and temporary console setup/quit passed.
+Initial missing module, report key and group regression failures resolved.
+Rebuilt hash verified from pinned CC BY 4.0 public synthetic files. Of 20000
+sampled, 1223 retained (884/159/180). Validation majority 65 correct, rules
+68 correct with 91 abstentions. No final test score. QA flagged three related
+brand pairs, regrouped and regenerated before final run. Independent 6/6
+and exact split checks passed. No private data used. See docs/08-data.md
+for earlier validation exposure, scope and limits. MVP and ACCA review HOLD.
+Next 09 G07/G08 supervised model and unlabelled experiment.

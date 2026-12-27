@@ -1,4 +1,4 @@
-# LedgerSense v3.1 | Day 7
+# LedgerSense v3.1 | Day 8
 
 ## Start from PowerShell
 
@@ -31,7 +31,7 @@ login invalidates the earlier session on its next operation.
 
 Restore the source checkpoint to a new directory only.
 
-    git clone .\LedgerSense-Day07.bundle ..\LedgerSense-Day07-Restored
+    git clone .\LedgerSense-Day08.bundle ..\LedgerSense-Day08-Restored
 
 For a fresh checkout use 64-bit Python 3.12 to run python -m venv .venv.
 Then run .\.venv\Scripts\python -m pip install -r requirements.txt. The bundle excludes the virtual environment,
@@ -146,3 +146,12 @@ account snapshot even after archival. L requires LOCK to close all dates
 up to and including the chosen day for the current company. Locks only
 advance. There is no unlock command. Corrections require an open date
 on or after the original. These are demo policies pending accountant review.
+
+## Offline ML baseline
+
+    .\.venv\Scripts\python.exe -m ledgersense.baseline
+
+Runs the validation comparison on the frozen synthetic sample. See
+[dataset audit and attribution](docs/08-data.md) and [results](docs/08-manifest.json).
+The sample adapts JALAPENO11's Megathon Green Customer Insights under CC BY 4.0.
+No application data is read. Training the text classifier is Day 9.

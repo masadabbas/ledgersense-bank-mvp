@@ -1,0 +1,159 @@
+{
+  "confusion_order": [
+    "fuel",
+    "public_transport",
+    "utilities",
+    "UNKNOWN"
+  ],
+  "evaluated": "validation",
+  "excluded": {
+    "Automotive": 2340,
+    "Home Improvement": 194,
+    "Other": 7924,
+    "customer_family_crossing": 4848,
+    "duplicate_text": 2126,
+    "missing": 43,
+    "non_debit": 1302
+  },
+  "families": {
+    "test": 18,
+    "train": 49,
+    "validation": 19
+  },
+  "frozen_sha256": "e835533d0fea0b8264815fafc64e21b4b5a99999521cce56d1ccce2c99e6c445",
+  "inspected": 20000,
+  "kept": 1223,
+  "keywords": {
+    "accuracy": 0.4276729559748428,
+    "classes": {
+      "fuel": {
+        "f1-score": 0.49382716049382713,
+        "precision": 1.0,
+        "recall": 0.32786885245901637,
+        "support": 61.0
+      },
+      "public_transport": {
+        "f1-score": 0.625,
+        "precision": 1.0,
+        "recall": 0.45454545454545453,
+        "support": 33.0
+      },
+      "utilities": {
+        "f1-score": 0.673469387755102,
+        "precision": 1.0,
+        "recall": 0.5076923076923077,
+        "support": 65.0
+      }
+    },
+    "confusion": [
+      [
+        20,
+        0,
+        0,
+        41
+      ],
+      [
+        0,
+        15,
+        0,
+        18
+      ],
+      [
+        0,
+        0,
+        33,
+        32
+      ],
+      [
+        0,
+        0,
+        0,
+        0
+      ]
+    ],
+    "coverage": 0.4276729559748428,
+    "macro_f1": 0.597432182749643,
+    "selective_accuracy": 1.0
+  },
+  "licence": "CC BY 4.0",
+  "majority": {
+    "accuracy": 0.4088050314465409,
+    "classes": {
+      "fuel": {
+        "f1-score": 0.0,
+        "precision": 0.0,
+        "recall": 0.0,
+        "support": 61.0
+      },
+      "public_transport": {
+        "f1-score": 0.0,
+        "precision": 0.0,
+        "recall": 0.0,
+        "support": 33.0
+      },
+      "utilities": {
+        "f1-score": 0.5803571428571429,
+        "precision": 0.4088050314465409,
+        "recall": 1.0,
+        "support": 65.0
+      }
+    },
+    "confusion": [
+      [
+        0,
+        0,
+        61,
+        0
+      ],
+      [
+        0,
+        0,
+        33,
+        0
+      ],
+      [
+        0,
+        0,
+        65,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0
+      ]
+    ],
+    "coverage": 1.0,
+    "macro_f1": 0.19345238095238096,
+    "selective_accuracy": 0.4088050314465409
+  },
+  "mapping": {
+    "Electricity": "utilities",
+    "Fuel": "fuel",
+    "Gas": "utilities",
+    "Public Transport": "public_transport",
+    "Utilities": "utilities"
+  },
+  "raw_sha256": "dd8b3893349f902d3a8bbba15f9c5fa2f7ef77319f4e2a6e07781ea6e61cbb20",
+  "sklearn": "1.10.0",
+  "source": "JALAPENO11/megathon-green-insights-synthetic@b63103d333a49fd2b4f9976e355abb89b2d623d4",
+  "support": {
+    "test": {
+      "fuel": 40,
+      "public_transport": 64,
+      "utilities": 76
+    },
+    "train": {
+      "fuel": 257,
+      "public_transport": 304,
+      "utilities": 323
+    },
+    "validation": {
+      "fuel": 61,
+      "public_transport": 33,
+      "utilities": 65
+    }
+  },
+  "train_sha256": "89472be526e0b0e65598d7d182446469bf8aabdf88b95f27f603ceac7ff62df6"
+}
