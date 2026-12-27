@@ -376,3 +376,57 @@ Four partial ML clues, zero direct chart mappings. Existing normalization
 collapses two pairs of maturity names. All four held. No runtime import
 or model changes, no domain sign-off. MVP HOLD. Proposed next 09B dataset
 research subject to owner direction. Original task 10 remains pending.
+
+## 27 December 2026 | Task 09B | day09b-complete
+
+Research and governance only, base main 0767fbf from Day09A bundle with
+temporary Git metadata. Windows Python 3.12.10, SQLite 3.49.1, scikit-learn
+1.10.0, NumPy 2.5.5, SciPy 1.18.1, openpyxl 3.1.5. No new dependencies.
+Changed README.md, STATE.md, HANDOFF.md, docs/09B-dataset-research.md,
+docs/09B-dataset-registry.json, docs/09B-coverage-matrix.json,
+ledgersense/dataset_registry.py and tests/test_dataset_registry.py.
+No raw public samples, private data, model assets or bundles added except the
+excluded portable bundle generated for handoff.
+
+Wrote focused tests first; initial run failed with missing dataset_registry
+import before implementation. Final actual commands:
+
+    .\.venv\Scripts\python.exe -m unittest tests.test_dataset_registry tests.test_chart_audit tests.test_baseline tests.test_classifier
+    .\.venv\Scripts\python.exe run_tests.py
+    .\.venv\Scripts\python.exe -m ledgersense.dataset_registry
+    .\.venv\Scripts\python.exe -m ledgersense --check --profile uk-gbp
+    .\.venv\Scripts\python.exe -m pip check
+
+Focused 26 tests OK in 1.108s, exit 0. Full 102 active tests OK in 54.343s
+plus 53 historical v2 tests OK in 1.137s, exit 0. Registry validator exit 0:
+15 sources, dispositions existing_baseline_only 1, candidate_lexicon_only 1,
+candidate_synthetic_reference_only 1, excluded 12; eligible_for_expanded_training
+0; approved_chart_mappings 0; expanded_training_approved false; 17 Text,
+22 Context, 5 Journal, 2 Hold families; unresolved 1 (Rent), credit_context_only
+1 (Interest received), expanded model training HOLD. Profile check exit 0
+(Windows desktop, UK/GBP/pence, multiple banks True, auto-post False, live
+lookup False); pip check exit 0. Local entry-point smoke through local.main()
+with patched hidden password and fictional quit input showed practice banner,
+header and Companies menu prompt, exit 0.
+
+All 15 public sources pinned with revisions/hashes in registry and examined in
+docs/09B-dataset-research.md; 19 recorded sample-file SHA-256 hashes and byte
+sizes matched temporary audit files outside the repo. No dataset ingested, no
+model retrained, no chart mapped, no runtime/app change. Coverage matrix marks
+all 17 Text families requiring fictional examples; 13 require context rules;
+Rent has no admissible label source and Interest received is credit-side
+context only.
+
+Independent read-only QA found no factual, licensing, coverage, privacy or
+mapping defect in the artifacts. QA found two validator defects: TypeError on
+valid-JSON wrong types (unhashable enum/mirror/family/evidence values) and a
+non-text matrix entry accepting an unexpected evidence field referencing an
+excluded source. Added regressions; validator now rejects malformed types
+with ValueError, checks strict zero/boolean fields and restricts route fields.
+Re-ran focused 26 and full 102 active + 53 historical, all passed. Independent
+QA re-check confirmed both findings resolved: 182 malformed-type probes all
+rejected with ValueError (no crash/acceptance), representative CLI repros
+returned exit 1 with INVALID and no traceback, non-text unexpected fields
+rejected, focused 7/7 passed, summary unchanged. Raw research samples stayed
+in temp only. No domain sign-off, MVP and expanded training HOLD. Next: owner
+decision on Day 9B gate and original task 10 pending.

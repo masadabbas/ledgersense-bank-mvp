@@ -1,0 +1,855 @@
+{
+  "registry_version": "1.0",
+  "as_of": "2026-12-27",
+  "task": "Day 09B public dataset verification and governance registry",
+  "scope": "Pinned public sources checked for UK business bank-description category coverage. Research and governance only: no source is ingested into the application, no client data is used, no chart mapping is approved and no expanded model is trained.",
+  "method": {
+    "network_access": "Read-only HTTPS metadata, README and bounded raw-file inspection through the Hugging Face API/raw files and GOV.UK/data.gov.uk assets.",
+    "raw_data_location": "Downloaded audit samples were kept outside the repository; no raw public dataset rows are committed.",
+    "limitations": [
+      "Not an exhaustive internet or legal search; findings cover the sources listed below on the access date.",
+      "Large, gated or paid datasets were assessed from metadata/documentation or free previews only, not full downloads.",
+      "Licences and provenance are as declared by publishers; upstream rights were not legally cleared.",
+      "Row counts, duplicate counts and examples reflect pinned files or preview endpoints on the access date.",
+      "Public-sector spend labels, personal-finance labels and place categories are not UK business chart heads."
+    ]
+  },
+  "decisions": {
+    "expanded_model_training": "HOLD",
+    "new_training_sources_approved": 0,
+    "approved_chart_mappings": 0,
+    "summary": "One existing baseline source remains unchanged (JALAPENO11); one UK public-sector source is held for lexicon research only (SFA); one small Swiss synthetic source is held as non-UK reference only (ChadSaglam); twelve sources are excluded or held out of scope."
+  },
+  "sources": [
+    {
+      "id": "jalapeno_megathon_uk",
+      "name": "Megathon Green Customer Insights (synthetic UK retail banking)",
+      "publisher": "JALAPENO11 (Hugging Face)",
+      "url": "https://huggingface.co/datasets/JALAPENO11/megathon-green-insights-synthetic",
+      "revision": "b63103d333a49fd2b4f9976e355abb89b2d623d4",
+      "accessed": "2026-12-27",
+      "access": "open",
+      "license": {
+        "id": "CC-BY-4.0",
+        "name": "Creative Commons Attribution 4.0 International",
+        "declared": true,
+        "commercial_training_use": "allowed_with_attribution"
+      },
+      "source_type": "synthetic",
+      "market": "United Kingdom (publisher-described retail banking)",
+      "currency": "GBP (UK retail context; no separate currency field in the described sample schema)",
+      "business_context": "uk_retail_banking",
+      "disposition": "existing_baseline_only",
+      "eligible_for_expanded_training": false,
+      "source_family": "jalapeno_megathon",
+      "mirror_of": null,
+      "schema": {
+        "transactions": ["transaction_id", "customer_id", "date", "merchant_description", "amount", "debit_credit", "transaction_type"],
+        "transaction_labels": ["transaction_id", "category", "boundary_rule", "merchant_key", "merchant_brand", "vehicle_id"]
+      },
+      "labels": {
+        "available": true,
+        "type": "publisher sustainability categories",
+        "count": 8,
+        "raw_names": ["Fuel", "Electricity", "Gas", "Public Transport", "Home Improvement", "Automotive", "Utilities", "Other"],
+        "day08_mapping": {
+          "Electricity": "utilities",
+          "Gas": "utilities",
+          "Utilities": "utilities",
+          "Fuel": "fuel",
+          "Public Transport": "public_transport"
+        }
+      },
+      "inspected": {
+        "reported_transactions": "about 26.27 million",
+        "customers": 20000,
+        "day08_sample_rows": 20000,
+        "day08_kept": 1223,
+        "day08_splits": {"train": 884, "validation": 159, "test": 180},
+        "day08_support": {
+          "train": {"fuel": 257, "public_transport": 304, "utilities": 323},
+          "validation": {"fuel": 61, "public_transport": 33, "utilities": 65},
+          "test": {"fuel": 40, "public_transport": 64, "utilities": 76}
+        },
+        "day08_excluded": {
+          "Automotive": 2340,
+          "Home Improvement": 194,
+          "Other": 7924,
+          "customer_family_crossing": 4848,
+          "duplicate_text": 2126,
+          "missing": 43,
+          "non_debit": 1302
+        }
+      },
+      "quality_findings": [
+        "Only synthetic UK retail debit rows were retained in Day 8; Other and four other sustainability categories were excluded.",
+        "The eight raw labels collapse to three learned classes; they are not accounting chart heads.",
+        "No independent accountant labels or real SME business statements; Day 8 split is grouped but a new independent source is still required.",
+        "Generic banking phrases can recur; brand ownership and generator templates beyond the conservative buckets remain unverified."
+      ],
+      "reason": "Already frozen as the Day 8/9 three-class baseline. No new training, expansion or chart mapping is approved by Day 9B."
+    },
+    {
+      "id": "mitulshah_transaction_categorization",
+      "name": "transaction-categorization",
+      "publisher": "mitulshah (Hugging Face)",
+      "url": "https://huggingface.co/datasets/mitulshah/transaction-categorization",
+      "revision": "8597493f0aaa44c540c16458b18b17e4ada2f5cc",
+      "accessed": "2026-12-27",
+      "access": "gated_auto",
+      "license": {
+        "id": "MIT",
+        "name": "MIT declared on the dataset card; gated conditions and mixed upstream rights unresolved",
+        "declared": true,
+        "commercial_training_use": "unclear"
+      },
+      "source_type": "mixed_or_unverified",
+      "market": "Multi-country (card lists five countries/currencies including UK/GBP)",
+      "currency": "Multiple currencies including GBP",
+      "business_context": "general_card_transactions",
+      "disposition": "excluded",
+      "eligible_for_expanded_training": false,
+      "source_family": "mitulshah_transaction_categorization",
+      "mirror_of": null,
+      "schema": {
+        "format": "Parquet (about 290 MB, publisher-described)",
+        "described_fields": ["transaction description/text", "10 broad categories", "country/currency grouping"],
+        "not_described_as_supplied": ["direction", "date", "amount"]
+      },
+      "labels": {
+        "available": true,
+        "type": "machine-generated broad spending annotations",
+        "count": 10,
+        "notes": "Publisher describes mixed merchant-template generation and external datasets; labels are not business chart heads."
+      },
+      "inspected": {
+        "method": "Hugging Face API metadata and dataset card; raw README fetch failed; gated data not downloaded",
+        "reported_records": 4501043,
+        "gated_flag": "auto"
+      },
+      "quality_findings": [
+        "Access is gated behind Hugging Face conditions and the raw README could not be read.",
+        "Upstream dataset licences and provenance are mixed and unresolved.",
+        "Annotations are machine-generated; direction, date and amount are not supplied as described.",
+        "Multi-country personal spending labels cannot stand in for UK business accounting categories."
+      ],
+      "reason": "Excluded/held: gated access, unresolved upstream rights and mixed-source generated labels."
+    },
+    {
+      "id": "mindweave_bank_transactions_uk",
+      "name": "bank-transactions-uk free sample",
+      "publisher": "mindweave (Hugging Face)",
+      "url": "https://huggingface.co/datasets/mindweave/bank-transactions-uk",
+      "revision": "9e48d38240284d82b0b1e13565572165e38b3b26",
+      "accessed": "2026-12-27",
+      "access": "open",
+      "license": {
+        "id": "CC-BY-NC-4.0",
+        "name": "Creative Commons Attribution-NonCommercial 4.0 International",
+        "declared": true,
+        "commercial_training_use": "not_allowed"
+      },
+      "source_type": "synthetic",
+      "market": "United Kingdom (publisher-described simulated retail company; preview has anomalies)",
+      "currency": "GBP (publisher context; no supported accounting label currency field in free sample)",
+      "business_context": "uk_sme_simulated",
+      "disposition": "excluded",
+      "eligible_for_expanded_training": false,
+      "source_family": "mindweave_bank_transactions_uk",
+      "mirror_of": null,
+      "schema": {
+        "bank_transactions": ["id", "bank_account_id", "transaction_date", "description", "amount", "balance_after", "transaction_type", "reference", "source_module", "source_id", "is_reconciled"],
+        "bank_statements": ["id", "bank_account_id", "statement_date", "period_start", "period_end", "opening_balance", "closing_balance", "total_deposits", "total_withdrawals", "num_transactions"],
+        "companies": ["id", "name", "trading_name", "company_number", "company_number_numeric", "industry", "structure", "country", "registration_date", "financial_year_end_month", "street", "city", "state", "postcode", "phone", "email", "vat_registered", "vat_registration_date"],
+        "bank_accounts": ["id", "company_id", "account_name", "sort_code", "account_number", "bank_name", "account_type", "gl_account_code", "opening_balance", "current_balance", "is_active"]
+      },
+      "labels": {
+        "available": false,
+        "type": "none in free sample; GL code on bank account is not an expense/category label"
+      },
+      "inspected": {
+        "bank_transactions_rows": 2428,
+        "bank_transactions_distinct_descriptions": 4,
+        "description_counts": {
+          "Customer payment received": 1594,
+          "Supplier payment": 762,
+          "Payroll - net wages": 48,
+          "Monthly account fee": 24
+        },
+        "bank_statements_rows": 24,
+        "bank_accounts_rows": 2,
+        "companies_rows": 1,
+        "reconciliations_rows": 0,
+        "accounts_with_transactions": 1,
+        "transaction_date_range": ["2024-04-15", "2026-04-03"],
+        "statement_period_range": ["2024-04-01", "2026-03-31"]
+      },
+      "quality_findings": [
+        "Only four generic descriptions cover all 2,428 free rows; there are no accounting category labels.",
+        "One company and one transaction-bearing account; the second bank account has no transactions in the free sample.",
+        "Publisher preview includes a non-UK bank name/sort-code combination and is not a verified UK bank-format sample.",
+        "CC-BY-NC-4.0 forbids commercial training use; the full version is paid, and the free sample cannot be redistributed as a commercial training asset."
+      ],
+      "reason": "Excluded from commercial training and any expanded model. Possible academic format/unlabelled note only, not used here.",
+      "sample_files": [
+        {"name": "mindweave-bank-transactions.csv", "bytes": 538046, "sha256": "7995da77f5eec125315bf93a766558547cfbe8f7165be57e0e1a72183899fe03", "role": "free sample bank transactions"},
+        {"name": "mindweave-bank-statements.csv", "bytes": 3719, "sha256": "5f054df6a70b1e985a408ccdfdffd18a96e784ff17d6493b886a87a1f50118e3", "role": "free sample statements"},
+        {"name": "mindweave-bank-accounts.csv", "bytes": 439, "sha256": "8744f589d2dc5c61759c285fd33575baf8a38333856b6568a6006933a1ce243b", "role": "free sample bank accounts"},
+        {"name": "mindweave-companies.csv", "bytes": 478, "sha256": "4e7d23702ba53ef61637d4a06eb7761d9a6dfb1115d6b358f715725eec8171e3", "role": "free sample company row"},
+        {"name": "mindweave-reconciliations.csv", "bytes": 92, "sha256": "76b1bac5c8ab85c975924f12f79589c8642322498d81cf31f6e6c77d5e37f0dc", "role": "free sample reconciliations (header only)"}
+      ]
+    },
+    {
+      "id": "dodatathings_us_v2",
+      "name": "us-bank-transaction-categories-v2",
+      "publisher": "DoDataThings (Hugging Face)",
+      "url": "https://huggingface.co/datasets/DoDataThings/us-bank-transaction-categories-v2",
+      "revision": "3e8d052cb7b362fb1a04b6064d2331982553ea56",
+      "accessed": "2026-12-27",
+      "access": "open",
+      "license": {
+        "id": "MIT",
+        "name": "MIT",
+        "declared": true,
+        "commercial_training_use": "allowed_with_attribution"
+      },
+      "source_type": "synthetic",
+      "market": "United States personal finance",
+      "currency": "USD context; sample has no currency column",
+      "business_context": "us_personal_spending",
+      "disposition": "excluded",
+      "eligible_for_expanded_training": false,
+      "source_family": "dodatathings_us_v2",
+      "mirror_of": null,
+      "schema": {"columns": ["description", "category"]},
+      "labels": {
+        "available": true,
+        "type": "US personal spending/merchant categories",
+        "count": 17,
+        "raw_names": ["Insurance", "Mortgage", "Entertainment", "Utilities", "Groceries", "Personal Care", "Shopping", "Subscription", "Healthcare", "Rent", "Fees", "Income", "Transportation", "Education", "Restaurants", "Transfer", "Travel"],
+        "per_category_rows": 4000
+      },
+      "inspected": {
+        "rows": 68000,
+        "distinct_descriptions": 45697,
+        "rows_repeating_existing_description": 22303,
+        "descriptions_with_conflicting_labels": 5,
+        "direction_prefix_counts": {"[debit]": 60007, "[credit]": 7993}
+      },
+      "quality_findings": [
+        "US personal-finance categories, not UK business accounting heads; e.g. Rent/Insurance/Utilities are personal meanings.",
+        "Only 45,697 distinct descriptions across 68,000 rows; five descriptions carry conflicting labels.",
+        "Direction appears only as a synthetic [debit]/[credit] prefix inside description text, not independently observed bank direction.",
+        "No company, supplier, chart, tax or accounting context."
+      ],
+      "reason": "Excluded from UK business training. Personal labels are rejected analogues even where names resemble accounting terms.",
+      "sample_files": [
+        {"name": "dodatathings-v2.csv", "bytes": 3461960, "sha256": "0424aed6e76f74a5b3b1ff61ccec43bc321622e6806da353b910b3b2c8108f6e", "role": "complete v2 CSV audit sample"}
+      ]
+    },
+    {
+      "id": "karthik_bank_statement_categorization",
+      "name": "bank-statement-categorization",
+      "publisher": "karthiksagarn (Hugging Face)",
+      "url": "https://huggingface.co/datasets/karthiksagarn/bank-statement-categorization",
+      "revision": "51dbd18b64521c86d03461df607f7e91d07c7606",
+      "accessed": "2026-12-27",
+      "access": "open",
+      "license": {
+        "id": "none_declared",
+        "name": "No license declared in README or dataset card",
+        "declared": false,
+        "commercial_training_use": "unclear"
+      },
+      "source_type": "unknown",
+      "market": "India personal banking",
+      "currency": "INR context; sample has no currency column",
+      "business_context": "india_personal_finance",
+      "disposition": "excluded",
+      "eligible_for_expanded_training": false,
+      "source_family": "karthik_bank_statement_categorization",
+      "mirror_of": null,
+      "schema": {"columns": ["description", "category"]},
+      "labels": {
+        "available": true,
+        "type": "Indian personal-finance categories",
+        "count": 12,
+        "raw_names": ["Education", "Travel & Transport", "Groceries", "Miscellaneous", "Bills & Utilities", "Health & Fitness", "Shopping", "Entertainment", "Investments", "Income", "Food & Drinks", "Withdrawals"],
+        "rows_per_category": 626
+      },
+      "inspected": {
+        "rows": 7512,
+        "distinct_descriptions": 5867,
+        "digit_normalized_templates": 50,
+        "digit_normalized_template_conflicts": 1,
+        "conflict_example": "POS DEBIT <N> CASHWITHDRAWAL appears as Miscellaneous and Withdrawals"
+      },
+      "quality_findings": [
+        "No licence is declared in the README or dataset card metadata and synthetic origin is not declared; provenance is unknown.",
+        "Descriptions repeat numeric IDs; stripping digits collapses 7,512 rows into 50 templates with one label conflict.",
+        "India/UPI/POS personal-finance categories; not UK business descriptions or chart heads."
+      ],
+      "reason": "Excluded: licence absent, personal India labels and template conflicts.",
+      "sample_files": [
+        {"name": "karthik-bank_dataset.csv", "bytes": 343555, "sha256": "19a10536347fd2b1717f2b4dba8fd9a90d8ab41bc65b545228710f9f1a95de91", "role": "complete CSV audit sample"}
+      ]
+    },
+    {
+      "id": "sfa_spend_2013",
+      "name": "Skills Funding Agency spend over GBP 25,000 and GPC extracts",
+      "publisher": "Skills Funding Agency (GOV.UK / data.gov.uk)",
+      "url": "https://www.data.gov.uk/dataset/9d1c4404-fff3-49ac-be86-82e0d19679d1/spend-in-the-skills-funding-agency",
+      "revision": "Monthly 2013 extracts accessed 2026-12-27; exact asset URLs and SHA-256 hashes pinned below (no repository commit)",
+      "accessed": "2026-12-27",
+      "access": "open",
+      "license": {
+        "id": "OGL-3.0",
+        "name": "UK Open Government Licence v3.0",
+        "declared": true,
+        "commercial_training_use": "allowed_with_attribution"
+      },
+      "source_type": "real_public_sector",
+      "market": "United Kingdom public-sector spending",
+      "currency": "GBP",
+      "business_context": "uk_public_sector_procurement",
+      "disposition": "candidate_lexicon_only",
+      "eligible_for_expanded_training": false,
+      "source_family": "sfa_spend_2013",
+      "mirror_of": null,
+      "schema": {
+        "spend_csv": ["Department Family", "Entity", "Payment Date", "Expense Type", "Expense Area", "Supplier", "Transaction Number", "Amount", "Description"],
+        "gpc_csv": ["Department", "Entity", "Transaction Date", "Transaction Amount", "Merchant Name", "Transaction Description", "Transaction Number"]
+      },
+      "labels": {
+        "available": true,
+        "type": "public-sector expense type and procurement-card transaction description",
+        "examples": ["Bank Charges", "Hosting", "Building Insurance", "Postage", "Mobile Telephones", "Landline Telephone Service", "Professional Services", "Books", "Stationery General", "Petrol Car Mileage", "Self-Drive Car Hire", "Rail Standard Class / Oystercard / Underground", "Hotel Accommodation UK", "Training Fees - Staff", "Course Fees"],
+        "notes": "Internal public-sector coding labels, not bank narratives or approved chart heads."
+      },
+      "inspected": {
+        "total_rows": 19743,
+        "files": [
+          {
+            "name": "November_2013.csv",
+            "url": "https://assets.publishing.service.gov.uk/media/5a7c3060e5274a25a91410b5/November_2013.csv",
+            "rows": 7228,
+            "bytes": 1258506,
+            "sha256": "662dcf9084a6f6ac01c95d1032a2d13bf0eca77e299201d23e66890f94903c46",
+            "distinct_expense_types": 157,
+            "distinct_suppliers": 1219,
+            "distinct_descriptions": 13,
+            "distinct_transaction_numbers": 6182,
+            "multi_line_transaction_groups": 500,
+            "rows_in_multi_line_groups": 1546,
+            "max_lines_in_one_group": 68,
+            "negative_amount_rows": 95,
+            "exact_duplicate_rows": 0
+          },
+          {
+            "name": "April_2013.csv",
+            "url": "https://assets.publishing.service.gov.uk/media/5a7ba4f4e5274a7202e187e8/April_2013.csv",
+            "rows": 12291,
+            "bytes": 2097854,
+            "sha256": "79a1285527dfa0efb0394fed0ba3deb3787f81914f161c2ae8685f5546b6a88e",
+            "distinct_expense_types": 177,
+            "distinct_suppliers": 1287,
+            "distinct_descriptions": 16,
+            "distinct_transaction_numbers": 10943,
+            "multi_line_transaction_groups": 744,
+            "rows_in_multi_line_groups": 2092,
+            "max_lines_in_one_group": 16,
+            "negative_amount_rows": 840,
+            "exact_duplicate_rows": 0
+          },
+          {
+            "name": "GPC_September_2013.csv",
+            "url": "https://assets.publishing.service.gov.uk/media/5a7ca41040f0b65b3de0a37d/GPC_September_2013.csv",
+            "rows": 224,
+            "bytes": 23054,
+            "sha256": "40065637f3fdb41cea2274f329a50303c1a342d4162722e350928eee5f681e62",
+            "distinct_merchants": 113,
+            "distinct_transaction_descriptions": 43,
+            "distinct_transaction_numbers": 210,
+            "multi_line_transaction_groups": 11,
+            "rows_in_multi_line_groups": 25,
+            "max_lines_in_one_group": 5,
+            "negative_amount_rows": 7,
+            "exact_duplicate_rows": 1
+          }
+        ],
+        "gpc_publication_url": "https://www.gov.uk/government/publications/sfa-government-procurement-card-spend",
+        "spend_publication_url": "https://www.gov.uk/government/publications/sfa-spend-over-25000"
+      },
+      "quality_findings": [
+        "Public-sector procurement and grant spend from 2013, not SME bank statements; amounts, counterparties and chart meanings are outside SME bookkeeping.",
+        "Supplier names and some descriptions can contain personal or organisational identifiers and must be excluded or minimised before any feature use.",
+        "Many rows are multi-line allocations sharing one Transaction Number (500 groups/1,546 rows in November; 744/2,092 in April); splitting by row would leak.",
+        "Negative amounts (95/840/7) and one exact duplicate GPC row need refund/deduplication rules.",
+        "Expense Type is an internal coding label, not an accounting truth; keyword hits on Supplier or programme names produce false categories (e.g. training suppliers, National Insurance, rent-a-car).",
+        "GPC Transaction Description has richer expense phrases than the 13-16 generic spend Description values, but only 224 rows were inspected."
+      ],
+      "reason": "Held as a possible UK supplier/expense vocabulary reference only. Not bank labels, not approved for expanded training, and requires grouping, PII filtering and label review first.",
+      "related_urls": [
+        "https://www.gov.uk/government/publications/sfa-government-procurement-card-spend",
+        "https://www.gov.uk/government/publications/sfa-spend-over-25000"
+      ],
+      "sample_files": [
+        {"name": "sfa-nov2013.csv", "bytes": 1258506, "sha256": "662dcf9084a6f6ac01c95d1032a2d13bf0eca77e299201d23e66890f94903c46", "role": "November 2013 spend extract"},
+        {"name": "sfa-apr2013.csv", "bytes": 2097854, "sha256": "79a1285527dfa0efb0394fed0ba3deb3787f81914f161c2ae8685f5546b6a88e", "role": "April 2013 spend extract"},
+        {"name": "sfa-gpc-sep2013.csv", "bytes": 23054, "sha256": "40065637f3fdb41cea2274f329a50303c1a342d4162722e350928eee5f681e62", "role": "September 2013 GPC extract"}
+      ]
+    },
+    {
+      "id": "misatadata_us_bank_transactions",
+      "name": "us-bank-transactions preview",
+      "publisher": "misatadata (Hugging Face)",
+      "url": "https://huggingface.co/datasets/misatadata/us-bank-transactions",
+      "revision": "a3d5d6d2ee8c9e4a88e23ed35f82e6fb9d82983b",
+      "accessed": "2026-12-27",
+      "access": "open",
+      "license": {
+        "id": "CC-BY-4.0",
+        "name": "Creative Commons Attribution 4.0 International",
+        "declared": true,
+        "commercial_training_use": "allowed_with_attribution"
+      },
+      "source_type": "synthetic",
+      "market": "United States personal/household banking (uses real company/brand names)",
+      "currency": "USD",
+      "business_context": "us_personal_household",
+      "disposition": "excluded",
+      "eligible_for_expanded_training": false,
+      "source_family": "misatadata_us_bank_transactions",
+      "mirror_of": null,
+      "schema": {
+        "transaction_columns": ["transaction_id", "account_id", "customer_id", "card_id", "auth_id", "transaction_date", "posted_date", "authorized_at", "amount", "description", "balance_after", "merchant_id", "merchant_name", "category", "subcategory", "mcc", "channel", "payment_method", "stream_id", "and other preview columns"],
+        "amount_type": "float64",
+        "preview_tables": 14
+      },
+      "labels": {
+        "available": true,
+        "type": "personal/household category and subcategory (for example childcare > daycare)",
+        "notes": "Not business accounting categories; uses real merchant/brand names in synthetic household data."
+      },
+      "inspected": {
+        "scope": "public preview endpoint; 14 tables",
+        "preview_households": 100,
+        "transactions": 148936,
+        "total_rows_across_tables": 284091,
+        "accounts": 329,
+        "cards": 449,
+        "merchants": 11022,
+        "brands": 148
+      },
+      "quality_findings": [
+        "US personal/household finance, USD, float amounts; personal categories are not UK business chart heads.",
+        "Real company/brand names and merchant-level metadata require privacy/trademark care.",
+        "Near-duplicate mirror exists as rasinmuhammed/us-bank-transactions with slightly different counts; never count both."
+      ],
+      "reason": "Excluded from UK business training; canonical member of the misatadata mirror family for duplicate tracking.",
+      "sample_files": [
+        {"name": "misatadata-LICENSE.txt", "bytes": 907, "sha256": "2b8b0eb358fb337fef9631b050c9f62ca8d12437b6883c4b93308289bb553bf3", "role": "declared CC-BY-4.0 licence text"}
+      ]
+    },
+    {
+      "id": "rasinmuhammed_us_bank_transactions",
+      "name": "us-bank-transactions preview mirror",
+      "publisher": "rasinmuhammed (Hugging Face)",
+      "url": "https://huggingface.co/datasets/rasinmuhammed/us-bank-transactions",
+      "revision": "8195768017933aacb3a4b69a697c04fc18590846",
+      "accessed": "2026-12-27",
+      "access": "open",
+      "license": {
+        "id": "CC-BY-4.0",
+        "name": "Creative Commons Attribution 4.0 International",
+        "declared": true,
+        "commercial_training_use": "allowed_with_attribution"
+      },
+      "source_type": "synthetic",
+      "market": "United States personal/household banking (mirror of misatadata preview)",
+      "currency": "USD",
+      "business_context": "us_personal_household",
+      "disposition": "excluded",
+      "eligible_for_expanded_training": false,
+      "source_family": "misatadata_us_bank_transactions",
+      "mirror_of": "misatadata_us_bank_transactions",
+      "schema": {
+        "transaction_columns": ["transaction_id", "account_id", "customer_id", "card_id", "auth_id", "transaction_date", "posted_date", "authorized_at", "amount", "description", "balance_after", "merchant_id", "merchant_name", "category", "subcategory", "mcc", "channel", "payment_method", "stream_id"],
+        "amount_type": "float64"
+      },
+      "labels": {
+        "available": true,
+        "type": "same personal/household category schema as misatadata preview",
+        "notes": "Duplicate/mirror source family, not an independent dataset."
+      },
+      "inspected": {
+        "scope": "public preview endpoint and README comparison",
+        "transactions_rows": 284124,
+        "merchants": 11055,
+        "readme_difference": "Same content as misatadata plus project-kit notes; counts differ slightly from the canonical preview."
+      },
+      "quality_findings": [
+        "Near-duplicate/mirror of misatadata/us-bank-transactions; must be grouped into one source family and never used as a separate train/test source.",
+        "Same personal-finance, USD, float-amount and real-brand-name limitations.",
+        "README wording and preview counts differ slightly, so it is not byte-identical, but provenance and schema clearly belong to the same family."
+      ],
+      "reason": "Excluded as duplicate/mirror of misatadata_us_bank_transactions; cannot contribute independent rows or evaluation evidence.",
+      "sample_files": [
+        {"name": "rasin-LICENSE.txt", "bytes": 907, "sha256": "2b8b0eb358fb337fef9631b050c9f62ca8d12437b6883c4b93308289bb553bf3", "role": "same CC-BY-4.0 licence text as canonical source"}
+      ]
+    },
+    {
+      "id": "utkarsh_business_transactions",
+      "name": "BusinessTransactions (FSQ OS-derived synthetic transaction strings)",
+      "publisher": "utkarshugale (Hugging Face)",
+      "url": "https://huggingface.co/datasets/utkarshugale/BusinessTransactions",
+      "revision": "d73a8a0b8d9689ea39740cface8b1656e774e6d6",
+      "accessed": "2026-12-27",
+      "access": "open",
+      "license": {
+        "id": "CC-BY-4.0",
+        "name": "Creative Commons Attribution 4.0 International (publisher declared; upstream FSQ OS and Qwen model terms unverified)",
+        "declared": true,
+        "commercial_training_use": "unclear"
+      },
+      "source_type": "synthetic",
+      "market": "United States/global place names from Foursquare Open-Source Places",
+      "currency": "USD-like dollar amounts inside generated text; no currency field",
+      "business_context": "merchant_place_categories",
+      "disposition": "excluded",
+      "eligible_for_expanded_training": false,
+      "source_family": "utkarsh_business_transactions",
+      "mirror_of": null,
+      "schema": {
+        "columns": ["(unnamed index)", "name", "fsq_category_ids", "Count", "category_label", "category_array", "transaction_string", "seed"],
+        "generator": "Qwen qwen3-4b-instruct-2507 locally via LM Studio, temperature 2, per-row seed"
+      },
+      "labels": {
+        "available": true,
+        "type": "Foursquare place category hierarchy",
+        "distinct_category_labels": 681,
+        "top_level_counts": {"Retail": 4438, "Business and Professional Services": 4130, "Dining and Drinking": 3964, "Community and Government": 1615, "Travel and Transportation": 993, "Health and Medicine": 881, "Landmarks and Outdoors": 668, "Sports and Recreation": 438, "Arts and Entertainment": 322, "Event": 22},
+        "notes": "Place categories are not accounting categories or bank transaction types."
+      },
+      "inspected": {
+        "actual_rows": 17471,
+        "readme_stated_rows": 17667,
+        "row_count_discrepancy": -196,
+        "distinct_transaction_strings": 17461,
+        "duplicate_transaction_strings": 10,
+        "exact_duplicate_rows": 0,
+        "direction_prefix_rows": 0,
+        "direction_prefix_detail": "No [debit]/[credit] or DR/CR direction tag; strings starting with words such as Credit Repair or Credit Union are merchant names.",
+        "distinct_seeds": 17471
+      },
+      "quality_findings": [
+        "Actual CSV has 17,471 data rows, 196 fewer than the README's stated 17,667.",
+        "Labels are Foursquare place categories, not accounting categories; no debit/credit direction prefix or independent direction field.",
+        "Generated text embeds dollar amounts, locations, order references and merchant-specific details; US-centric and generator artefacts.",
+        "Derived from Foursquare Open-Source Places and a Qwen model; upstream licence/attribution terms are not cleared.",
+        "Ten transaction strings repeat; no exact duplicate rows."
+      ],
+      "reason": "Excluded: place categories, no accounting labels, non-UK synthetic artifacts, row-count mismatch and unverified upstream terms.",
+      "sample_files": [
+        {"name": "utkarsh-business-transactions.csv", "bytes": 4258101, "sha256": "a218961e612987c4c687f85bfb8b0090b4b54b16cd3609397f6b76fad55ff988", "role": "complete published CSV audit sample"}
+      ]
+    },
+    {
+      "id": "agami_indian_bank_statements",
+      "name": "Indian Bank Statement Synthetic Dataset",
+      "publisher": "AgamiAI Inc. (Hugging Face)",
+      "url": "https://huggingface.co/datasets/AgamiAI/Indian-Bank-Statements",
+      "revision": "e921370fcd61cdeeb25a55fa34e476dfabf18be8",
+      "accessed": "2026-12-27",
+      "access": "open",
+      "license": {
+        "id": "Apache-2.0",
+        "name": "Apache License 2.0",
+        "declared": true,
+        "commercial_training_use": "allowed_with_attribution"
+      },
+      "source_type": "synthetic",
+      "market": "India business current accounts",
+      "currency": "INR",
+      "business_context": "india_business_bank_statements",
+      "disposition": "excluded",
+      "eligible_for_expanded_training": false,
+      "source_family": "agami_indian_bank_statements",
+      "mirror_of": null,
+      "schema": {
+        "formats": ["scanned PDF", "digital JSON"],
+        "statement_fields": ["bank_name", "account_holder", "account_holder_address", "account_number", "ifsc_code", "micr_code", "branch_name", "branch_code", "branch_phone", "account_type", "currency", "customer_id", "opening_balance", "closing_balance", "start_date", "end_date", "statement_date", "interest_rate", "transactions"],
+        "transaction_fields": ["date", "value_date", "description", "cheque_no", "debit", "credit", "balance", "branch_code", "failed"]
+      },
+      "labels": {
+        "available": false,
+        "type": "none; statement extraction/format dataset"
+      },
+      "inspected": {
+        "method": "Hugging Face metadata, directory listing and one Digital Type1 JSON sample read",
+        "split": "train only",
+        "train_directories": ["India_Bank_Statement_Digital_Type1", "India_Bank_Statement_Digital_Type2", "India_Bank_Statement_Scanned_Type1", "India_Bank_Statement_Scanned_Type2"],
+        "digital_type1_entries": 200,
+        "digital_type1_pairs": "100 JSON + 100 PDF in the listed directory",
+        "sample_description_patterns": ["NEFT Dr/Cr", "Chq Paid", "UPI", "IMPS", "RTGS", "cash/ATM"]
+      },
+      "quality_findings": [
+        "Synthetic Indian business current-account statements in INR; no accounting category labels.",
+        "Contains realistic PII-like identifiers (names, addresses, account numbers, IFSC/MICR) even though synthetic; must not be sent externally or treated as real data.",
+        "Primary purpose is OCR/table extraction, while PDF/OCR is outside the approved Bank-only MVP scope.",
+        "Not UK/GBP business banking narratives or labels."
+      ],
+      "reason": "Excluded from UK business category training and out-of-scope OCR/PDF work."
+    },
+    {
+      "id": "usekled_bank_statements",
+      "name": "bank-statements",
+      "publisher": "useKled (Hugging Face)",
+      "url": "https://huggingface.co/datasets/useKled/bank-statements",
+      "revision": "a765f4e29e4d0276e7a1053e40a024bfea9de245",
+      "accessed": "2026-12-27",
+      "access": "gated_manual",
+      "license": {
+        "id": "other",
+        "name": "kled-commercial-training-license (other); separate licence and manual access",
+        "declared": true,
+        "commercial_training_use": "unclear"
+      },
+      "source_type": "real",
+      "market": "Not verified; publisher describes real consented bank statements",
+      "currency": "Not verified",
+      "business_context": "real_consented_bank_statements_unannotated",
+      "disposition": "excluded",
+      "eligible_for_expanded_training": false,
+      "source_family": "usekled_bank_statements",
+      "mirror_of": null,
+      "schema": {
+        "format": "PDF statements per publisher description; no schema inspected"
+      },
+      "labels": {
+        "available": false,
+        "type": "no annotation described"
+      },
+      "inspected": {
+        "method": "Hugging Face API metadata and card",
+        "downloaded": false,
+        "gated_flag": "manual",
+        "annotations_creators": "no-annotation",
+        "license_name": "kled-commercial-training-license",
+        "files_listed": ["README.md"],
+        "access_note": "Manual gating; publisher describes delivery by email under separate licence, not download from the repository."
+      },
+      "quality_findings": [
+        "Manual gating and commercial/other terms; no open licence for reuse.",
+        "Real consented statements with no annotation; privacy, consent scope and redistribution limits.",
+        "Not downloaded or opened; nothing to verify for category labels."
+      ],
+      "reason": "Excluded: gated, real/unannotated statements and unresolved privacy/licence terms."
+    },
+    {
+      "id": "sumeet_indian_categorization",
+      "name": "indian-transaction-categorization-synthetic",
+      "publisher": "Sumeetgpt (Hugging Face)",
+      "url": "https://huggingface.co/datasets/Sumeetgpt/indian-transaction-categorization-synthetic",
+      "revision": "8c1257ed776f74f83871a182ac06548efd8c1308",
+      "accessed": "2026-12-27",
+      "access": "open",
+      "license": {
+        "id": "MIT",
+        "name": "MIT",
+        "declared": true,
+        "commercial_training_use": "allowed_with_attribution"
+      },
+      "source_type": "synthetic",
+      "market": "India personal finance (UPI/NEFT/IMPS narrations)",
+      "currency": "INR context; sample has no currency column",
+      "business_context": "india_personal_finance",
+      "disposition": "excluded",
+      "eligible_for_expanded_training": false,
+      "source_family": "sumeet_indian_categorization",
+      "mirror_of": null,
+      "schema": {"columns": ["text", "category"]},
+      "labels": {
+        "available": true,
+        "type": "Indian personal-finance categories",
+        "count": 21,
+        "notes": "Income & Deposits has 70 rows; the other 20 categories have 45 rows each."
+      },
+      "inspected": {
+        "rows": 970,
+        "distinct_texts": 858,
+        "category_counts": {"Income & Deposits": 70, "others_each": 45}
+      },
+      "quality_findings": [
+        "Small synthetic Indian personal-finance set with 21 broad personal categories.",
+        "Not UK business banking, no business chart labels and only 970 rows.",
+        "Income & Deposits mixes salary, transfers and other receipts; not suitable as accounting income truth."
+      ],
+      "reason": "Excluded: India personal labels, small size and no UK business relevance.",
+      "sample_files": [
+        {"name": "sumeet-transactions.csv", "bytes": 51884, "sha256": "b05043a303e4e5ef83d0140c884d9dffd15cac8dddab084a31d3a5a9d3abf589", "role": "complete CSV audit sample"}
+      ]
+    },
+    {
+      "id": "osemars_bank_statement_synonyms",
+      "name": "bankStatementSynonyms",
+      "publisher": "osemars (Hugging Face)",
+      "url": "https://huggingface.co/datasets/osemars/bankStatementSynonyms",
+      "revision": "5a23c2f90f79cc80781574460ccf054517a6996d",
+      "accessed": "2026-12-27",
+      "access": "open",
+      "license": {
+        "id": "Apache-2.0",
+        "name": "Apache License 2.0",
+        "declared": true,
+        "commercial_training_use": "allowed_with_attribution"
+      },
+      "source_type": "unknown",
+      "market": "Not applicable (instruction prompts about bank-statement column words)",
+      "currency": "Not applicable",
+      "business_context": "instruction_prompts",
+      "disposition": "excluded",
+      "eligible_for_expanded_training": false,
+      "source_family": "osemars_bank_statement_synonyms",
+      "mirror_of": null,
+      "schema": {"file": "train.csv", "columns": ["text"], "rows": 2000},
+      "labels": {
+        "available": false,
+        "type": "none; instruction prompts only"
+      },
+      "inspected": {
+        "train_csv_bytes": 793114,
+        "rows": 2000,
+        "columns": 1,
+        "content": "Prompts asking to rename bank-statement column words such as credits, debits, date, balance and narration; no transaction descriptions or accounting category labels."
+      },
+      "quality_findings": [
+        "No transaction descriptions and no accounting labels; unusable for category classification.",
+        "Only a single text column of instruction-style prompts.",
+        "README is metadata only; source generation/provenance is not documented."
+      ],
+      "reason": "Excluded: does not contain transaction descriptions or target labels.",
+      "sample_files": [
+        {"name": "osemars-train.csv", "bytes": 793114, "sha256": "7174b8c6e30b134daf5f65e17a9b07342f9239e7a9f361e55563b35616431298", "role": "complete train.csv audit sample"}
+      ]
+    },
+    {
+      "id": "chad_saglam_swiss_sme",
+      "name": "Swiss SME Bookkeeping (Synthetic)",
+      "publisher": "Chad Saglam (Hugging Face)",
+      "url": "https://huggingface.co/datasets/ChadSaglam/swiss-sme-bookkeeping-dataset",
+      "revision": "a7e1b84ff6a14bd67075f2f025938a0ddee6f0c8",
+      "accessed": "2026-12-27",
+      "access": "open",
+      "license": {
+        "id": "CC-BY-4.0",
+        "name": "Creative Commons Attribution 4.0 International",
+        "declared": true,
+        "commercial_training_use": "allowed_with_attribution"
+      },
+      "source_type": "synthetic",
+      "market": "Switzerland (German-centric SME invoice lines, some English)",
+      "currency": "CHF",
+      "business_context": "swiss_sme_invoice_lines",
+      "disposition": "candidate_synthetic_reference_only",
+      "eligible_for_expanded_training": false,
+      "source_family": "chad_saglam_swiss_sme",
+      "mirror_of": null,
+      "schema": {
+        "main_columns": ["text", "amount_chf", "vat_rate", "account", "account_name", "split"],
+        "ood_columns": ["text", "amount_chf", "vat_rate", "account", "account_name", "split"],
+        "main_rows": 372,
+        "ood_rows": 36
+      },
+      "labels": {
+        "available": true,
+        "type": "six simplified Swiss SME chart accounts",
+        "count": 6,
+        "accounts": {
+          "5830": "Travel expenses (staff)",
+          "6200": "Vehicle expenses",
+          "6500": "Office supplies and administration",
+          "6510": "Telephone and internet",
+          "6570": "IT and software",
+          "6600": "Advertising"
+        }
+      },
+      "inspected": {
+        "main_rows": 372,
+        "main_per_account": 62,
+        "main_splits": {"train": 260, "validation": 56, "test": 56},
+        "main_duplicate_texts": 0,
+        "ood_rows": 36,
+        "ood_per_account": {"6510": 7, "6600": 6, "5830": 6, "6570": 6, "6200": 6, "6500": 5},
+        "ood_duplicate_texts": 0,
+        "main_ood_text_overlap": 0,
+        "ood_review": "Author reviewed all 36 OOD rows; one label (Post Einschreiben Gebuehr Okt) changed from 6500 to 6510 after first evaluation; one row remains debatable; not reviewed by an independent accountant."
+      },
+      "quality_findings": [
+        "Swiss/German invoice-line descriptions with six simplified Swiss accounts, not UK GBP bank statement narratives or approved UK chart heads.",
+        "Only 372 template-generated main rows plus 36 hand-written OOD rows; too small for broad training or precise rankings.",
+        "Published main split is random, not vendor-grouped; vendors and phrasings recur across splits and scores are optimistic.",
+        "Amount/VAT shortcuts: only advertising exceeds CHF 950; VAT 3.8/0 only travel; VAT 2.6 only office supplies; amount+VAT lookup scored 27/56 on random test.",
+        "OOD row 'Post Einschreiben Gebuehr Okt' (registered post fee) was relabelled to 6510 Telephone and internet, showing label ambiguity for postage and other boundaries.",
+        "Account 6570 merges software, plans, licences, domains and cloud hosting; 6500 mixes office and administration consumables."
+      ],
+      "reason": "Held only as a small synthetic non-UK reference for future category design; not approved for direct training. Requires locale/semantic mapping, vendor-grouped evaluation, shortcut ablation and label review first.",
+      "sample_files": [
+        {"name": "swiss-main.csv", "bytes": 28182, "sha256": "6031069d5e427ee15e279eb74f504c507bdb4dbfdcde56a5d4e00027cb28773d", "role": "main 372-row synthetic dataset"},
+        {"name": "swiss-ood.csv", "bytes": 2891, "sha256": "e7e2fa0b0f244bfecc80c741ae88367037e7da8f7fda90d85449161e1042a6ae", "role": "36-row hand-written OOD set"},
+        {"name": "swiss-generator.py", "bytes": 6535, "sha256": "58f78c6cdc0fbf4c891b8e6e280c5bf0bd703730f98faa19e68f56f485b062f9", "role": "published generator inspected for template/vendor shortcuts"},
+        {"name": "swiss-label-review.txt", "bytes": 492, "sha256": "cf72448ae8debab03eaf645fa35fbbf1ee922fcb59deb1b725b5ba485e4ee9e8", "role": "author's OOD label review note"}
+      ]
+    },
+    {
+      "id": "mariozupan_posting_schemes",
+      "name": "bookkeeping-posting-schemes-2007-2023",
+      "publisher": "mariozupan (Hugging Face)",
+      "url": "https://huggingface.co/datasets/mariozupan/bookkeeping-posting-schemes-2007-2023",
+      "revision": "e6b95f759020f90dc811b75caeb1aacc36b99e37",
+      "accessed": "2026-12-27",
+      "access": "open",
+      "license": {
+        "id": "MIT",
+        "name": "MIT",
+        "declared": true,
+        "commercial_training_use": "allowed_with_attribution"
+      },
+      "source_type": "unknown",
+      "market": "Croatia (Croatian tax and accounting regulations, charts and document codenames)",
+      "currency": "Croatian chart context; sample shows EUR entries for 2022 and earlier years without a currency field",
+      "business_context": "croatia_double_entry_posting_schemes",
+      "disposition": "excluded",
+      "eligible_for_expanded_training": false,
+      "source_family": "mariozupan_posting_schemes",
+      "mirror_of": null,
+      "schema": {
+        "features": ["conversations", "text"],
+        "conversation_roles": ["system", "user", "assistant"],
+        "train_examples": 30685,
+        "test_examples": 1615,
+        "dataset_size_bytes": 82270434,
+        "download_size_bytes": 10859032
+      },
+      "labels": {
+        "available": true,
+        "type": "Croatian double-entry posting schemes with account codes and debit/credit entries",
+        "notes": "Not transaction description category labels; account titles are masked with asterisks."
+      },
+      "inspected": {
+        "method": "Hugging Face dataset card and first-rows endpoint (76 rows inspected)",
+        "sample_document_codes": ["RETINPUTPKV", "URAEU", "XRETOUTPUT", "BASTATEMENT", "URA10", "URA"],
+        "sample_years": "2007-2023",
+        "example_output": "JSON posting scheme with year, document code/explanation, total debit/credit and entries containing ACCOUNT, masked TITLE, DEBIT and CREDIT",
+        "citation": "Zupan, M. (2025), Intelligent systems in accounting, finance and management 32(3), e70011"
+      },
+      "quality_findings": [
+        "Conversations ask for double-entry posting schemes from document codenames and produce account-code entries; they are not bank-description classification examples.",
+        "Croatian chart, tax rules and languages; not UK/GBP.",
+        "Account titles are masked with asterisks and source provenance is not declared synthetic or anonymised.",
+        "Uses float amounts in JSON examples and mixes years/charts; not appropriate for LedgerSense posting or category training."
+      ],
+      "reason": "Excluded: non-UK posting-scheme/LLM data, not transaction-description labels and source provenance unclear; no training or journal integration."
+    }
+  ]
+}

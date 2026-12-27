@@ -1,4 +1,4 @@
-# LedgerSense v3.1 | Day 9A
+# LedgerSense v3.1 | Day 9B
 
 ## Start from PowerShell
 
@@ -31,7 +31,7 @@ login invalidates the earlier session on its next operation.
 
 Restore the source checkpoint to a new directory only.
 
-    git clone .\LedgerSense-Day09A.bundle ..\LedgerSense-Day09A-Restored
+    git clone .\LedgerSense-Day09B.bundle ..\LedgerSense-Day09B-Restored
 
 For a fresh checkout use 64-bit Python 3.12 to run python -m venv .venv.
 Then run .\.venv\Scripts\python -m pip install -r requirements.txt. The bundle excludes the virtual environment,
@@ -174,3 +174,15 @@ outside the source checkpoint. Repeated runs preserve earlier reports. Use the
 filters to find partial ML clues, unresolved types and duplicate name warnings.
 See [coverage and data priorities](docs/09A-coverage.md). No account is approved
 or changed by this command.
+
+## Dataset registry and coverage
+
+    .\.venv\Scripts\python.exe -m ledgersense.dataset_registry
+    .\.venv\Scripts\python.exe -m unittest tests.test_dataset_registry
+
+Read-only validation of the [Day 9B dataset registry](docs/09B-dataset-registry.json)
+and [category coverage matrix](docs/09B-coverage-matrix.json). The
+[research report](docs/09B-dataset-research.md) records pinned sources,
+licences, duplicate/leakage controls and unresolved categories. It does not
+train a model, ingest public rows, open a workspace or approve any chart
+mapping. Expanded training and task 10 remain on hold.

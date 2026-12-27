@@ -1,0 +1,586 @@
+{
+  "matrix_version": "1.0",
+  "as_of": "2026-12-27",
+  "task": "Day 09B missing accounting-category coverage matrix",
+  "scope": "Coverage of the generic chart-audit review families by admissible public evidence, synthetic reference text or required fictional/context rules. Specific private chart rows and counts stay in the private Day 9A report. No family is mapped to an approved chart head and no expanded model is trained.",
+  "claim_limits": [
+    "Evidence records available label vocabulary or synthetic reference text, not verified accounting truth.",
+    "SFA public-sector expense labels are sparse vocabulary references, not UK SME bank narratives or chart labels.",
+    "Swiss synthetic invoice lines are non-UK, small and contain known shortcuts; they are reference material only.",
+    "Existing JALAPENO labels cover three broad consumer-style classes only and remain the frozen Day 8/9 baseline.",
+    "Personal-finance labels from excluded datasets are rejected analogues even when their names resemble accounting terms.",
+    "No family has an approved chart mapping; approved_chart_mapping is false throughout.",
+    "No expanded model is trained or approved in Day 09B."
+  ],
+  "approved_chart_mapping": false,
+  "coverage_statuses": {
+    "existing_partial": "Existing frozen baseline labels cover a subset only.",
+    "partial_multi_source": "Existing baseline plus narrow public/synthetic references cover a subset only.",
+    "public_lexicon_and_synthetic_reference": "Sparse public-sector labels plus small synthetic reference text; no UK business bank labels.",
+    "public_lexicon_only": "Sparse public-sector expense vocabulary only; not bank narratives or approved chart labels.",
+    "synthetic_reference_only": "Small non-UK synthetic invoice-line reference only; no UK public label source found.",
+    "unresolved": "No admissible label source found; requires authored fictional examples and context rules.",
+    "credit_context_only": "Credit-side event; requires separate fictional tests and context rules, never converted from debit labels.",
+    "fictional_context_rule": "Requires fictional paired context tests and review rules; not a description-model target.",
+    "fictional_journal_rule": "Requires reviewed calculations or adjustments outside text classification.",
+    "hold_policy": "Requires definition or restriction decision before use; never a fallback account."
+  },
+  "text_families": [
+    {
+      "id": "utilities",
+      "label": "Utilities",
+      "route": "Text",
+      "day9a_priority": "existing_partial_ml",
+      "coverage_status": "existing_partial",
+      "evidence": [
+        {
+          "source": "jalapeno_megathon_uk",
+          "raw_labels": ["Electricity", "Gas", "Utilities"],
+          "observed": "Frozen Day 8 sample maps these three raw labels into utilities: 464 kept rows across train 323, validation 65 and test 76 within the 1,223-row three-class baseline.",
+          "caveat": "Synthetic UK retail debits only; broad utilities label is not a chart head and has no independent real-business validation."
+        }
+      ],
+      "rejected_analogues": [
+        {
+          "source": "dodatathings_us_v2",
+          "raw_label": "Utilities",
+          "reason": "US personal household spending category, not UK business utilities or chart labels."
+        },
+        {
+          "source": "chad_saglam_swiss_sme",
+          "raw_label": "6510 Telephone and internet",
+          "reason": "Telecom/hosting-like Swiss invoice account, not a utilities label."
+        }
+      ],
+      "requires_synthetic_examples": true,
+      "requires_context_rule": true,
+      "approved_chart_mapping": false,
+      "next_action": "Seek independent UK business validation and misleading examples; separate electricity/gas/water from broadband/telecom heads and handle refunds or dual-purpose bills.",
+      "notes": "This is the only existing ML-covered text family. Its three raw labels are not a complete business utilities taxonomy; do not expand it automatically."
+    },
+    {
+      "id": "travel",
+      "label": "Travel",
+      "route": "Text",
+      "day9a_priority": "primary_uk_examples",
+      "coverage_status": "partial_multi_source",
+      "evidence": [
+        {
+          "source": "jalapeno_megathon_uk",
+          "raw_labels": ["Public Transport"],
+          "observed": "Frozen baseline public_transport class: 401 kept rows across train 304, validation 33 and test 64.",
+          "caveat": "Covers only rail/bus-like public transport in synthetic retail text, not accommodation, meals, taxis or business travel as a whole."
+        },
+        {
+          "source": "sfa_spend_2013",
+          "raw_labels": ["Other Travel", "Travel, Subsistence & Accommodation", "Travel Subsistence & Accommodation Overseas"],
+          "observed": "Public-sector expense types: Other Travel 375 rows in November 2013 and 624 in April 2013; Travel, Subsistence & Accommodation 1 and 1; overseas variant 1 and 3. GPC also has Rail Standard Class / Oystercard / Underground 16 rows, Hotel Accommodation UK 11 and Taxis 1.",
+          "caveat": "Internal public-sector labels and programme context; not bank statements, not approved chart heads, and Other Travel can include mixed purposes."
+        },
+        {
+          "source": "chad_saglam_swiss_sme",
+          "raw_labels": ["5830 Travel expenses (staff)"],
+          "observed": "Synthetic Swiss invoice-line account has 62 main rows (across the random 260/56/56 split) and 6 OOD rows.",
+          "caveat": "German/English Swiss invoice lines, not UK bank text; no independent accountant review of OOD labels."
+        }
+      ],
+      "rejected_analogues": [
+        {
+          "source": "dodatathings_us_v2",
+          "raw_label": "Travel",
+          "reason": "US personal spending category, not UK business travel or chart heads."
+        }
+      ],
+      "requires_synthetic_examples": true,
+      "requires_context_rule": true,
+      "approved_chart_mapping": false,
+      "next_action": "Collect UK business debit narratives for rail, bus/coach, taxi, hotel, flights and subsistence; author misleading examples for personal travel, cancelled/refunded trips, meals/entertainment and single vendors billing multiple purposes.",
+      "notes": "Day 9A notes that public transport covers only a subset of travel; accommodation and meals may belong to hospitality or separate heads."
+    },
+    {
+      "id": "motor_costs",
+      "label": "Motor costs",
+      "route": "Text",
+      "day9a_priority": "secondary_uk_examples",
+      "coverage_status": "partial_multi_source",
+      "evidence": [
+        {
+          "source": "jalapeno_megathon_uk",
+          "raw_labels": ["Fuel"],
+          "observed": "Frozen baseline fuel class: 358 kept rows across train 257, validation 61 and test 40.",
+          "caveat": "Fuel only; no repairs, servicing, insurance, road tax, parking, leasing or private-use split."
+        },
+        {
+          "source": "sfa_spend_2013",
+          "raw_labels": ["Petrol Car Mileage", "Diesel Car Mileage", "Self-Drive Car Hire", "Other Fuel Car Mileage", "Motorcycle Mileage"],
+          "observed": "Public-sector expense types: Petrol Car Mileage 239 (November) and 384 (April); Diesel Car Mileage 216 and 405; Self-Drive Car Hire 147 and 170.",
+          "caveat": "Mileage reimbursement and public-sector car hire, not bank card fuel/repair narratives or UK chart labels."
+        },
+        {
+          "source": "chad_saglam_swiss_sme",
+          "raw_labels": ["6200 Vehicle expenses"],
+          "observed": "Synthetic Swiss invoice-line account has 62 main rows and 6 OOD rows.",
+          "caveat": "Small Swiss template set; mixes vehicle-related invoice wording and is not UK/GBP bank text."
+        }
+      ],
+      "rejected_analogues": [
+        {
+          "source": "dodatathings_us_v2",
+          "raw_label": "Transportation",
+          "reason": "US personal transport spending, not UK business motor costs."
+        }
+      ],
+      "requires_synthetic_examples": true,
+      "requires_context_rule": true,
+      "approved_chart_mapping": false,
+      "next_action": "Collect fuel, repair, servicing, parking, insurance, road tax, hire and mileage examples separately; add context tests for private use, mileage calculations, leasing versus purchase and vehicle sale proceeds.",
+      "notes": "Fuel is only one subfamily; the audit evidence explicitly warns that a fuel label alone is insufficient for motor costs."
+    },
+    {
+      "id": "hosting",
+      "label": "Hosting",
+      "route": "Text",
+      "day9a_priority": "primary_uk_examples",
+      "coverage_status": "public_lexicon_and_synthetic_reference",
+      "evidence": [
+        {
+          "source": "sfa_spend_2013",
+          "raw_labels": ["Hosting"],
+          "observed": "Public-sector Expense Type Hosting: 2 rows in November 2013 and 2 rows in April 2013.",
+          "caveat": "Very small public-sector sample; not bank narrations or a chart label."
+        },
+        {
+          "source": "chad_saglam_swiss_sme",
+          "raw_labels": ["6570 IT and software"],
+          "observed": "Generated Swiss items include Cloud Hosting and Domain Verlängerung within the 62-row IT and software account (plus 6 OOD rows).",
+          "caveat": "Hosting is merged with software subscriptions, licences and storage under one account and is not a separate hosting label."
+        }
+      ],
+      "rejected_analogues": [],
+      "requires_synthetic_examples": true,
+      "requires_context_rule": true,
+      "approved_chart_mapping": false,
+      "next_action": "Author UK hosting/domain/cloud narratives with provider variants and misleading examples separating hosting from SaaS subscriptions, domains, storage and hardware purchases.",
+      "notes": "No dedicated UK business bank hosting dataset found."
+    },
+    {
+      "id": "telecom",
+      "label": "Telecom",
+      "route": "Text",
+      "day9a_priority": "primary_uk_examples",
+      "coverage_status": "public_lexicon_and_synthetic_reference",
+      "evidence": [
+        {
+          "source": "sfa_spend_2013",
+          "raw_labels": ["Mobile Telephones", "Landline Telephone Service", "Mobile Telephone Service National Contract", "Telephones"],
+          "observed": "Public-sector Expense Type labels: Mobile Telephones 68 (November) and 7 GPC rows; Landline Telephone Service 4 (November); Mobile Telephone Service National Contract 7 and Telephones 2 (April).",
+          "caveat": "Public-sector telecom procurement labels, not UK bank narratives or separate phone/broadband chart heads."
+        },
+        {
+          "source": "chad_saglam_swiss_sme",
+          "raw_labels": ["6510 Telephone and internet"],
+          "observed": "Synthetic Swiss invoice-line account has 62 main rows and 7 OOD rows (one postage-worded OOD row was relabelled here from 6500).",
+          "caveat": "Merges telephone, mobile, internet and VoIP; one OOD label is a debatable postage boundary; not UK/GBP bank text."
+        }
+      ],
+      "rejected_analogues": [
+        {
+          "source": "dodatathings_us_v2",
+          "raw_label": "Utilities",
+          "reason": "US personal utilities category is too broad and not a UK telecom label."
+        }
+      ],
+      "requires_synthetic_examples": true,
+      "requires_context_rule": true,
+      "approved_chart_mapping": false,
+      "next_action": "Author UK mobile/landline/broadband examples, separate handset purchases from service plans, add provider variants and context tests for bundled services and equipment instalments.",
+      "notes": "Existing utilities ML signal is at most a broad clue; it is not a telecom label and is not counted as evidence here."
+    },
+    {
+      "id": "subscriptions",
+      "label": "Subscriptions",
+      "route": "Text",
+      "day9a_priority": "primary_uk_examples",
+      "coverage_status": "public_lexicon_and_synthetic_reference",
+      "evidence": [
+        {
+          "source": "sfa_spend_2013",
+          "raw_labels": ["Professional Subscriptions", "Subscriptions", "Licences", "Off The Shelf Software", "Computer Software Bespoke"],
+          "observed": "Public-sector labels: Professional Subscriptions 13 (November) and 24 (April); Subscriptions 1 (April); GPC Licences 4, Subscriptions 1, Off The Shelf Software 2; April also has Computer Software Bespoke 33.",
+          "caveat": "Professional-body subscriptions, software licences and bespoke software are distinct meanings; not a single accounting subscription label."
+        },
+        {
+          "source": "chad_saglam_swiss_sme",
+          "raw_labels": ["6570 IT and software"],
+          "observed": "Generated Swiss items include Software Abo, Team Plan, Lizenz Jahresabo, Subscription renewal, Business Plan and Cloud Hosting in the 62-row account (plus 6 OOD).",
+          "caveat": "Merges software subscriptions, licences, hosting and storage; Swiss German/English invoice text, not UK bank text."
+        }
+      ],
+      "rejected_analogues": [
+        {
+          "source": "dodatathings_us_v2",
+          "raw_label": "Subscription",
+          "reason": "US personal subscription spending, not business software/professional subscriptions."
+        }
+      ],
+      "requires_synthetic_examples": true,
+      "requires_context_rule": true,
+      "approved_chart_mapping": false,
+      "next_action": "Collect software/SaaS, professional membership and publication subscription examples separately; add context tests for monthly versus annual billing, licence versus hardware, hosting overlap and personal subscriptions.",
+      "notes": "Subscriptions is an umbrella; the chart may contain multiple subscription heads and the audit has not approved any mapping."
+    },
+    {
+      "id": "office_supplies",
+      "label": "Office supplies",
+      "route": "Text",
+      "day9a_priority": "secondary_uk_examples",
+      "coverage_status": "public_lexicon_and_synthetic_reference",
+      "evidence": [
+        {
+          "source": "sfa_spend_2013",
+          "raw_labels": ["Stationery General", "Stationery Corporate Items", "Computer Consumables", "Equipment Consumables"],
+          "observed": "Public-sector Expense Type Stationery General 1 (November) and 1 (April); GPC descriptions Stationery Corporate Items 5, Stationery General 2, Computer Consumables 4 and Equipment Consumables 6.",
+          "caveat": "Sparse public-sector labels; office refreshments (27 GPC rows) are separate and should not be folded in blindly."
+        },
+        {
+          "source": "chad_saglam_swiss_sme",
+          "raw_labels": ["6500 Office supplies and administration"],
+          "observed": "Synthetic Swiss invoice-line account has 62 main rows and 5 OOD rows, covering stationery and mixed administration consumables.",
+          "caveat": "Mixes office supplies with general administration and refreshments; Swiss/German and not UK bank text."
+        }
+      ],
+      "rejected_analogues": [
+        {
+          "source": "dodatathings_us_v2",
+          "raw_label": "Shopping",
+          "reason": "General US personal shopping category, not office supplies."
+        }
+      ],
+      "requires_synthetic_examples": true,
+      "requires_context_rule": false,
+      "approved_chart_mapping": false,
+      "next_action": "Collect UK stationery, ink/toner, paper and small consumables examples with misleading equipment, refreshment, personal-purchase and capital-purchase cases.",
+      "notes": "Mostly description-determined at family level, but asset policy still decides supplies versus equipment."
+    },
+    {
+      "id": "advertising",
+      "label": "Advertising",
+      "route": "Text",
+      "day9a_priority": "secondary_uk_examples",
+      "coverage_status": "synthetic_reference_only",
+      "evidence": [
+        {
+          "source": "chad_saglam_swiss_sme",
+          "raw_labels": ["6600 Advertising"],
+          "observed": "Synthetic Swiss invoice-line account has 62 main rows and 6 OOD rows; examples include newspaper ad, LinkedIn Ads and sponsoring banner wording.",
+          "caveat": "Only reference is non-UK synthetic German/English invoice text; no explicit advertising label was found in the inspected SFA expense/description fields."
+        }
+      ],
+      "rejected_analogues": [
+        {
+          "source": "sfa_spend_2013",
+          "raw_label": "Supplier: media company names",
+          "reason": "Supplier names containing media/advertising words are not advertising expense labels."
+        }
+      ],
+      "requires_synthetic_examples": true,
+      "requires_context_rule": false,
+      "approved_chart_mapping": false,
+      "next_action": "Author UK ad platform, agency, print/broadcast and sponsorship examples, with refunds, prepayments and mixed marketing/print vendors as misleading cases.",
+      "notes": "No suitable UK public labelled advertising source was found."
+    },
+    {
+      "id": "bank_fees",
+      "label": "Bank fees",
+      "route": "Text",
+      "day9a_priority": "primary_uk_examples",
+      "coverage_status": "public_lexicon_only",
+      "evidence": [
+        {
+          "source": "sfa_spend_2013",
+          "raw_labels": ["Bank Charges", "Bank Charge"],
+          "observed": "Public-sector Expense Type Bank Charges 3 rows in November and 6 in April; matching Description Bank Charge 3 and 6.",
+          "caveat": "Very sparse public-sector accounting entries, not UK bank statement narratives or approved chart heads."
+        }
+      ],
+      "rejected_analogues": [
+        {
+          "source": "mindweave_bank_transactions_uk",
+          "raw_label": "Monthly account fee",
+          "reason": "Unlabelled noncommercial synthetic free-sample description (24 rows); no category target."
+        },
+        {
+          "source": "dodatathings_us_v2",
+          "raw_label": "Fees",
+          "reason": "US personal finance fee category, not business bank charges."
+        }
+      ],
+      "requires_synthetic_examples": true,
+      "requires_context_rule": true,
+      "approved_chart_mapping": false,
+      "next_action": "Author UK bank fee narratives for account charges, card/merchant fees, overdraft interest, FX fees and refunded fees; add context tests separating fees from loan principal/interest and combined payments.",
+      "notes": "Bank fees are often bundled with interest or lending; no numeric score should override context review."
+    },
+    {
+      "id": "insurance",
+      "label": "Insurance",
+      "route": "Text",
+      "day9a_priority": "primary_uk_examples",
+      "coverage_status": "public_lexicon_only",
+      "evidence": [
+        {
+          "source": "sfa_spend_2013",
+          "raw_labels": ["Building Insurance"],
+          "observed": "Public-sector Expense Type Building Insurance: 1 row in November 2013 and 3 rows in April 2013.",
+          "caveat": "Only one narrow public-sector insurance type; not UK bank narratives or a complete insurance taxonomy."
+        }
+      ],
+      "rejected_analogues": [
+        {
+          "source": "dodatathings_us_v2",
+          "raw_label": "Insurance",
+          "reason": "US personal insurance spending (4,000 rows), not UK business insurance."
+        },
+        {
+          "source": "sfa_spend_2013",
+          "raw_label": "Inland Revenue National Insurance",
+          "reason": "Payroll/tax label containing National Insurance, not an insurance expense."
+        },
+        {
+          "source": "sfa_spend_2013",
+          "raw_label": "Supplier: MOTOR INSURANCE REPAIR RESEARCH CENTRE",
+          "reason": "Supplier name contains insurance wording; not an insurance expense label."
+        }
+      ],
+      "requires_synthetic_examples": true,
+      "requires_context_rule": true,
+      "approved_chart_mapping": false,
+      "next_action": "Author fictional examples for employer liability, public liability, professional indemnity, motor, contents and building insurance; add context tests for prepayments, refunds, broker fees and National Insurance false friends.",
+      "notes": "No public business insurance label dataset found; false friends are prominent."
+    },
+    {
+      "id": "postage",
+      "label": "Postage",
+      "route": "Text",
+      "day9a_priority": "primary_uk_examples",
+      "coverage_status": "public_lexicon_only",
+      "evidence": [
+        {
+          "source": "sfa_spend_2013",
+          "raw_labels": ["Postage", "Courier Services"],
+          "observed": "Public-sector Expense Type Postage 6 rows in November and 13 in April; GPC Transaction Description Postage 6 rows and Courier Services 2 rows.",
+          "caveat": "Public-sector labels; courier/freight may be a separate cost meaning and is not automatically postage."
+        }
+      ],
+      "rejected_analogues": [
+        {
+          "source": "chad_saglam_swiss_sme",
+          "raw_label": "Post Einschreiben Gebühr Okt -> 6510 Telephone and internet",
+          "reason": "OOD postage wording was relabelled to Telephone and internet after evaluation; shows label ambiguity, not postage evidence."
+        }
+      ],
+      "requires_synthetic_examples": true,
+      "requires_context_rule": false,
+      "approved_chart_mapping": false,
+      "next_action": "Author UK postage, franking, stamp and postal account examples, with courier, freight, franking machine lease and refund cases as misleading examples.",
+      "notes": "No dedicated public UK postage label set found beyond sparse SFA entries."
+    },
+    {
+      "id": "training",
+      "label": "Training",
+      "route": "Text",
+      "day9a_priority": "secondary_uk_examples",
+      "coverage_status": "public_lexicon_only",
+      "evidence": [
+        {
+          "source": "sfa_spend_2013",
+          "raw_labels": ["Training Fees Staff", "Training Materials", "Training Venue & Refreshments", "Course Fees"],
+          "observed": "Public-sector Expense Types: Training Fees Staff 5 (November) and 2 (April), Training Materials 1 and 2, Training Venue & Refreshments 3 and 6, Course Fees 1 and 6. GPC descriptions: Training Fees - Staff 15, Course Fees 12, Training Materials 4, Conference Fees 3, Training Team Building 1, Conferences & Workshops 1.",
+          "caveat": "Many SFA labels containing apprenticeship/training are programme funding expense types, not staff training purchases; public-sector labels are not bank narratives."
+        }
+      ],
+      "rejected_analogues": [
+        {
+          "source": "sfa_spend_2013",
+          "raw_label": "Apprenticeship programme expense types",
+          "reason": "Grant/programme funding labels mention apprenticeship and training but are not staff training course purchases."
+        }
+      ],
+      "requires_synthetic_examples": true,
+      "requires_context_rule": true,
+      "approved_chart_mapping": false,
+      "next_action": "Author UK staff training, course fee, conference and training material examples; add context tests for apprentice programme payments, hospitality/meals, subscriptions, refunds and grant funding.",
+      "notes": "Keyword matching on the word training produces mostly false positives in SFA; only explicit staff/course fee labels are cited."
+    },
+    {
+      "id": "books_and_publications",
+      "label": "Books and publications",
+      "route": "Text",
+      "day9a_priority": "secondary_uk_examples",
+      "coverage_status": "public_lexicon_only",
+      "evidence": [
+        {
+          "source": "sfa_spend_2013",
+          "raw_labels": ["Books", "Printing Publications"],
+          "observed": "Public-sector Expense Type Books 2 rows in November and 4 in April; GPC Transaction Descriptions Books 1 and Printing Publications 1.",
+          "caveat": "Very small public-sector sample; Printing Publications can be production/printing rather than purchased books or journals."
+        }
+      ],
+      "rejected_analogues": [],
+      "requires_synthetic_examples": true,
+      "requires_context_rule": false,
+      "approved_chart_mapping": false,
+      "next_action": "Author UK books, journals, professional publications and reference materials examples, with subscriptions, printing services, resale stock and personal purchases as misleading cases.",
+      "notes": "Publications may overlap professional subscriptions and printing/stationery; no dedicated dataset found."
+    },
+    {
+      "id": "professional_services",
+      "label": "Professional services",
+      "route": "Text",
+      "day9a_priority": "secondary_uk_examples",
+      "coverage_status": "public_lexicon_only",
+      "evidence": [
+        {
+          "source": "sfa_spend_2013",
+          "raw_labels": ["Professional Services", "Professional Services - Single Assignments"],
+          "observed": "Public-sector Expense Types: Professional Services 44 rows in November and 88 in April; Professional Services - Single Assignments 26 in November; GPC Transaction Description Professional Services 8.",
+          "caveat": "Broad public-sector classification does not distinguish legal, accountancy, audit, consultancy or other professional heads; not bank narratives."
+        }
+      ],
+      "rejected_analogues": [
+        {
+          "source": "sfa_spend_2013",
+          "raw_label": "Professional Subscriptions",
+          "reason": "Professional-body membership subscriptions, not professional services fees."
+        }
+      ],
+      "requires_synthetic_examples": true,
+      "requires_context_rule": true,
+      "approved_chart_mapping": false,
+      "next_action": "Author UK legal, accountancy, audit, consultancy and other professional fee examples; add context tests for one firm billing multiple services, disbursements, success fees, VAT and refunds.",
+      "notes": "A broad family can contain several distinct heads; no label selects an approved head."
+    },
+    {
+      "id": "equipment_rental",
+      "label": "Equipment rental",
+      "route": "Text",
+      "day9a_priority": "secondary_uk_examples",
+      "coverage_status": "public_lexicon_only",
+      "evidence": [
+        {
+          "source": "sfa_spend_2013",
+          "raw_labels": ["Photocopier Rental"],
+          "observed": "Public-sector Expense Type Photocopier Rental: 2 rows in November 2013 and 3 rows in April 2013.",
+          "caveat": "Only one narrow equipment-rental label with 5 rows across files; does not represent general equipment hire and is not a bank narrative."
+        }
+      ],
+      "rejected_analogues": [
+        {
+          "source": "sfa_spend_2013",
+          "raw_label": "Self-Drive Car Hire",
+          "reason": "Vehicle hire belongs with motor costs review, not general equipment rental."
+        }
+      ],
+      "requires_synthetic_examples": true,
+      "requires_context_rule": true,
+      "approved_chart_mapping": false,
+      "next_action": "Author fictional equipment hire, lease and rental examples, with purchase, vehicle hire, service contract, deposit and damage charge cases; keep unresolved at broad coverage level.",
+      "notes": "Coverage is only one narrow photocopier label; treat general equipment rental as effectively unresolved."
+    },
+    {
+      "id": "rent",
+      "label": "Rent",
+      "route": "Text",
+      "day9a_priority": "primary_uk_examples",
+      "coverage_status": "unresolved",
+      "evidence": [],
+      "rejected_analogues": [
+        {
+          "source": "dodatathings_us_v2",
+          "raw_label": "Rent",
+          "reason": "US personal housing rent category (4,000 rows), not UK business premises rent."
+        },
+        {
+          "source": "sfa_spend_2013",
+          "raw_label": "Photocopier Rental",
+          "reason": "Equipment rental only (2 and 3 rows), not property rent."
+        },
+        {
+          "source": "sfa_spend_2013",
+          "raw_label": "Supplier: ENTERPRISE RENT A CAR UK LTD",
+          "reason": "Car-hire supplier name contains rent; not premises rent and supplier names are not labels."
+        }
+      ],
+      "requires_synthetic_examples": true,
+      "requires_context_rule": true,
+      "approved_chart_mapping": false,
+      "next_action": "Author UK premises rent debit, rent received credit, service charge, rates, car hire and photocopier rental examples; add context tests for lease versus rent, deposits and rent-free periods.",
+      "notes": "No admissible public label source for business rent was found in this review; remains explicitly unresolved."
+    },
+    {
+      "id": "interest_received",
+      "label": "Interest received",
+      "route": "Text",
+      "day9a_priority": "separate_credit_stream",
+      "coverage_status": "credit_context_only",
+      "evidence": [],
+      "rejected_analogues": [
+        {
+          "source": "dodatathings_us_v2",
+          "raw_label": "Income",
+          "reason": "US personal income category mixes salary, transfers and other receipts; not interest received."
+        },
+        {
+          "source": "sumeet_indian_categorization",
+          "raw_label": "Income & Deposits",
+          "reason": "Indian personal finance mixed income/deposit category; not UK business interest received."
+        },
+        {
+          "source": "sfa_spend_2013",
+          "raw_label": "Career Development Loans - Payments to Banks Interest",
+          "reason": "Public-sector programme payment label (1 November row) referring to interest paid to banks, not interest received."
+        }
+      ],
+      "requires_synthetic_examples": true,
+      "requires_context_rule": true,
+      "approved_chart_mapping": false,
+      "next_action": "Author fictional credit-side interest, loan proceeds, director loan, customer refund, grant and tax repayment cases; require credit direction, counterparty/account evidence and context review, never infer from debit labels.",
+      "notes": "No interest-received label appeared in the inspected SFA extracts; must be tested separately as credit/context, not converted from expense examples."
+    }
+  ],
+  "context_families": [
+    {"id": "capital_versus_expense", "label": "Capital versus expense", "route": "Context", "coverage_status": "fictional_context_rule", "evidence_needed": "Confirm purchase versus subscription and asset policy. Merchant alone is insufficient.", "requires_synthetic_examples": true, "requires_context_rule": true, "approved_chart_mapping": false, "next_action": "Author fictional purchase, subscription, asset-register and policy-boundary cases; hold when asset policy or amount is missing."},
+    {"id": "direct_costs", "label": "Direct costs", "route": "Context", "coverage_status": "fictional_context_rule", "evidence_needed": "Confirm supplier, job and purpose. Check whether this is a summary heading.", "requires_synthetic_examples": true, "requires_context_rule": true, "approved_chart_mapping": false, "next_action": "Author fictional job/supplier/subcontractor cases and hold summary headings."},
+    {"id": "donations", "label": "Donations", "route": "Context", "coverage_status": "fictional_context_rule", "evidence_needed": "Pair a bank movement with its purpose, direction and supporting facts.", "requires_synthetic_examples": true, "requires_context_rule": true, "approved_chart_mapping": false, "next_action": "Author fictional charitable donation cases with payee and purpose evidence."},
+    {"id": "equity", "label": "Equity", "route": "Context", "coverage_status": "fictional_context_rule", "evidence_needed": "Obtain ownership and issue records or approved opening details.", "requires_synthetic_examples": true, "requires_context_rule": true, "approved_chart_mapping": false, "next_action": "Author fictional share issue, premium and opening-equity cases; do not infer from receipts."},
+    {"id": "finance", "label": "Finance", "route": "Context", "coverage_status": "fictional_context_rule", "evidence_needed": "Check agreement, borrower, outstanding balance, principal and interest split.", "requires_synthetic_examples": true, "requires_context_rule": true, "approved_chart_mapping": false, "next_action": "Author fictional loan drawdown, repayment, interest and combined-payment cases with agreement evidence."},
+    {"id": "general_running_costs", "label": "General running costs", "route": "Context", "coverage_status": "fictional_context_rule", "evidence_needed": "Obtain purpose and any business-use split. Never use as a default.", "requires_synthetic_examples": true, "requires_context_rule": true, "approved_chart_mapping": false, "next_action": "Author fictional mixed-use and sundry cases; never use as a fallback account."},
+    {"id": "grants", "label": "Grants", "route": "Context", "coverage_status": "fictional_context_rule", "evidence_needed": "Confirm award, restrictions and recognition period.", "requires_synthetic_examples": true, "requires_context_rule": true, "approved_chart_mapping": false, "next_action": "Author fictional grant award and repayment cases with award terms; hold if restrictions are unknown."},
+    {"id": "hospitality", "label": "Hospitality", "route": "Context", "coverage_status": "fictional_context_rule", "evidence_needed": "Confirm attendees, travel purpose and any private portion.", "requires_synthetic_examples": true, "requires_context_rule": true, "approved_chart_mapping": false, "next_action": "Author fictional business entertainment and staff hospitality cases with attendee/purpose evidence."},
+    {"id": "leases", "label": "Leases", "route": "Context", "coverage_status": "fictional_context_rule", "evidence_needed": "Require agreement and any principal or interest split.", "requires_synthetic_examples": true, "requires_context_rule": true, "approved_chart_mapping": false, "next_action": "Author fictional lease payment and split cases; hold without agreement or schedule."},
+    {"id": "materials", "label": "Materials", "route": "Context", "coverage_status": "fictional_context_rule", "evidence_needed": "Confirm consumption versus stock or capital purchase.", "requires_synthetic_examples": true, "requires_context_rule": true, "approved_chart_mapping": false, "next_action": "Author fictional materials consumed, stock and capital cases; do not infer from merchant text."},
+    {"id": "mileage_and_vehicles", "label": "Mileage and vehicles", "route": "Context", "coverage_status": "fictional_context_rule", "evidence_needed": "Check mileage claim, private use and supporting calculation. A fuel label alone is insufficient.", "requires_synthetic_examples": true, "requires_context_rule": true, "approved_chart_mapping": false, "next_action": "Author fictional mileage, private-use and fuel-scale cases with calculations; hold unsupported claims."},
+    {"id": "owner_or_director_activity", "label": "Owner or director activity", "route": "Context", "coverage_status": "fictional_context_rule", "evidence_needed": "Confirm payroll, reimbursement, benefit or distribution with supporting records.", "requires_synthetic_examples": true, "requires_context_rule": true, "approved_chart_mapping": false, "next_action": "Author fictional salary, bonus, expense account, benefit and dividend cases with records."},
+    {"id": "owner_or_director_financing", "label": "Owner or director financing", "route": "Context", "coverage_status": "fictional_context_rule", "evidence_needed": "Confirm relationship, legal form, purpose and balance. A name alone is insufficient.", "requires_synthetic_examples": true, "requires_context_rule": true, "approved_chart_mapping": false, "next_action": "Author fictional director loan, capital account and unpaid share cases; require relationship and balance evidence."},
+    {"id": "payables", "label": "Payables", "route": "Context", "coverage_status": "fictional_context_rule", "evidence_needed": "Match an existing liability before treating a payment as settlement.", "requires_synthetic_examples": true, "requires_context_rule": true, "approved_chart_mapping": false, "next_action": "Author fictional supplier invoice, payment and credit-note cases with liability matching."},
+    {"id": "payroll", "label": "Payroll", "route": "Context", "coverage_status": "fictional_context_rule", "evidence_needed": "Match payroll register, gross versus net, payee and payroll control accounts.", "requires_synthetic_examples": true, "requires_context_rule": true, "approved_chart_mapping": false, "next_action": "Author fictional payroll register, net pay, PAYE/NIC and control cases; hold and never book from bank narrative alone."},
+    {"id": "payroll_control", "label": "Payroll control", "route": "Context", "coverage_status": "fictional_context_rule", "evidence_needed": "Check the payroll register and unsettled liabilities.", "requires_synthetic_examples": true, "requires_context_rule": true, "approved_chart_mapping": false, "next_action": "Author fictional payroll deduction and liability settlement cases with register evidence."},
+    {"id": "pensions", "label": "Pensions", "route": "Context", "coverage_status": "fictional_context_rule", "evidence_needed": "Check pension schedule, employer and employee amounts, and payable versus expense.", "requires_synthetic_examples": true, "requires_context_rule": true, "approved_chart_mapping": false, "next_action": "Author fictional pension schedule, contribution and creditor cases."},
+    {"id": "receivables", "label": "Receivables", "route": "Context", "coverage_status": "fictional_context_rule", "evidence_needed": "Match an existing outstanding balance before treating a receipt as settlement.", "requires_synthetic_examples": true, "requires_context_rule": true, "approved_chart_mapping": false, "next_action": "Author fictional sales invoice, receipt, partial payment and credit-note cases with debtor matching."},
+    {"id": "tax_penalties", "label": "Tax penalties", "route": "Context", "coverage_status": "fictional_context_rule", "evidence_needed": "Require notice and tax type. Do not infer tax deductibility.", "requires_synthetic_examples": true, "requires_context_rule": true, "approved_chart_mapping": false, "next_action": "Author fictional penalty notices; hold tax type or notice missing and never infer deductibility."},
+    {"id": "tax_settlement", "label": "Tax settlement", "route": "Context", "coverage_status": "fictional_context_rule", "evidence_needed": "Require tax type, period, payment or refund purpose and control balance. No tax determination.", "requires_synthetic_examples": true, "requires_context_rule": true, "approved_chart_mapping": false, "next_action": "Author fictional VAT, PAYE/NIC and corporation tax payment/refund cases with period and control evidence."},
+    {"id": "trading_receipts", "label": "Trading receipts", "route": "Context", "coverage_status": "fictional_context_rule", "evidence_needed": "Confirm customer and sale purpose. Exclude loan, refund, capital and previously booked receipts.", "requires_synthetic_examples": true, "requires_context_rule": true, "approved_chart_mapping": false, "next_action": "Author fictional customer receipts with counterparty, invoice and purpose evidence; exclude transfers, loans, refunds and capital."},
+    {"id": "transfers", "label": "Transfers", "route": "Context", "coverage_status": "fictional_context_rule", "evidence_needed": "Require reconciliation or opposite bank leg. Hold uncertain matches.", "requires_synthetic_examples": true, "requires_context_rule": true, "approved_chart_mapping": false, "next_action": "Author fictional paired-account transfers, unpresented items and uncertain matches; hold unless both legs are evidenced."}
+  ],
+  "journal_families": [
+    {"id": "fx_adjustment", "label": "FX adjustment", "route": "Journal", "coverage_status": "fictional_journal_rule", "evidence_needed": "Outside the single-currency MVP. Require a reviewed exchange calculation.", "requires_synthetic_examples": true, "requires_context_rule": true, "approved_chart_mapping": false, "next_action": "Keep outside single-currency scope; if tested, author fictional reviewed exchange calculations only."},
+    {"id": "investment_revaluation", "label": "Investment revaluation", "route": "Journal", "coverage_status": "fictional_journal_rule", "evidence_needed": "Use a reviewed opening, calculation or adjustment outside the description model.", "requires_synthetic_examples": true, "requires_context_rule": true, "approved_chart_mapping": false, "next_action": "Author fictional valuation schedule cases outside the description model."},
+    {"id": "non_cash_adjustment", "label": "Non-cash adjustment", "route": "Journal", "coverage_status": "fictional_journal_rule", "evidence_needed": "Require an approved adjustment schedule. No automatic accrual or stock calculation.", "requires_synthetic_examples": true, "requires_context_rule": true, "approved_chart_mapping": false, "next_action": "Author fictional adjustment schedules for stock, bad debts, prepayments, accruals and provisions; no automatic calculation."},
+    {"id": "profit_or_loss_on_disposal", "label": "Profit or loss on disposal", "route": "Journal", "coverage_status": "fictional_journal_rule", "evidence_needed": "Use a reviewed opening, calculation or adjustment outside the description model.", "requires_synthetic_examples": true, "requires_context_rule": true, "approved_chart_mapping": false, "next_action": "Author fictional asset-register disposal cases with proceeds and carrying amount."},
+    {"id": "tax_calculation", "label": "Tax calculation", "route": "Journal", "coverage_status": "fictional_journal_rule", "evidence_needed": "Requires a tax schedule and professional review. No VAT or filing functionality.", "requires_synthetic_examples": true, "requires_context_rule": true, "approved_chart_mapping": false, "next_action": "Author fictional tax schedules and professional review cases; no VAT/filing implementation."}
+  ],
+  "hold_families": [
+    {"id": "custom_payment", "label": "Custom payment", "route": "Hold", "coverage_status": "hold_policy", "evidence_needed": "Confirm the payment workflow, counterparty role and account definition.", "requires_synthetic_examples": true, "requires_context_rule": true, "approved_chart_mapping": false, "next_action": "Resolve workflow and definition before enabling; remain held."},
+    {"id": "restricted_control", "label": "Restricted control", "route": "Hold", "coverage_status": "hold_policy", "evidence_needed": "Confirm purpose and posting restrictions. Never use as a fallback.", "requires_synthetic_examples": true, "requires_context_rule": true, "approved_chart_mapping": false, "next_action": "Confirm restrictions and keep unavailable as a fallback; never map to suspense, error, contra or profit and loss."}
+  ]
+}
