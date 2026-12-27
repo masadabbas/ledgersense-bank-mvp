@@ -1,4 +1,4 @@
-# LedgerSense v3.1 | Day 8
+# LedgerSense v3.1 | Day 9
 
 ## Start from PowerShell
 
@@ -31,7 +31,7 @@ login invalidates the earlier session on its next operation.
 
 Restore the source checkpoint to a new directory only.
 
-    git clone .\LedgerSense-Day08.bundle ..\LedgerSense-Day08-Restored
+    git clone .\LedgerSense-Day09.bundle ..\LedgerSense-Day09-Restored
 
 For a fresh checkout use 64-bit Python 3.12 to run python -m venv .venv.
 Then run .\.venv\Scripts\python -m pip install -r requirements.txt. The bundle excludes the virtual environment,
@@ -154,4 +154,13 @@ on or after the original. These are demo policies pending accountant review.
 Runs the validation comparison on the frozen synthetic sample. See
 [dataset audit and attribution](docs/08-data.md) and [results](docs/08-manifest.json).
 The sample adapts JALAPENO11's Megathon Green Customer Insights under CC BY 4.0.
-No application data is read. Training the text classifier is Day 9.
+No application data is read.
+
+## Try the trained classifier
+
+    .\.venv\Scripts\python.exe -m ledgersense.classifier
+
+Enter fictional text such as SHELL PETROL, LONDON BUS, WATER BILL or LOAN123 PETROL.
+Press Enter on a blank line to leave. This standalone experiment suggests
+three broad categories or UNKNOWN. It cannot post or classify uploaded files.
+See the [model card and reproduction steps](docs/09-model.md).

@@ -318,3 +318,34 @@ brand pairs, regrouped and regenerated before final run. Independent 6/6
 and exact split checks passed. No private data used. See docs/08-data.md
 for earlier validation exposure, scope and limits. MVP and ACCA review HOLD.
 Next 09 G07/G08 supervised model and unlabelled experiment.
+
+## 27 December 2026 | Task 09 G07/G08 | day09-complete
+
+Base main c3d40fc via temporary Git metadata. Windows Python 3.12.10, SQLite
+3.49.1, scikit-learn 1.10.0, NumPy 2.5.5, SciPy 1.18.1. No dependency changes.
+Paths README.md, STATE.md, ledgersense/classifier.py, ledgersense/train.py,
+ledgersense/uk09.json, tests/test_classifier.py, docs/09-model.md,
+docs/09-validation.json, docs/09-test.json and docs/09-runtime.json.
+
+    .\.venv\Scripts\python -m unittest tests.test_classifier tests.test_baseline
+    .\.venv\Scripts\python run_tests.py
+    .\.venv\Scripts\python -m ledgersense.train
+    .\.venv\Scripts\python -m ledgersense.train --test
+    .\.venv\Scripts\python -m ledgersense.classifier
+    .\.venv\Scripts\python -m ledgersense --check --profile uk-gbp
+    .\.venv\Scripts\python -m pip check
+    .\.venv\Scripts\python.exe -m ledgersense.local --temporary
+
+Final commands succeeded. 14 focused and 90 active + 53 historical passed,
+zero failures/errors/skips. Temporary company menu opened and exited. Initial
+missing-module test and unsupported-text probes failed before implementation.
+QA reproduced five unsafe guesses including LOAN123 PETROL. Added raw input
+checks and independently verified five holds and 8/8 classifier tests. CLI
+SHELL PETROL gave fuel. Missing or modified model returns UNKNOWN.
+
+884 training descriptions also clustered with labels hidden, 159 validation,
+180 test. Rebuild matched weights, validation grid and clusters. Frozen raw
+139 correct, guarded 106. After QA runtime 104 correct, 10 wrong, 66 unknown
+on same data. See docs/09-model.md for limitations and complete metrics.
+Only synthetic UK retail debit text. No client mapping, upload integration,
+posting or professional validation. MVP HOLD. Next 10 G08b offline directory.
