@@ -1,4 +1,4 @@
-# LedgerSense v3.1 | Day 5
+# LedgerSense v3.1 | Day 6
 
 ## Start from PowerShell
 
@@ -26,12 +26,12 @@ login invalidates the earlier session on its next operation.
 ## Verification and recovery
 
     .\.venv\Scripts\python.exe -m ledgersense --check --profile uk-gbp
-    .\.venv\Scripts\python.exe -m unittest tests.test_workspace tests.test_local tests.test_chart tests.test_statement tests.test_reconcile
+    .\.venv\Scripts\python.exe -m unittest tests.test_workspace tests.test_local tests.test_chart tests.test_statement tests.test_reconcile tests.test_imports
     .\.venv\Scripts\python.exe run_tests.py
 
 Restore the source checkpoint to a new directory only.
 
-    git clone .\LedgerSense-Day05.bundle ..\LedgerSense-Day05-Restored
+    git clone .\LedgerSense-Day06.bundle ..\LedgerSense-Day06-Restored
 
 For a fresh checkout use 64-bit Python 3.12 to run python -m venv .venv.
 Then run .\.venv\Scripts\python -m pip install -r requirements.txt. The bundle excludes the virtual environment,
@@ -85,7 +85,7 @@ Per-file safeguards are 8 MiB, 50,000 transactions and 4,096 characters per
 record including line endings. Description and reference limits are 1,024 and
 256 characters. Amounts and directional totals must fit 9,223,372,036,854,775,807
 pence in magnitude. Up to 100 validation issues are reported. Structural errors
-can stop parsing earlier. Saving imports is scheduled for Day 6.
+can stop parsing earlier.
 
 
 ## Verify balances
@@ -106,4 +106,22 @@ An empty answer leaves the preview unverified. No preview saves transactions.
 The suggestion subtracts the first signed transaction from its running balance.
 When running balances are absent, enter both amounts manually. Check every
 suggestion against the original statement. Matching totals cannot prove that
-all transactions are present. Previous-month history is planned for Day 6.
+all transactions are present.
+
+## Save a statement for review
+
+1. Choose T, then I and select the bank. Use the same fictional January example
+   as above. Confirm the period and balances. An adjacent statement for the same
+   bank supplies a suggested opening. Gaps require checking the original.
+2. Review the rows. For overlapping exports, choose the matching original row
+   for each copy. Enter a blank response to cancel. Conflicting references,
+   balances or descriptions and new rows inside accepted periods are held.
+   Split earlier missing periods into separate statements. Correcting an
+   accepted statement is outside this release.
+3. Type IMPORT to save. H lists the selected bank's history, including original
+   counts, new rows and warnings at import time. Renaming the file does not
+   create another batch. Matching exports in another format retain separate
+   evidence links. Keep original files separately. Only their names, digests,
+   statement metadata and parsed rows are stored.
+
+No ledger posting occurs. Practice mode still discards data on exit.

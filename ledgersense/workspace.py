@@ -8,6 +8,7 @@ from dataclasses import dataclass
 from datetime import date
 from pathlib import Path
 from threading import RLock
+from weakref import WeakValueDictionary
 
 from .profile import load_profile
 from .storage import CATALOG, COMPANY, VERSION, WorkspaceError, database, safe_path
@@ -62,6 +63,7 @@ class Workspace:
             raise WorkspaceError("BAD_ROOT: select a local folder.")
         self._catalog = self._root / "catalog.sqlite3"
         self._lock = RLock()
+        self._import_previews = WeakValueDictionary()
         self._session = self._active = None
 
     def configured(self):

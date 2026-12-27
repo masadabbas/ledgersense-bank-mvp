@@ -1,4 +1,4 @@
-# LedgerSense v3.1 handoff | 25 December 2026
+# LedgerSense v3.1 handoff | 27 December 2026
 
 ## Task 01 | G0 and G01
 
@@ -233,3 +233,38 @@ Next task 06, G05 history and commit. Suggest an adjacent accepted closing
 only for the same company and bank, including overdrafts. Hold conflicting
 balances, flag gaps and overlaps, retain provenance and reject stale changes,
 ensure reimports do not add duplicate rows. No posting or completeness claim.
+
+## 27 December 2026 | Task 06 | G05 | day06-complete
+
+Base main feb6a79 from verified LedgerSense-Day05.bundle matched working files.
+Root .git creation denied. Separate temporary Git metadata, full source checkpoint
+LedgerSense-Day06.bundle. Changed README.md, STATE.md, ledgersense/imports.py,
+ledgersense/statement_menu.py, ledgersense/workspace.py and tests/test_imports.py.
+
+Windows Python 3.12.10, SQLite 3.49.1, openpyxl 3.1.5, et_xmlfile 2.0.0.
+No new dependencies. All tests used fictional data and temporary storage.
+
+    .\.venv\Scripts\python -m unittest tests.test_imports tests.test_statement tests.test_reconcile
+    .\.venv\Scripts\python run_tests.py
+    .\.venv\Scripts\python -m ledgersense --check --profile uk-gbp
+    .\.venv\Scripts\python -m pip check
+    .\.venv\Scripts\python.exe -m ledgersense.local --temporary
+
+All final commands exit 0. Focused 38 passed. Full 66 active + 53 historical
+passed (baseline 56 + 53), zero failures, errors or skips. UK checks and pip OK.
+Console T/I confirmed January XLSX 1000.00 to 1890.00. Repeat returned original
+ID. H displayed one batch with six new rows. No journal or live DB changes.
+
+Initial tests.test_imports exited 1 before implementation (missing module).
+QA reproduced redirected preview and conflicting reference. Both failed as
+regressions before fixes, then passed independent rerun (2/2, exit 0).
+Require original issued preview and compatible evidence. Fixed December
+backfill regression by tracking only the new suffix of an extended statement.
+Two 12.50 payments survive reviewed overlap. Changed files, stale history,
+one-penny mismatches and simulated mid-write failure leave no partial import.
+
+I requires confirmed balances and IMPORT. H lists per-bank history. Adjacent
+closing is a suggestion only. Gaps are flagged. Existing-period conflicts
+are held, no overwrite or correction workflow. Save parsed evidence and
+digest, retain original files separately. No completeness or domain sign-off.
+Full MVP remains HOLD. Next task 07 G06 accounting kernel only.
