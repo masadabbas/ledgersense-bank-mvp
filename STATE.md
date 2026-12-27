@@ -349,3 +349,30 @@ SHELL PETROL gave fuel. Missing or modified model returns UNKNOWN.
 on same data. See docs/09-model.md for limitations and complete metrics.
 Only synthetic UK retail debit text. No client mapping, upload integration,
 posting or professional validation. MVP HOLD. Next 10 G08b offline directory.
+
+## 27 December 2026 | Owner-requested 09A | day09a-complete
+
+Scoped chart audit before further dataset work. Base main bc67439 from
+Day09 bundle with temporary Git metadata. Windows Python 3.12.10 SQLite
+3.49.1, scikit-learn 1.10.0, openpyxl 3.1.5. No new dependencies.
+README.md, STATE.md, docs/09A-coverage.md, ledgersense/chart_audit.py and
+tests/test_chart_audit.py. Workbook and private HTML excluded from checkpoint.
+
+    .\.venv\Scripts\python -m ledgersense.chart_audit "ACCOUNTS HEAD.xlsx"
+    .\.venv\Scripts\python -m unittest tests.test_chart_audit tests.test_chart
+    .\.venv\Scripts\python run_tests.py
+    .\.venv\Scripts\python -m ledgersense --check --profile uk-gbp
+    .\.venv\Scripts\python -m pip check
+    .\.venv\Scripts\python.exe -m ledgersense.local --temporary
+
+First test run failed before module creation. Final commands exit 0.
+Focused 17 passed, full 95 active plus 53 historical passed, no failures
+or skips. Temporary console opened and quit. Read-only local chart audit
+matched all 134 codes and row positions including a blank-row gap. Input
+hash unchanged. Six filter checks via Node with a simulated document.
+53 review families, 20 text candidates, 67 context, 36 journal, 2 bank,
+9 hold. 65 current type holds, 52 unknown under proposed vocabulary.
+Four partial ML clues, zero direct chart mappings. Existing normalization
+collapses two pairs of maturity names. All four held. No runtime import
+or model changes, no domain sign-off. MVP HOLD. Proposed next 09B dataset
+research subject to owner direction. Original task 10 remains pending.

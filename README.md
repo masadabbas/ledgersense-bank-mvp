@@ -1,4 +1,4 @@
-# LedgerSense v3.1 | Day 9
+# LedgerSense v3.1 | Day 9A
 
 ## Start from PowerShell
 
@@ -31,7 +31,7 @@ login invalidates the earlier session on its next operation.
 
 Restore the source checkpoint to a new directory only.
 
-    git clone .\LedgerSense-Day09.bundle ..\LedgerSense-Day09-Restored
+    git clone .\LedgerSense-Day09A.bundle ..\LedgerSense-Day09A-Restored
 
 For a fresh checkout use 64-bit Python 3.12 to run python -m venv .venv.
 Then run .\.venv\Scripts\python -m pip install -r requirements.txt. The bundle excludes the virtual environment,
@@ -164,3 +164,13 @@ Enter fictional text such as SHELL PETROL, LONDON BUS, WATER BILL or LOAN123 PET
 Press Enter on a blank line to leave. This standalone experiment suggests
 three broad categories or UNKNOWN. It cannot post or classify uploaded files.
 See the [model card and reproduction steps](docs/09-model.md).
+
+## Audit chart coverage
+
+    .\.venv\Scripts\python.exe -m ledgersense.chart_audit "ACCOUNTS HEAD.xlsx"
+
+Open the printed HTML path in your browser. The report is private and stored
+outside the source checkpoint. Repeated runs preserve earlier reports. Use the
+filters to find partial ML clues, unresolved types and duplicate name warnings.
+See [coverage and data priorities](docs/09A-coverage.md). No account is approved
+or changed by this command.
