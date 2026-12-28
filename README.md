@@ -1,4 +1,6 @@
-# LedgerSense v3.1 | Day 9B
+# LedgerSense v3.1 | Day 9C
+
+Verify the [fictional review pack](docs/09C-review.md) with `python -m ledgersense.synthetic_review`. Training stays on HOLD.
 
 ## Start from PowerShell
 
@@ -31,7 +33,7 @@ login invalidates the earlier session on its next operation.
 
 Restore the source checkpoint to a new directory only.
 
-    git clone .\LedgerSense-Day09B-Reviewed.bundle ..\LedgerSense-Day09B-Restored
+    git clone .\LedgerSense-Day09C.bundle ..\LedgerSense-Day09C-Restored
 
 For a fresh checkout use 64-bit Python 3.12 to run python -m venv .venv.
 Then run .\.venv\Scripts\python -m pip install -r requirements.txt. The bundle excludes the virtual environment,

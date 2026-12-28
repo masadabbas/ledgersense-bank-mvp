@@ -1,3 +1,14 @@
+# Day 9C | 28 December 2026 | day09c-complete
+
+Restore LedgerSense-Day09C.bundle into a fresh directory. Base 4a2e101.
+Read docs/09C-review.md and the last STATE.md entry for scope and tests.
+Run python -m ledgersense.synthetic_review in the project environment.
+114 authored QA cases, zero eligible training rows. No runtime changes.
+Next decision is domain review of proposed outcomes and sample expansion.
+Keep training and release on HOLD. Task 10 is still pending.
+
+## Previous checkpoint
+
 # Handoff | Day 9B dataset research, registry and coverage
 
 - **Date:** 28 December 2026

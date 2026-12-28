@@ -441,3 +441,26 @@ verification of every source file or licence. No ingestion or training.
 Registry CLI passed, 14 focused, 104 active and 53 historical tests passed.
 Restore LedgerSense-Day09B-Reviewed.bundle into a new directory.
 Expanded training and MVP release remain on HOLD pending owner/domain review.
+
+## Day 9C | 28 December 2026 | day09c-complete
+
+Owner assigned fictional data preparation only. Base main 4a2e101.
+Day 9B section 6 items 3-5, preparation toward G07/G08. Added
+fixtures/uk09c.jsonl, docs/09C-manifest.json, docs/09C-review.md,
+ledgersense/synthetic_review.py, tests/test_synthetic_review.py.
+Updated README, HANDOFF and STATE. Python 3.12.10, SQLite 3.49.1,
+scikit-learn 1.10.0. No dependency change. Commands from active venv.
+
+- python -m ledgersense.synthetic_review returned 0. 114 cases, 54 families
+  plus refunds. 48 candidate debits, 3 unknown credits, 50 challenge rows,
+  13 controls. Zero training rows. First draft reused an invoice template
+  across two families. Revised the customer remittance before freezing.
+- python -m unittest tests.test_synthetic_review tests.test_dataset_registry
+  returned 0, 15 passed. Initial test import failed before implementation.
+- python run_tests.py returned 0, 110 active and 53 historical passed,
+  no failures or skips. python -m ledgersense.local --temporary returned 0
+  after opening the Companies menu and quitting.
+- Checks apply to fixtures only. No classifier evaluation, domain approval,
+  independent reviewer sign-off, production readiness or training approval.
+  Next review fictional expectations and wider data needs with accountant.
+  Original task 10 remains pending. Backup LedgerSense-Day09C.bundle.
