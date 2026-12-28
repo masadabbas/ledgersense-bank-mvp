@@ -430,3 +430,14 @@ returned exit 1 with INVALID and no traceback, non-text unexpected fields
 rejected, focused 7/7 passed, summary unchanged. Raw research samples stayed
 in temp only. No domain sign-off, MVP and expanded training HOLD. Next: owner
 decision on Day 9B gate and original task 10 pending.
+
+## Day 9B review | 28 December 2026 | day09b-reviewed
+
+Reviewed f56dbb3 against 0767fbf. Day 9A and the frozen model are unchanged.
+Added eight missing pattern and bank families to matrix v1.1. Local aggregate
+check found no uncovered heads. Added source disposition checks for text
+claims and regression tests. Four publisher spot checks only. No fresh
+verification of every source file or licence. No ingestion or training.
+Registry CLI passed, 14 focused, 104 active and 53 historical tests passed.
+Restore LedgerSense-Day09B-Reviewed.bundle into a new directory.
+Expanded training and MVP release remain on HOLD pending owner/domain review.

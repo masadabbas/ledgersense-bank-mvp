@@ -1,17 +1,25 @@
 # Handoff | Day 9B dataset research, registry and coverage
 
-- **Date:** 27 December 2026
+- **Date:** 28 December 2026
 - **Task:** Day 9B only (no expanded model training, ingestion or original task 10)
-- **Commit / tag:** `day09b-complete` on this checkpoint
+- **Commit / tag:** `day09b-reviewed` on this checkpoint
 - **Base:** `0767fbf3bc13f7ce590e6a5751a96907e51b827e` (Day 9A bundle)
-- **Bundle:** `LedgerSense-Day09B.bundle` (code backup only; no raw research files)
+- **Bundle:** `LedgerSense-Day09B-Reviewed.bundle` (code backup only; no raw research files)
 - **Working environment:** Windows, `.venv` Python 3.12.10, SQLite 3.49.1,
   pip 25.0.1; scikit-learn 1.10.0, NumPy 2.5.5, SciPy 1.18.1,
   openpyxl 3.1.5. No dependency changes; `pip check` clean.
 
+## Review of OpenCode checkpoint f56dbb3
+
+The original matrix checked only INDEX. Version 1.1 adds eight families
+returned by classify() and checks text evidence against source dispositions.
+All 53 observed families are represented, plus one generic Text family.
+The reviewer spot-checked four publishers without rechecking every file hash.
+The original research and test logs below describe the initial run.
+
 ## Changed files
 
-- `README.md` — Day 9B heading, `LedgerSense-Day09B.bundle` restore name,
+- `README.md` — Day 9B heading, `LedgerSense-Day09B-Reviewed.bundle` restore name,
   validator/coverage commands.
 - `STATE.md` — Day 9B evidence and handoff entry.
 - `HANDOFF.md` — this handoff.
@@ -21,7 +29,7 @@
 - `docs/09B-coverage-matrix.json` — family-level coverage matrix and gaps.
 - `ledgersense/dataset_registry.py` — read-only validator/CLI.
 - `tests/test_dataset_registry.py` — focused success, negative and regression
-  tests (7 tests).
+  tests (9 tests).
 
 No runtime, chart, classifier, database or private/project input files were
 changed. Raw public audit samples were kept outside the repo.
@@ -36,7 +44,7 @@ changed. Raw public audit samples were kept outside the repo.
 - Registry records 1 existing baseline-only, 1 lexicon-only candidate, 1
   synthetic-reference-only candidate and 12 excluded sources. **0 sources are
   eligible for expanded training and 0 chart mappings are approved.**
-- Coverage matrix records 17 Text families, 22 Context, 5 Journal and 2 Hold
+- Coverage matrix records 17 Text families, 23 Context, 7 Journal, 1 Bank and 6 Hold
   generic families. Statuses: 1 existing partial, 2 partial multi-source,
   4 public lexicon + synthetic reference, 1 synthetic reference only, 7 public
   lexicon only, 1 unresolved (`Rent`), 1 credit-context only
@@ -79,7 +87,7 @@ missing `dataset_registry` module before implementation.
 ## Research evidence and limitations
 
 - Registry hashes/counts were checked against pinned files/previews on
-  27 December 2026; all 19 recorded sample-file SHA-256 values and byte sizes
+  28 December 2026; all 19 recorded sample-file SHA-256 values and byte sizes
   matched the temporary research copies. No raw samples entered the repository.
 - SFA public-sector extracts are real but sparse public expense vocabulary
   (2013); they are not UK business bank descriptions or approved chart labels.

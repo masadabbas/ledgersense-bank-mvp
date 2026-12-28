@@ -176,7 +176,7 @@ bank narratives, too small for broad training and not approved for direct use.
 
 The matrix covers all 17 generic `Text` review families in `chart_audit.py`
 (the supplied private chart had 20 text candidates across 16 of these
-families), plus 22 Context, 5 Journal and 2 Hold generic families. A family
+families), plus 23 Context, 7 Journal, 1 Bank and 6 Hold generic families. A family
 groups evidence; it never selects a head.
 
 | Family | Day 9A need | Status | Admissible evidence (not chart labels) |
@@ -207,8 +207,8 @@ text alone. The remaining four (`Office supplies`, `Advertising`, `Postage`,
 `Books and publications`) are mainly description-determined at family level but
 still need misleading examples and normal review.
 
-**Context, Journal and Hold families.** No public dataset was accepted as
-labelled evidence for the 22 Context, 5 Journal or 2 Hold generic families.
+**Context, Journal, Bank and Hold families.** No public dataset was accepted as
+labelled evidence for the 23 Context, 7 Journal, 1 Bank or 6 Hold generic families.
 They need fictional paired facts, calculations or policy decisions (for example
 transfers need both legs, payroll needs a register, tax needs notices/periods,
 loans need agreements and principal/interest splits, restricted controls stay

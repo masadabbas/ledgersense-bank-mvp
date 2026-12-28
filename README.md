@@ -31,7 +31,7 @@ login invalidates the earlier session on its next operation.
 
 Restore the source checkpoint to a new directory only.
 
-    git clone .\LedgerSense-Day09B.bundle ..\LedgerSense-Day09B-Restored
+    git clone .\LedgerSense-Day09B-Reviewed.bundle ..\LedgerSense-Day09B-Restored
 
 For a fresh checkout use 64-bit Python 3.12 to run python -m venv .venv.
 Then run .\.venv\Scripts\python -m pip install -r requirements.txt. The bundle excludes the virtual environment,
@@ -179,6 +179,8 @@ or changed by this command.
 
     .\.venv\Scripts\python.exe -m ledgersense.dataset_registry
     .\.venv\Scripts\python.exe -m unittest tests.test_dataset_registry
+
+Matrix v1.1 includes pattern-based families and bank links. Coverage means a review route exists. All mappings remain unapproved.
 
 Read-only validation of the [Day 9B dataset registry](docs/09B-dataset-registry.json)
 and [category coverage matrix](docs/09B-coverage-matrix.json). The

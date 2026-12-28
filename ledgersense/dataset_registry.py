@@ -37,6 +37,7 @@ STATUSES = {
     "credit_context_only": "Credit-side event; requires separate fictional tests and context rules, never converted from debit labels.",
     "fictional_context_rule": "Requires fictional paired context tests and review rules; not a description-model target.",
     "fictional_journal_rule": "Requires reviewed calculations or adjustments outside text classification.",
+    "bank_link_required": "Verify account ownership and transfer pairs before reconciliation.",
     "hold_policy": "Requires definition or restriction decision before use; never a fallback account.",
 }
 TEXT_FIELDS = {
@@ -59,8 +60,31 @@ def _nonempty(value, label, errors):
         errors.append(label + " must be a non-empty string")
 
 
+# classify() also recognises patterns and bank accounts outside INDEX.
+DYNAMIC_FAMILIES = {
+    "Context": {"Asset movements"},
+    "Journal": {"Depreciation", "Opening balances"},
+    "Bank": {"Bank or cash"},
+    "Hold": {prefix + "Liabilities " + sign + " 1 year"
+             for prefix in ("", "HP ") for sign in "<>"},
+}
+
+TEXT_EVIDENCE = {
+    "existing_partial": {"existing_baseline_only"},
+    "partial_multi_source": {"existing_baseline_only", "candidate_lexicon_only",
+                             "candidate_synthetic_reference_only"},
+    "public_lexicon_and_synthetic_reference": {"candidate_lexicon_only",
+                                               "candidate_synthetic_reference_only"},
+    "public_lexicon_only": {"candidate_lexicon_only"},
+    "synthetic_reference_only": {"candidate_synthetic_reference_only"},
+    "unresolved": set(),
+    "credit_context_only": set(),
+}
+
+
 def _families(route):
-    return {family for r, family, *_ in INDEX.values() if r == route}
+    indexed = {family for r, family, *_ in INDEX.values() if r == route}
+    return indexed | DYNAMIC_FAMILIES.get(route, set())
 
 
 def _source_checks(source, seen, errors):
@@ -213,6 +237,7 @@ def _validate_evidence(entry, prefix, by_id, errors):
     if not isinstance(evidence, list):
         errors.append(prefix + " evidence must be list")
         return
+    dispositions = set()
     for item in evidence:
         if not isinstance(item, dict):
             errors.append(prefix + " evidence item must be object")
@@ -222,11 +247,18 @@ def _validate_evidence(entry, prefix, by_id, errors):
             errors.append(prefix + " unknown evidence source: " + str(sid))
         elif by_id[sid].get("disposition") == "excluded":
             errors.append(prefix + " excluded source in evidence: " + str(sid))
+        elif isinstance(by_id[sid].get("disposition"), str):
+            dispositions.add(by_id[sid]["disposition"])
+        else:
+            errors.append(prefix + " invalid evidence disposition")
         labels = item.get("raw_labels")
         if not isinstance(labels, list) or not labels or not all(isinstance(x, str) and x.strip() for x in labels):
             errors.append(prefix + " evidence raw_labels invalid")
         _nonempty(item.get("observed"), prefix + " evidence observed", errors)
         _nonempty(item.get("caveat"), prefix + " evidence caveat", errors)
+    status = entry.get("coverage_status")
+    if not isinstance(status, str) or TEXT_EVIDENCE.get(status) != dispositions:
+        errors.append(prefix + " text coverage_status does not match evidence sources")
 
 
 def _validate_analogues(entry, prefix, by_id, errors):
@@ -251,7 +283,7 @@ def validate_matrix(data, registry):
         raise ValueError("Coverage matrix must be a JSON object")
     for field in ("matrix_version", "as_of", "task", "scope", "claim_limits",
                   "approved_chart_mapping", "coverage_statuses", "text_families",
-                  "context_families", "journal_families", "hold_families"):
+                  "context_families", "journal_families", "bank_families", "hold_families"):
         if field not in data:
             errors.append("matrix missing " + field)
     if data.get("approved_chart_mapping") is not False:
@@ -266,7 +298,7 @@ def validate_matrix(data, registry):
     by_id = {s["id"]: s for s in registry_sources
              if isinstance(s, dict) and isinstance(s.get("id"), str)}
     sections = (("text_families", "Text"), ("context_families", "Context"),
-                ("journal_families", "Journal"), ("hold_families", "Hold"))
+                ("journal_families", "Journal"), ("bank_families", "Bank"), ("hold_families", "Hold"))
     ids = set()
     for key, route in sections:
         entries = data.get(key)
@@ -323,6 +355,7 @@ def validate_matrix(data, registry):
             else:
                 expected_status = {"Context": "fictional_context_rule",
                                    "Journal": "fictional_journal_rule",
+                                   "Bank": "bank_link_required",
                                    "Hold": "hold_policy"}[route]
                 if status != expected_status:
                     errors.append(prefix + " non-text status must be " + expected_status)
@@ -355,7 +388,7 @@ def summary(registry, matrix):
     for entry in text:
         statuses[entry["coverage_status"]] = statuses.get(entry["coverage_status"], 0) + 1
     all_entries = (matrix["text_families"] + matrix["context_families"]
-                   + matrix["journal_families"] + matrix["hold_families"])
+                   + matrix["journal_families"] + matrix["bank_families"] + matrix["hold_families"])
     flat = [s.get("eligible_for_expanded_training") for s in registry["sources"]]
     flat += [e.get("approved_chart_mapping") for e in all_entries]
     flat.append(matrix.get("approved_chart_mapping"))
@@ -370,6 +403,7 @@ def summary(registry, matrix):
         "text_families": len(text),
         "context_families": len(matrix["context_families"]),
         "journal_families": len(matrix["journal_families"]),
+        "bank_families": len(matrix["bank_families"]),
         "hold_families": len(matrix["hold_families"]),
         "approved_chart_mappings": sum(
             1 for e in all_entries if e.get("approved_chart_mapping")) +

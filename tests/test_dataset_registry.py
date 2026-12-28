@@ -24,9 +24,10 @@ class DatasetRegistryTests(unittest.TestCase):
         self.assertEqual(result["candidate_lexicon_only"], 1)
         self.assertEqual(result["candidate_synthetic_reference_only"], 1)
         self.assertEqual(result["text_families"], 17)
-        self.assertEqual(result["context_families"], 22)
-        self.assertEqual(result["journal_families"], 5)
-        self.assertEqual(result["hold_families"], 2)
+        self.assertEqual(result["context_families"], 23)
+        self.assertEqual(result["journal_families"], 7)
+        self.assertEqual(result["hold_families"], 6)
+        self.assertEqual(result["bank_families"], 1)
         self.assertEqual(result["unresolved_text_families"], 1)
         self.assertEqual(result["credit_context_only_families"], 1)
         sources = {s["id"]: s for s in self.registry["sources"]}
@@ -44,6 +45,32 @@ class DatasetRegistryTests(unittest.TestCase):
         self.assertEqual(text["interest_received"]["coverage_status"], "credit_context_only")
         self.assertEqual(text["rent"]["coverage_status"], "unresolved")
         self.assertEqual(text["rent"]["evidence"], [])
+
+    def test_dynamic_chart_routes_are_covered(self):
+        from ledgersense.chart_audit import classify
+
+        pairs = {(f["route"], f["label"]) for key, rows in self.matrix.items()
+                 if key.endswith("_families") for f in rows}
+        cases = [("Example account", "BANK"), ("Investments purchase", "ASSET"),
+                 ("Depreciation charge", "EXPENSE"), ("Balance brought forward", "ASSET")]
+        cases.extend((prefix + "Liabilities " + sign + " 1 year", "LIABILITY")
+                     for prefix in ("", "Non-bill HP ") for sign in "<>")
+        for name, kind in cases:
+            with self.subTest(name=name):
+                self.assertIn(classify(name, kind)[:2], pairs)
+        self.matrix.pop("bank_families", None)
+        with self.assertRaisesRegex(ValueError, "bank_families"):
+            dr.validate_matrix(self.matrix, self.registry)
+
+    def test_text_status_requires_matching_evidence(self):
+        for status, source in (("hold_policy", "jalapeno_megathon_uk"),
+                               ("existing_partial", "sfa_spend_2013"),
+                               ("partial_multi_source", "jalapeno_megathon_uk")):
+            with self.subTest(status=status), self.assertRaises(ValueError):
+                entry = self.matrix["text_families"][0]
+                entry["coverage_status"] = status
+                entry["evidence"][0]["source"] = source
+                dr.validate_matrix(self.matrix, self.registry)
 
     def test_registry_rejects_training_duplicate_and_license_bypass(self):
         bad = copy.deepcopy(self.registry)

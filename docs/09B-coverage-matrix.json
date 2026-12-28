@@ -1,8 +1,8 @@
 {
-  "matrix_version": "1.0",
-  "as_of": "2026-12-27",
+  "matrix_version": "1.1",
+  "as_of": "2026-12-28",
   "task": "Day 09B missing accounting-category coverage matrix",
-  "scope": "Coverage of the generic chart-audit review families by admissible public evidence, synthetic reference text or required fictional/context rules. Specific private chart rows and counts stay in the private Day 9A report. No family is mapped to an approved chart head and no expanded model is trained.",
+  "scope": "Coverage of the indexed and pattern-based chart-audit review families by admissible public evidence, synthetic reference text or required fictional/context rules. Specific private chart rows and counts stay in the private Day 9A report. No family is mapped to an approved chart head and no expanded model is trained.",
   "claim_limits": [
     "Evidence records available label vocabulary or synthetic reference text, not verified accounting truth.",
     "SFA public-sector expense labels are sparse vocabulary references, not UK SME bank narratives or chart labels.",
@@ -23,6 +23,7 @@
     "credit_context_only": "Credit-side event; requires separate fictional tests and context rules, never converted from debit labels.",
     "fictional_context_rule": "Requires fictional paired context tests and review rules; not a description-model target.",
     "fictional_journal_rule": "Requires reviewed calculations or adjustments outside text classification.",
+    "bank_link_required": "Verify account ownership and transfer pairs before reconciliation.",
     "hold_policy": "Requires definition or restriction decision before use; never a fallback account."
   },
   "text_families": [
@@ -549,6 +550,7 @@
     }
   ],
   "context_families": [
+    {"id": "asset_movements", "label": "Asset movements", "route": "Context", "coverage_status": "fictional_context_rule", "evidence_needed": "Check the asset register, carrying amount and proceeds.", "requires_synthetic_examples": true, "requires_context_rule": true, "approved_chart_mapping": false, "next_action": "Test purchases and disposals with fictional asset records."},
     {"id": "capital_versus_expense", "label": "Capital versus expense", "route": "Context", "coverage_status": "fictional_context_rule", "evidence_needed": "Confirm purchase versus subscription and asset policy. Merchant alone is insufficient.", "requires_synthetic_examples": true, "requires_context_rule": true, "approved_chart_mapping": false, "next_action": "Author fictional purchase, subscription, asset-register and policy-boundary cases; hold when asset policy or amount is missing."},
     {"id": "direct_costs", "label": "Direct costs", "route": "Context", "coverage_status": "fictional_context_rule", "evidence_needed": "Confirm supplier, job and purpose. Check whether this is a summary heading.", "requires_synthetic_examples": true, "requires_context_rule": true, "approved_chart_mapping": false, "next_action": "Author fictional job/supplier/subcontractor cases and hold summary headings."},
     {"id": "donations", "label": "Donations", "route": "Context", "coverage_status": "fictional_context_rule", "evidence_needed": "Pair a bank movement with its purpose, direction and supporting facts.", "requires_synthetic_examples": true, "requires_context_rule": true, "approved_chart_mapping": false, "next_action": "Author fictional charitable donation cases with payee and purpose evidence."},
@@ -573,13 +575,22 @@
     {"id": "transfers", "label": "Transfers", "route": "Context", "coverage_status": "fictional_context_rule", "evidence_needed": "Require reconciliation or opposite bank leg. Hold uncertain matches.", "requires_synthetic_examples": true, "requires_context_rule": true, "approved_chart_mapping": false, "next_action": "Author fictional paired-account transfers, unpresented items and uncertain matches; hold unless both legs are evidenced."}
   ],
   "journal_families": [
+    {"id": "depreciation", "label": "Depreciation", "route": "Journal", "coverage_status": "fictional_journal_rule", "evidence_needed": "Require an asset schedule and reviewed calculation.", "requires_synthetic_examples": true, "requires_context_rule": true, "approved_chart_mapping": false, "next_action": "Test charges and accumulated depreciation with fictional schedules."},
+    {"id": "opening_balances", "label": "Opening balances", "route": "Journal", "coverage_status": "fictional_journal_rule", "evidence_needed": "Require verified prior balances and an approved opening journal.", "requires_synthetic_examples": true, "requires_context_rule": true, "approved_chart_mapping": false, "next_action": "Test opening entries separately from statement movements."},
     {"id": "fx_adjustment", "label": "FX adjustment", "route": "Journal", "coverage_status": "fictional_journal_rule", "evidence_needed": "Outside the single-currency MVP. Require a reviewed exchange calculation.", "requires_synthetic_examples": true, "requires_context_rule": true, "approved_chart_mapping": false, "next_action": "Keep outside single-currency scope; if tested, author fictional reviewed exchange calculations only."},
     {"id": "investment_revaluation", "label": "Investment revaluation", "route": "Journal", "coverage_status": "fictional_journal_rule", "evidence_needed": "Use a reviewed opening, calculation or adjustment outside the description model.", "requires_synthetic_examples": true, "requires_context_rule": true, "approved_chart_mapping": false, "next_action": "Author fictional valuation schedule cases outside the description model."},
     {"id": "non_cash_adjustment", "label": "Non-cash adjustment", "route": "Journal", "coverage_status": "fictional_journal_rule", "evidence_needed": "Require an approved adjustment schedule. No automatic accrual or stock calculation.", "requires_synthetic_examples": true, "requires_context_rule": true, "approved_chart_mapping": false, "next_action": "Author fictional adjustment schedules for stock, bad debts, prepayments, accruals and provisions; no automatic calculation."},
     {"id": "profit_or_loss_on_disposal", "label": "Profit or loss on disposal", "route": "Journal", "coverage_status": "fictional_journal_rule", "evidence_needed": "Use a reviewed opening, calculation or adjustment outside the description model.", "requires_synthetic_examples": true, "requires_context_rule": true, "approved_chart_mapping": false, "next_action": "Author fictional asset-register disposal cases with proceeds and carrying amount."},
     {"id": "tax_calculation", "label": "Tax calculation", "route": "Journal", "coverage_status": "fictional_journal_rule", "evidence_needed": "Requires a tax schedule and professional review. No VAT or filing functionality.", "requires_synthetic_examples": true, "requires_context_rule": true, "approved_chart_mapping": false, "next_action": "Author fictional tax schedules and professional review cases; no VAT/filing implementation."}
   ],
+  "bank_families": [
+    {"id": "bank_or_cash", "label": "Bank or cash", "route": "Bank", "coverage_status": "bank_link_required", "evidence_needed": "Confirm the account belongs to the entity and check transfer pairs.", "requires_synthetic_examples": true, "requires_context_rule": true, "approved_chart_mapping": false, "next_action": "Test fictional internal transfers and missing counterparties."}
+  ],
   "hold_families": [
+    {"id": "hp_liabilities_lt_1_year", "label": "HP Liabilities < 1 year", "route": "Hold", "coverage_status": "hold_policy", "evidence_needed": "Confirm the agreement, maturity and whether this is a heading.", "requires_synthetic_examples": true, "requires_context_rule": true, "approved_chart_mapping": false, "next_action": "Keep on hold and test that maturity signs and HP distinctions are preserved."},
+    {"id": "hp_liabilities_gt_1_year", "label": "HP Liabilities > 1 year", "route": "Hold", "coverage_status": "hold_policy", "evidence_needed": "Confirm the agreement, maturity and whether this is a heading.", "requires_synthetic_examples": true, "requires_context_rule": true, "approved_chart_mapping": false, "next_action": "Keep on hold and test that maturity signs and HP distinctions are preserved."},
+    {"id": "liabilities_lt_1_year", "label": "Liabilities < 1 year", "route": "Hold", "coverage_status": "hold_policy", "evidence_needed": "Confirm the agreement, maturity and whether this is a heading.", "requires_synthetic_examples": true, "requires_context_rule": true, "approved_chart_mapping": false, "next_action": "Keep on hold and test that maturity signs and HP distinctions are preserved."},
+    {"id": "liabilities_gt_1_year", "label": "Liabilities > 1 year", "route": "Hold", "coverage_status": "hold_policy", "evidence_needed": "Confirm the agreement, maturity and whether this is a heading.", "requires_synthetic_examples": true, "requires_context_rule": true, "approved_chart_mapping": false, "next_action": "Keep on hold and test that maturity signs and HP distinctions are preserved."},
     {"id": "custom_payment", "label": "Custom payment", "route": "Hold", "coverage_status": "hold_policy", "evidence_needed": "Confirm the payment workflow, counterparty role and account definition.", "requires_synthetic_examples": true, "requires_context_rule": true, "approved_chart_mapping": false, "next_action": "Resolve workflow and definition before enabling; remain held."},
     {"id": "restricted_control", "label": "Restricted control", "route": "Hold", "coverage_status": "hold_policy", "evidence_needed": "Confirm purpose and posting restrictions. Never use as a fallback.", "requires_synthetic_examples": true, "requires_context_rule": true, "approved_chart_mapping": false, "next_action": "Confirm restrictions and keep unavailable as a fallback; never map to suspense, error, contra or profit and loss."}
   ]
