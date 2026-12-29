@@ -464,3 +464,37 @@ scikit-learn 1.10.0. No dependency change. Commands from active venv.
   independent reviewer sign-off, production readiness or training approval.
   Next review fictional expectations and wider data needs with accountant.
   Original task 10 remains pending. Backup LedgerSense-Day09C.bundle.
+
+## Day 9 closeout | 29 December 2026 | day09d-complete
+
+Main restored in temporary Git metadata from 09b8802 (Day 9C). G07 and G08
+experiment checks repeated. New docs/09D-review.md, docs/09D-manifest.json,
+docs/09D-results.json, fixtures/uk09d.csv, ledgersense/day09_review.py,
+tests/test_day09_review.py. Updated README, HANDOFF and STATE. No changes
+to runtime, dependencies, model bytes, private inputs or Day 9C pack.
+Windows Python 3.12.10, SQLite 3.49.1 and scikit-learn 1.10.0.
+
+Successful commands in .venv (exit 0, no skips or failures):
+
+- python -m pip check and python -m ledgersense --check --profile uk-gbp
+- python -m ledgersense.train and python -m ledgersense.train --test
+  in a fresh temporary directory with project root on PYTHONPATH. Identical
+  candidate bytes, test/runtime JSON and validation except elapsed time and
+  peak memory. Masked clustering repeated on 884 train rows.
+- python -m ledgersense.day09_review verified the four pins. 120 fictional
+  challenge cases, 88 merchants. Model 12/12 cue-rich shared probes, 9/56
+  unwanted suggestions, 8/52 outputs beyond comparable labels. No tuning.
+- python -m unittest tests.test_baseline tests.test_classifier tests.test_chart_audit tests.test_dataset_registry tests.test_synthetic_review tests.test_day09_review
+  passed 43 focused tests. python run_tests.py passed 119 active + 53 historical.
+- python -m ledgersense.local --temporary reached Companies then quit.
+  python -m ledgersense.classifier returned fuel for SHELL PETROL and UNKNOWN
+  for LOAN123 PETROL. GROVECAB BUS SOLD incorrectly suggested transport.
+
+Initial new tests failed before module creation. Independent read-only QA
+confirmed the counts and identified legacy text hidden by a fresh vendor
+prefix. Reproduced before fixing. Added multiword residual matching and
+regressions. Restricted comparable retail targets to 12 specific case IDs.
+See docs/09D-review.md for remaining alias limits, review examples and
+training gates. No chart approvals, expanded training or domain sign-off.
+MVP HOLD. Next task 10 G08b offline company directory, with no live calls.
+Backup LedgerSense-Day09D.bundle.

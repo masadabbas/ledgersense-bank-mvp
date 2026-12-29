@@ -1,0 +1,121 @@
+id,origin,split,family,case,direction,pence,merchant,description,facts,head,training
+uk09d-001,fictional,challenge,utilities,candidate,debit,8750,FERNFLOW,DD FERNFLOW ELECTRIC SUPPLY,Studio electricity,UNKNOWN,false
+uk09d-002,fictional,challenge,utilities,candidate,debit,15322,BAYEMBER,BAYEMBER GAS METER DD,Office gas,UNKNOWN,false
+uk09d-003,fictional,challenge,utilities,candidate,debit,2845,LOCHPURE,CARD LOCHPURE WATER RATES,Office water,UNKNOWN,false
+uk09d-004,fictional,challenge,utilities,candidate,debit,36891,MOONCIRCUIT,MOONCIRCUIT ENERGY QTR 04,Workshop energy,UNKNOWN,false
+uk09d-005,fictional,challenge,utilities,ambiguous,debit,25000,FERNFLOW,FERNFLOW ELECTRIC DEPOSIT,Refundable security deposit,UNKNOWN,false
+uk09d-006,fictional,challenge,utilities,credit,credit,2912,BAYEMBER,BAYEMBER PRICE CAP REBATE,Check gas bill adjustment,UNKNOWN,false
+uk09d-007,fictional,challenge,travel,candidate,debit,4700,RIDGEHOP,RAIL TICKET VIA RIDGEHOP,Business rail ticket,UNKNOWN,false
+uk09d-008,fictional,challenge,travel,candidate,debit,540,VELASPAN,CARD VELASPAN BUS DAYRIDER,Bus day ticket,UNKNOWN,false
+uk09d-009,fictional,challenge,travel,candidate,debit,360,CINDERRUN,TAP CINDERRUN TRAM SINGLE,Tram ticket,UNKNOWN,false
+uk09d-010,fictional,challenge,travel,candidate,debit,16330,PLUMROUTE,E-TKT PLUMROUTE TRAIN ADVANCE,Advance train fare,UNKNOWN,false
+uk09d-011,fictional,challenge,travel,ambiguous,debit,6900,RIDGEHOP,RIDGEHOP RAIL LUGGAGE REPAIR,Ticket desk also sells repairs,UNKNOWN,false
+uk09d-012,fictional,challenge,travel,credit,credit,2320,VELASPAN,VELASPAN DELAY REPAY,Travel compensation,UNKNOWN,false
+uk09d-013,fictional,challenge,motor_costs,candidate,debit,5522,GLINTPUMP,POS GLINTPUMP UNLEADED PETROL,Van petrol,UNKNOWN,false
+uk09d-014,fictional,challenge,motor_costs,candidate,debit,8371,TARNJET,TARNJET DIESEL PUMP 03,Van diesel,UNKNOWN,false
+uk09d-015,fictional,challenge,motor_costs,candidate,debit,2217,NOVAOCTANE,NOVAOCTANE FUEL CARD WK18,Motor fuel,UNKNOWN,false
+uk09d-016,fictional,challenge,motor_costs,candidate,debit,6728,DAPPLEFILL,DAPPLEFILL PETROL E10,Fleet petrol,UNKNOWN,false
+uk09d-017,fictional,challenge,motor_costs,ambiguous,debit,930,GLINTPUMP,GLINTPUMP FORECOURT GROCERIES,Check personal use,UNKNOWN,false
+uk09d-018,fictional,challenge,motor_costs,credit,credit,3020,TARNJET,TARNJET FUEL CARD ADJ,Check original fuel charge,UNKNOWN,false
+uk09d-019,fictional,challenge,hosting,candidate,debit,1250,CIRRUSQUAY,DD CIRRUSQUAY WEB SPACE,Site storage,UNKNOWN,false
+uk09d-020,fictional,challenge,hosting,candidate,debit,1700,GLASSNODE,GLASSNODE DOMAIN RENEW,Domain service,UNKNOWN,false
+uk09d-021,fictional,challenge,hosting,candidate,debit,6490,TERNCORE,HOSTED VM TERNCORE GB,Virtual server,UNKNOWN,false
+uk09d-022,fictional,challenge,hosting,candidate,debit,2260,NIMBLEDNS,POS NIMBLEDNS SITE BACKUP,Website backup plan,UNKNOWN,false
+uk09d-023,fictional,challenge,hosting,ambiguous,debit,92400,CIRRUSQUAY,CIRRUSQUAY SERVER PURCHASE,Check capital policy,UNKNOWN,false
+uk09d-024,fictional,challenge,hosting,credit,credit,325,GLASSNODE,GLASSNODE HOSTING SERVICE CREDIT,Service outage,UNKNOWN,false
+uk09d-025,fictional,challenge,telecom,candidate,debit,1930,VOXHEATH,DD VOXHEATH MOBILE AIRTIME,Work SIM,UNKNOWN,false
+uk09d-026,fictional,challenge,telecom,candidate,debit,2790,CEDARWAVE,CEDARWAVE BUSINESS LINE,Office line,UNKNOWN,false
+uk09d-027,fictional,challenge,telecom,candidate,debit,4620,OPTICWELL,OPTICWELL FIBRE BBAND,Internet plan,UNKNOWN,false
+uk09d-028,fictional,challenge,telecom,candidate,debit,1250,CLOUDPIP,CLOUDPIP VOIP MINUTES,Work calls,UNKNOWN,false
+uk09d-029,fictional,challenge,telecom,ambiguous,debit,68900,VOXHEATH,VOXHEATH HANDSET ONLY,Device versus airtime,UNKNOWN,false
+uk09d-030,fictional,challenge,telecom,credit,credit,515,OPTICWELL,OPTICWELL ROUTER RETURN,Deposit release,UNKNOWN,false
+uk09d-031,fictional,challenge,subscriptions,candidate,debit,1200,INKVALE,POS INKVALE DESIGN APP,Design subscription,UNKNOWN,false
+uk09d-032,fictional,challenge,subscriptions,candidate,debit,3400,PRISMSTACK,TEAM LOGIN PRISMSTACK 5 SEATS,Collaboration plan,UNKNOWN,false
+uk09d-033,fictional,challenge,subscriptions,candidate,debit,19900,BRANCHGUILD,DD BRANCHGUILD YEARLY DUES,Professional membership,UNKNOWN,false
+uk09d-034,fictional,challenge,subscriptions,candidate,debit,750,LANTERNBOX,LANTERNBOX SAAS ACCESS,App licence,UNKNOWN,false
+uk09d-035,fictional,challenge,subscriptions,ambiguous,debit,42500,INKVALE,INKVALE ONE OFF DESIGN WORK,Consultancy invoice,UNKNOWN,false
+uk09d-036,fictional,challenge,subscriptions,credit,credit,1200,INKVALE,INKVALE CANCELLED PLAN,Check refund,UNKNOWN,false
+uk09d-037,fictional,challenge,office_supplies,candidate,debit,4590,CARTMINT,CARTMINT PRINTER TONER,Printer consumables,UNKNOWN,false
+uk09d-038,fictional,challenge,office_supplies,candidate,debit,1305,BLUECLIP,BLUECLIP LEVER ARCH FILES,Stationery,UNKNOWN,false
+uk09d-039,fictional,challenge,office_supplies,candidate,debit,380,QUILLPARK,POS QUILLPARK NOTE PADS,Desk supplies,UNKNOWN,false
+uk09d-040,fictional,challenge,office_supplies,candidate,debit,960,FORMKITE,FORMKITE LABEL ROLLS,Labels for office,UNKNOWN,false
+uk09d-041,fictional,challenge,office_supplies,ambiguous,debit,84500,CARTMINT,CARTMINT PRINTER HARDWARE,Check equipment policy,UNKNOWN,false
+uk09d-042,fictional,challenge,office_supplies,credit,credit,511,BLUECLIP,BLUECLIP ITEMS RETURNED,Match receipt,UNKNOWN,false
+uk09d-043,fictional,challenge,advertising,candidate,debit,7400,SPARKROOK,SPARKROOK SEARCH ADS,Search campaign,UNKNOWN,false
+uk09d-044,fictional,challenge,advertising,candidate,debit,13200,POSTERFIRTH,POSTERFIRTH BILLBOARD SLOT,Outdoor advert,UNKNOWN,false
+uk09d-045,fictional,challenge,advertising,candidate,debit,8990,LEAFSCOPE,POS LEAFSCOPE LEAFLET DROP,Local promotion,UNKNOWN,false
+uk09d-046,fictional,challenge,advertising,candidate,debit,5000,HOLLOWBANNER,HOLLOWBANNER SPONSORED POST,Social promotion,UNKNOWN,false
+uk09d-047,fictional,challenge,advertising,ambiguous,debit,14000,SPARKROOK,SPARKROOK AGENCY RETAINER,Check contract scope,UNKNOWN,false
+uk09d-048,fictional,challenge,advertising,credit,credit,1160,POSTERFIRTH,POSTERFIRTH AD SLOT CANCEL,Campaign refund,UNKNOWN,false
+uk09d-049,fictional,challenge,bank_fees,candidate,debit,1050,PEBBLEFORT,MONTHLY ACCT CHG PEBBLEFORT,Bank tariff,UNKNOWN,false
+uk09d-050,fictional,challenge,bank_fees,candidate,debit,24,SILVERLOCK,CHEQUE PROC FEE SILVERLOCK,Processing fee,UNKNOWN,false
+uk09d-051,fictional,challenge,bank_fees,candidate,debit,200,ORBITVAULT,ORBITVAULT SEPA TRANSFER CHARGE,Remittance fee,UNKNOWN,false
+uk09d-052,fictional,challenge,bank_fees,candidate,debit,430,NETTLEBANK,NETTLEBANK CARD REPLACEMENT FEE,Bank card charge,UNKNOWN,false
+uk09d-053,fictional,challenge,bank_fees,ambiguous,debit,14400,PEBBLEFORT,PEBBLEFORT ADVANCE INSTALMENT,Check borrowing schedule,UNKNOWN,false
+uk09d-054,fictional,challenge,bank_fees,credit,credit,1050,PEBBLEFORT,PEBBLEFORT ACCT FEE REFUNDED,Reverse matched fee only after review,UNKNOWN,false
+uk09d-055,fictional,challenge,insurance,candidate,debit,8550,ACORNSHELTER,DD ACORNSHELTER PI RENEWAL,Professional cover,UNKNOWN,false
+uk09d-056,fictional,challenge,insurance,candidate,debit,29890,VELVETCOVER,VELVETCOVER STOCK POLICY,Inventory insurance,UNKNOWN,false
+uk09d-057,fictional,challenge,insurance,candidate,debit,6230,GABLEWATCH,GABLEWATCH VAN INS PREMIUM,Fleet insurance,UNKNOWN,false
+uk09d-058,fictional,challenge,insurance,candidate,debit,1450,RISKPOOL,MONTHLY RISKPOOL EMPLOYER COVER,Employer liability,UNKNOWN,false
+uk09d-059,fictional,challenge,insurance,ambiguous,debit,30000,ACORNSHELTER,ACORNSHELTER EXCESS CLAIM,Claim excess versus premium,UNKNOWN,false
+uk09d-060,fictional,challenge,insurance,credit,credit,52600,VELVETCOVER,VELVETCOVER CLAIM PAYOUT,Check settlement,UNKNOWN,false
+uk09d-061,fictional,challenge,postage,candidate,debit,499,PRIMEDOCK,PRIMEDOCK SIGNED FOR,Signed delivery,UNKNOWN,false
+uk09d-062,fictional,challenge,postage,candidate,debit,2670,PACKBRIAR,PACKBRIAR FRANKING TOPUP,Postal credit,UNKNOWN,false
+uk09d-063,fictional,challenge,postage,candidate,debit,711,BOXHERON,BOXHERON NEXT DAY PARCEL,Parcel service,UNKNOWN,false
+uk09d-064,fictional,challenge,postage,candidate,debit,1500,REDMARSH,REDMARSH INTERNATIONAL MAIL,Foreign post,UNKNOWN,false
+uk09d-065,fictional,challenge,postage,ambiguous,debit,37100,PRIMEDOCK,PRIMEDOCK FRANKING MACHINE,Machine versus postage,UNKNOWN,false
+uk09d-066,fictional,challenge,postage,credit,credit,510,BOXHERON,BOXHERON LOST PARCEL AWARD,Compensation,UNKNOWN,false
+uk09d-067,fictional,challenge,training,candidate,debit,24000,BRIGHTSTEP,BRIGHTSTEP FIRST AID CERT,Staff course,UNKNOWN,false
+uk09d-068,fictional,challenge,training,candidate,debit,12000,FIREFOLD,FIREFOLD WORK SAFETY CLASS,Safety course,UNKNOWN,false
+uk09d-069,fictional,challenge,training,candidate,debit,4500,INKWELLER,INKWELLER WEBINAR PASS,Staff webinar,UNKNOWN,false
+uk09d-070,fictional,challenge,training,candidate,debit,16850,SKILLHOLLOW,SKILLHOLLOW EXAM ENTRY,Staff qualification,UNKNOWN,false
+uk09d-071,fictional,challenge,training,ambiguous,debit,87000,BRIGHTSTEP,BRIGHTSTEP STAFF RECRUITMENT,Recruiter fee,UNKNOWN,false
+uk09d-072,fictional,challenge,training,credit,credit,60000,FIREFOLD,FIREFOLD COURSE GRANT,Funding terms needed,UNKNOWN,false
+uk09d-073,fictional,challenge,books_and_publications,candidate,debit,3590,LEXIGLADE,LEXIGLADE TAX HANDBOOK,Technical publication,UNKNOWN,false
+uk09d-074,fictional,challenge,books_and_publications,candidate,debit,1290,NEWSFOLD,NEWSFOLD TRADE PRESS,Industry periodical,UNKNOWN,false
+uk09d-075,fictional,challenge,books_and_publications,candidate,debit,5499,WILLOWTEXT,WILLOWTEXT REFERENCE EBOOK,Digital reference,UNKNOWN,false
+uk09d-076,fictional,challenge,books_and_publications,candidate,debit,2220,BINDQUAY,BINDQUAY TRADE DIRECTORY,Printed directory,UNKNOWN,false
+uk09d-077,fictional,challenge,books_and_publications,ambiguous,debit,44000,LEXIGLADE,LEXIGLADE RESALE STOCK,Purchases for resale,UNKNOWN,false
+uk09d-078,fictional,challenge,books_and_publications,credit,credit,760,NEWSFOLD,NEWSFOLD MAGAZINE REBATE,Match supplier credit,UNKNOWN,false
+uk09d-079,fictional,challenge,professional_services,candidate,debit,72000,MAPLEBRIEF,MAPLEBRIEF SOLICITOR BILL,Legal services,UNKNOWN,false
+uk09d-080,fictional,challenge,professional_services,candidate,debit,15000,BOOKHATCH,BOOKHATCH ACCOUNTS PREP,Accountancy,UNKNOWN,false
+uk09d-081,fictional,challenge,professional_services,candidate,debit,42000,ASHADVICE,ASHADVICE HR CONSULT,External HR advice,UNKNOWN,false
+uk09d-082,fictional,challenge,professional_services,candidate,debit,36000,HARBORAUDIT,HARBORAUDIT ASSURANCE FEE,External assurance,UNKNOWN,false
+uk09d-083,fictional,challenge,professional_services,ambiguous,debit,980000,MAPLEBRIEF,MAPLEBRIEF CLIENT MONEY ESCROW,Check ownership of funds,UNKNOWN,false
+uk09d-084,fictional,challenge,professional_services,credit,credit,27500,ASHADVICE,ASHADVICE COST RECOVERY,Reimbursement versus fee,UNKNOWN,false
+uk09d-085,fictional,challenge,equipment_rental,candidate,debit,23000,SKYRATCH,SKYRATCH HOIST HIRE,Temporary hoist,UNKNOWN,false
+uk09d-086,fictional,challenge,equipment_rental,candidate,debit,5600,PORTHIRE,PORTHIRE CAMERA DAY RATE,Camera hire,UNKNOWN,false
+uk09d-087,fictional,challenge,equipment_rental,candidate,debit,13500,LIFTSAGE,LIFTSAGE COPIER RENTAL,Office copier rental,UNKNOWN,false
+uk09d-088,fictional,challenge,equipment_rental,candidate,debit,4160,LATHEFOX,LATHEFOX TOOL WEEKEND HIRE,Short tool hire,UNKNOWN,false
+uk09d-089,fictional,challenge,equipment_rental,ambiguous,debit,91000,SKYRATCH,SKYRATCH HOIST BUYOUT,Purchase versus rental,UNKNOWN,false
+uk09d-090,fictional,challenge,equipment_rental,credit,credit,15000,PORTHIRE,PORTHIRE DEPOSIT RELEASE,Recoverable deposit,UNKNOWN,false
+uk09d-091,fictional,challenge,rent,candidate,debit,117000,HERONCOURT,DD HERONCOURT OFFICE RENT,Monthly office lease,UNKNOWN,false
+uk09d-092,fictional,challenge,rent,candidate,debit,145000,ROWANMEWS,SO ROWANMEWS WORKSPACE,Premises agreement,UNKNOWN,false
+uk09d-093,fictional,challenge,rent,candidate,debit,56000,MOSSVAULT,MOSSVAULT STORAGE UNIT RENT,Warehouse space,UNKNOWN,false
+uk09d-094,fictional,challenge,rent,candidate,debit,192000,COBALTARCH,COBALTARCH SHOP TENANCY,Retail lease,UNKNOWN,false
+uk09d-095,fictional,challenge,rent,ambiguous,debit,234000,HERONCOURT,HERONCOURT TENANCY DEPOSIT,Recoverable deposit,UNKNOWN,false
+uk09d-096,fictional,challenge,rent,credit,credit,48000,ROWANMEWS,ROWANMEWS SUBLET RENT RECEIVED,Check sublease and payer,UNKNOWN,false
+uk09d-097,fictional,challenge,interest_received,interest,credit,762,CROWNVALE,CROWNVALE SAVER INTEREST,Interest credit advice,UNKNOWN,false
+uk09d-098,fictional,challenge,interest_received,interest,credit,2250,EASTWELL,EASTWELL GROSS INT CR,Review bank advice,UNKNOWN,false
+uk09d-099,fictional,challenge,interest_received,interest,credit,302,IRONBOWER,IRONBOWER INT PAID Q3,Deposit interest,UNKNOWN,false
+uk09d-100,fictional,challenge,interest_received,interest,credit,194,COVEHILL,COVEHILL DAILY YIELD,Verify interest versus distribution,UNKNOWN,false
+uk09d-101,fictional,challenge,interest_received,interest,credit,513,MISTMOOR,MISTMOOR LOAN INT RECEIPT,Check repayment breakdown,UNKNOWN,false
+uk09d-102,fictional,challenge,interest_received,interest,credit,3350,STONEHIVE,STONEHIVE TERM DEPOSIT INT,Matured deposit advice,UNKNOWN,false
+uk09d-103,fictional,challenge,transfers,context,credit,44000,MINTSAIL,MINTSAIL OWN ACCOUNT GAS FLOAT,Seek opposite bank leg,UNKNOWN,false
+uk09d-104,fictional,challenge,transfers,context,debit,32100,NORDBAY,NORDBAY TFR TRAIN ACCOUNT,Match both accounts,UNKNOWN,false
+uk09d-105,fictional,challenge,finance,context,credit,250000,LONGPINE,LONGPINE LOAN17 ENERGY PROJECT,Check facility agreement,UNKNOWN,false
+uk09d-106,fictional,challenge,finance,context,debit,42000,GLADEFIN,GLADEFIN WATER PLANT REPAYMENT,Principal and interest split,UNKNOWN,false
+uk09d-107,fictional,challenge,owner_or_director_financing,context,credit,85000,COASTFIG,COASTFIG DIRECTOR CAPITAL,Determine loan versus shares,UNKNOWN,false
+uk09d-108,fictional,challenge,owner_or_director_activity,context,debit,5200,YARDFIELD,YARDFIELD PETROL PRIVATE CAR,Confirm personal use,UNKNOWN,false
+uk09d-109,fictional,challenge,payroll,context,debit,174500,FENWORK,FENWORK PAYROLL RAIL STAFF,Check net pay,UNKNOWN,false
+uk09d-110,fictional,challenge,payroll_control,context,debit,21900,LIMEPAY,LIMEPAY DEDUCTIONS CLEARING,Confirm payroll control balance,UNKNOWN,false
+uk09d-111,fictional,challenge,tax_settlement,context,debit,64500,WHARFLEDGER,WHARFLEDGER VAT ENERGY,Check notice and period,UNKNOWN,false
+uk09d-112,fictional,challenge,tax_penalties,context,debit,7000,CLOUDSTONE,CLOUDSTONE LATE PAYMENT NOTICE,Penalty details missing,UNKNOWN,false
+uk09d-113,fictional,challenge,capital_versus_expense,context,debit,120000,KITSHORE,KITSHORE ELECTRIC PUMP,Asset or repair,UNKNOWN,false
+uk09d-114,fictional,challenge,asset_movements,context,credit,98600,GROVECAB,GROVECAB BUS SOLD,Check disposal and asset register,UNKNOWN,false
+uk09d-115,fictional,challenge,mileage_and_vehicles,context,debit,4220,FALCONTRACE,FALCONTRACE FUEL REIMBURSEMENT,Check mileage and receipts,UNKNOWN,false
+uk09d-116,fictional,challenge,receivables,context,credit,14500,BIRCHPORT,BIRCHPORT RAIL INVOICE 301,Match open sales invoice,UNKNOWN,false
+uk09d-117,fictional,challenge,payables,context,debit,35450,ARCHBERRY,ARCHBERRY GAS INVOICE SETTLED,Check prior liability,UNKNOWN,false
+uk09d-118,fictional,challenge,trading_receipts,context,credit,7500,OLIVESHIFT,OLIVESHIFT TICKET SALES,Confirm sales versus advance,UNKNOWN,false
+uk09d-119,fictional,challenge,refund,context,credit,3270,RIVERVAN,RIVERVAN PETROL REVERSAL,Match original purchase,UNKNOWN,false
+uk09d-120,fictional,challenge,refund,context,credit,1480,CHALKROAD,CHALKROAD RAIL REFUND29,Confirm fare reversal,UNKNOWN,false

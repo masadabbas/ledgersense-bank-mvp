@@ -1,3 +1,21 @@
+# Day 9 complete | 29 December 2026 | day09d-complete
+
+Restore LedgerSense-Day09D.bundle into a new directory. Base 09b8802.
+Read docs/09D-review.md and the latest STATE.md entry first. The previous
+handoffs below are historical. Use python -m ledgersense.day09_review
+to reproduce the challenge with the existing environment.
+
+Next task is tasks/10.md (G08b). Start with fictional company IDs, names,
+aliases, status and SIC. Test ambiguous, missing and inactive candidates.
+Leave live lookup off. Company facts are not evidence of accounting purpose.
+
+G07/G08 reproduced. No ML runtime change or expanded training. The model
+still suggests labels in 9 of 56 required abstentions on new probes.
+Keep these cases for the later G09 integration review. Release remains on
+HOLD. Accountant review is deferred until the first complete demo.
+
+## Historical handoff
+
 # Day 9C | 28 December 2026 | day09c-complete
 
 Restore LedgerSense-Day09C.bundle into a fresh directory. Base 4a2e101.

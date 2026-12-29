@@ -1,4 +1,8 @@
-# LedgerSense v3.1 | Day 9C
+# LedgerSense v3.1 | Day 9 complete
+
+See the [Day 9 results and review queue](docs/09D-review.md).
+Run `python -m ledgersense.day09_review` for the offline challenge summary.
+The next task is the offline company directory.
 
 Verify the [fictional review pack](docs/09C-review.md) with `python -m ledgersense.synthetic_review`. Training stays on HOLD.
 
@@ -33,7 +37,7 @@ login invalidates the earlier session on its next operation.
 
 Restore the source checkpoint to a new directory only.
 
-    git clone .\LedgerSense-Day09C.bundle ..\LedgerSense-Day09C-Restored
+    git clone .\LedgerSense-Day09D.bundle ..\LedgerSense-Day09D-Restored
 
 For a fresh checkout use 64-bit Python 3.12 to run python -m venv .venv.
 Then run .\.venv\Scripts\python -m pip install -r requirements.txt. The bundle excludes the virtual environment,
@@ -189,4 +193,4 @@ and [category coverage matrix](docs/09B-coverage-matrix.json). The
 [research report](docs/09B-dataset-research.md) records pinned sources,
 licences, duplicate/leakage controls and unresolved categories. It does not
 train a model, ingest public rows, open a workspace or approve any chart
-mapping. Expanded training and task 10 remain on hold.
+mapping. Expanded training remains on hold. Task 10 can proceed offline.

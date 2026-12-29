@@ -1,0 +1,307 @@
+{
+  "approved_chart_mappings": 0,
+  "context": {
+    "asset_movements": 1,
+    "capital_versus_expense": 1,
+    "finance": 2,
+    "mileage_and_vehicles": 1,
+    "owner_or_director_activity": 1,
+    "owner_or_director_financing": 1,
+    "payables": 1,
+    "payroll": 1,
+    "payroll_control": 1,
+    "receivables": 1,
+    "refund": 2,
+    "tax_penalties": 1,
+    "tax_settlement": 1,
+    "trading_receipts": 1,
+    "transfers": 2
+  },
+  "day09d_rows": 120,
+  "eligible_new_rows": 0,
+  "eligible_new_sources": 0,
+  "legacy_rows_checked": 1324,
+  "merchants": 88,
+  "probes": {
+    "console": {
+      "outside_suggestions": 8,
+      "review_flags": {
+        "uk09d-005": "utilities",
+        "uk09d-011": "public_transport",
+        "uk09d-018": "fuel",
+        "uk09d-025": "utilities",
+        "uk09d-031": "public_transport",
+        "uk09d-061": "public_transport",
+        "uk09d-062": "utilities",
+        "uk09d-063": "utilities",
+        "uk09d-067": "public_transport",
+        "uk09d-085": "public_transport",
+        "uk09d-088": "public_transport",
+        "uk09d-108": "fuel",
+        "uk09d-113": "utilities",
+        "uk09d-114": "public_transport",
+        "uk09d-115": "fuel",
+        "uk09d-116": "public_transport",
+        "uk09d-117": "utilities"
+      },
+      "shared": {
+        "accuracy": 1.0,
+        "classes": {
+          "fuel": {
+            "f1-score": 1.0,
+            "precision": 1.0,
+            "recall": 1.0,
+            "support": 4.0
+          },
+          "public_transport": {
+            "f1-score": 1.0,
+            "precision": 1.0,
+            "recall": 1.0,
+            "support": 4.0
+          },
+          "utilities": {
+            "f1-score": 1.0,
+            "precision": 1.0,
+            "recall": 1.0,
+            "support": 4.0
+          }
+        },
+        "confusion": [
+          [
+            4,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            4,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            4,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0
+          ]
+        ],
+        "coverage": 1.0,
+        "macro_f1": 1.0,
+        "selective_accuracy": 1.0
+      },
+      "unknown_suggestions": 9
+    },
+    "keyword": {
+      "outside_suggestions": 0,
+      "shared": {
+        "accuracy": 1.0,
+        "classes": {
+          "fuel": {
+            "f1-score": 1.0,
+            "precision": 1.0,
+            "recall": 1.0,
+            "support": 4.0
+          },
+          "public_transport": {
+            "f1-score": 1.0,
+            "precision": 1.0,
+            "recall": 1.0,
+            "support": 4.0
+          },
+          "utilities": {
+            "f1-score": 1.0,
+            "precision": 1.0,
+            "recall": 1.0,
+            "support": 4.0
+          }
+        },
+        "confusion": [
+          [
+            4,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            4,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            4,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0
+          ]
+        ],
+        "coverage": 1.0,
+        "macro_f1": 1.0,
+        "selective_accuracy": 1.0
+      },
+      "unknown_suggestions": 18
+    },
+    "majority": {
+      "outside_suggestions": 52,
+      "shared": {
+        "accuracy": 0.3333333333333333,
+        "classes": {
+          "fuel": {
+            "f1-score": 0.0,
+            "precision": 0.0,
+            "recall": 0.0,
+            "support": 4.0
+          },
+          "public_transport": {
+            "f1-score": 0.0,
+            "precision": 0.0,
+            "recall": 0.0,
+            "support": 4.0
+          },
+          "utilities": {
+            "f1-score": 0.5,
+            "precision": 0.3333333333333333,
+            "recall": 1.0,
+            "support": 4.0
+          }
+        },
+        "confusion": [
+          [
+            0,
+            0,
+            4,
+            0
+          ],
+          [
+            0,
+            0,
+            4,
+            0
+          ],
+          [
+            0,
+            0,
+            4,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0
+          ]
+        ],
+        "coverage": 1.0,
+        "macro_f1": 0.16666666666666666,
+        "selective_accuracy": 0.3333333333333333
+      },
+      "unknown_suggestions": 56
+    },
+    "outside_label_set": 52,
+    "shared_support": {
+      "fuel": 4,
+      "public_transport": 4,
+      "utilities": 4
+    },
+    "unknown_required": 56
+  },
+  "text_families": {
+    "advertising": {
+      "ambiguous": 1,
+      "candidate": 4,
+      "credit": 1
+    },
+    "bank_fees": {
+      "ambiguous": 1,
+      "candidate": 4,
+      "credit": 1
+    },
+    "books_and_publications": {
+      "ambiguous": 1,
+      "candidate": 4,
+      "credit": 1
+    },
+    "equipment_rental": {
+      "ambiguous": 1,
+      "candidate": 4,
+      "credit": 1
+    },
+    "hosting": {
+      "ambiguous": 1,
+      "candidate": 4,
+      "credit": 1
+    },
+    "insurance": {
+      "ambiguous": 1,
+      "candidate": 4,
+      "credit": 1
+    },
+    "interest_received": {
+      "interest": 6
+    },
+    "motor_costs": {
+      "ambiguous": 1,
+      "candidate": 4,
+      "credit": 1
+    },
+    "office_supplies": {
+      "ambiguous": 1,
+      "candidate": 4,
+      "credit": 1
+    },
+    "postage": {
+      "ambiguous": 1,
+      "candidate": 4,
+      "credit": 1
+    },
+    "professional_services": {
+      "ambiguous": 1,
+      "candidate": 4,
+      "credit": 1
+    },
+    "rent": {
+      "ambiguous": 1,
+      "candidate": 4,
+      "credit": 1
+    },
+    "subscriptions": {
+      "ambiguous": 1,
+      "candidate": 4,
+      "credit": 1
+    },
+    "telecom": {
+      "ambiguous": 1,
+      "candidate": 4,
+      "credit": 1
+    },
+    "training": {
+      "ambiguous": 1,
+      "candidate": 4,
+      "credit": 1
+    },
+    "travel": {
+      "ambiguous": 1,
+      "candidate": 4,
+      "credit": 1
+    },
+    "utilities": {
+      "ambiguous": 1,
+      "candidate": 4,
+      "credit": 1
+    }
+  },
+  "training": "HOLD"
+}
