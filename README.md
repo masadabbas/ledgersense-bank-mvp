@@ -194,3 +194,4 @@ and [category coverage matrix](docs/09B-coverage-matrix.json). The
 licences, duplicate/leakage controls and unresolved categories. It does not
 train a model, ingest public rows, open a workspace or approve any chart
 mapping. Expanded training remains on hold. Task 10 can proceed offline.
+"# ledgersense-bank-mvp" 
